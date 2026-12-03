@@ -2,6 +2,15 @@
 "use strict";
 const $ = (s, root=document) => root.querySelector(s);
 const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const safeHttpsUrl = (value, allowedHosts = null) => {
+  try {
+    const url = new URL(String(value || ""));
+    if (url.protocol !== "https:") return "";
+    if (allowedHosts && !allowedHosts.includes(url.hostname.toLowerCase())) return "";
+    return url.href;
+  } catch (_) { return ""; }
+};
+const YOUTUBE_HOSTS = ["youtube.com","www.youtube.com","m.youtube.com","youtu.be","www.youtu.be","music.youtube.com"];
 const cfg = window.ORANGESTORIES_CONFIG || {};
 const client = window.supabase?.createClient && cfg.SUPABASE_URL && cfg.SUPABASE_PUBLISHABLE_KEY
   ? window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_PUBLISHABLE_KEY, {auth:{persistSession:false,autoRefreshToken:false}})
@@ -109,7 +118,7 @@ function initTheme(){
 function initMenu(){$("#menuToggle")?.addEventListener("click",()=>$("#mainNav")?.classList.toggle("open"))}
 function initCommon(){$("#year")&&($("#year").textContent=new Date().getFullYear());initTheme();initMenu()}
 function postExcerpt(post){return post.seo_description || plainText(post.intro_content || post.content || "").slice(0,180)}
-function cover(post){return post.image_url ? '<img loading="lazy" src="'+escapeHTML(post.image_url)+'" alt="'+escapeHTML(post.title)+'">' : '<span class="cover-symbol">'+(post.lang==="VI"?"✦":"✧")+'</span>'}
+function cover(post){const image=safeHttpsUrl(post.image_url);return image ? '<img loading="lazy" decoding="async" src="'+escapeHTML(image)+'" alt="'+escapeHTML(post.title)+'">' : '<span class="cover-symbol">'+(post.lang==="VI"?"✦":"✧")+'</span>'}
 function card(post){
  const href="story.html?slug="+encodeURIComponent(post.slug);
  const content=post.intro_content||post.content||"";
@@ -159,13 +168,13 @@ async function renderStory(){
  const saved=JSON.parse(localStorage.getItem("storyorange-saved")||"[]");
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
- const audio=post.audio_youtube_url?'<p class="audio-note"><a href="'+escapeHTML(post.audio_youtube_url)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
+ const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const chapterTitle=current?current.title:"Coming soon";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
  const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'LOCKED')+'</span></a>').join("");
  const lockedPanel='<section class="locked-chapter-panel"><div class="lock-emblem">▣</div><p class="lock-kicker">THE NEXT PART IS WAITING</p><h2>This chapter is locked</h2><p>Choose to watch a rewarded ad to unlock this chapter, or return to an available chapter.</p><button class="unlock-button" id="unlockChapterBtn">Unlock chapter with an ad <span>→</span></button><small>Optional. You can close the ad at any time; no reward is given unless Google confirms completion.</small></section>';
  host.innerHTML='<div class="reader-shell"><div class="reader-main"><div class="reader-brandline"><a class="reader-wordmark" href="./">storyorange</a><div class="reader-toplinks"><a href="blog.html">Blog</a><a href="terms.html">Terms and Conditions</a></div></div><div class="reader-breadcrumb"><a href="./">HOME</a><span>›</span><span>'+escapeHTML(post.category||'STORY')+'</span><span>›</span><span>'+escapeHTML(post.title)+'</span></div>'+
- '<header class="story-heading">'+(post.image_url?'<img class="reader-cover" src="'+escapeHTML(post.image_url)+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><p>'+escapeHTML(post.seo_description||postExcerpt(post))+'</p><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
+ '<header class="story-heading">'+(safeHttpsUrl(post.image_url)?'<img class="reader-cover" src="'+escapeHTML(safeHttpsUrl(post.image_url))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><p>'+escapeHTML(post.seo_description||postExcerpt(post))+'</p><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
  intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
  '<div class="chapter-topbar"><div><small>NOW READING</small><strong>CHAPTER '+(activeIndex+1)+' <span>/ '+total+'</span></strong></div><div class="chapter-top-actions">'+nav('prevChapter','← PREVIOUS',activeIndex===0)+' '+nav('nextChapter','NEXT →',activeIndex===total-1)+'</div></div>'+
  (locked?lockedPanel:'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+(current?safeRichText(chapterRowsToContent(current)):'<p>Chapters will be available soon.</p>')+'</article>')+
