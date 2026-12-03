@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://storyorange.github.io/Web/sitemap.xml

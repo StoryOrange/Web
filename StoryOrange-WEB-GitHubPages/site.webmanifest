@@ -1,0 +1,9 @@
+{
+  "name": "StoryOrange — Reading Room",
+  "short_name": "StoryOrange",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff9f2",
+  "theme_color": "#f28a3d",
+  "description": "Discover stories and new chapters on StoryOrange."
+}

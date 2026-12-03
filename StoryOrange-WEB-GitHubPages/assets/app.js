@@ -1,0 +1,194 @@
+(() => {
+"use strict";
+const $ = (s, root=document) => root.querySelector(s);
+const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const cfg = window.ORANGESTORIES_CONFIG || {};
+const client = window.supabase?.createClient && cfg.SUPABASE_URL && cfg.SUPABASE_PUBLISHABLE_KEY
+  ? window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_PUBLISHABLE_KEY, {auth:{persistSession:false,autoRefreshToken:false}})
+  : null;
+let stories=[], page=1, perPage=9, activeCategory="all", query="";
+const dateLabel = value => value ? new Date(value).toLocaleDateString("en-US",{year:"numeric",month:"short",day:"numeric"}) : "";
+const plainText = html => {const d=document.createElement("div");d.innerHTML=window.DOMPurify?DOMPurify.sanitize(String(html||""),{ALLOWED_TAGS:["p","br","strong","b","em","i","u","h1","h2","h3","ul","ol","li","blockquote","a"]}):escapeHTML(html);return d.textContent||d.innerText||""};
+const wordCount = value => (plainText(value).trim().match(/\S+/g)||[]).length;
+const readTime = value => Math.max(1,Math.ceil(wordCount(value)/220))+" min read";
+const safeRichText = value => {
+  const source=String(value||"");
+  if(!source)return "<p>Chapter content will be available soon.</p>";
+  if(window.DOMPurify)return DOMPurify.sanitize(source,{USE_PROFILES:{html:true},ADD_ATTR:["target","rel"]});
+  return "<p>"+escapeHTML(source).replace(/\n/g,"</p><p>")+"</p>";
+};
+/* Standard display inventory: direct AdSense tags, never nested inside an iframe. */
+let adsenseLoaded=false;
+function validAdValue(value){return !!value && !String(value).includes("REPLACE_")}
+function loadAdsense(){
+ const clientId=cfg.ADSENSE_CLIENT;
+ if(adsenseLoaded||!/^ca-pub-\d{10,}$/.test(clientId||""))return false;
+ const script=document.createElement("script");script.async=true;
+ script.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+encodeURIComponent(clientId);
+ script.crossOrigin="anonymous";document.head.appendChild(script);adsenseLoaded=true;return true;
+}
+function mountAdSlots(root=document){
+ root.querySelectorAll("[data-ad-slot]").forEach(node=>{
+  const slotId=cfg.ADSENSE_SLOTS?.[node.dataset.adSlot];
+  if(!validAdValue(cfg.ADSENSE_CLIENT)||!/^ca-pub-\d{10,}$/.test(cfg.ADSENSE_CLIENT)||!validAdValue(slotId)||!/^\d{5,}$/.test(String(slotId))){node.hidden=true;node.replaceChildren();return}
+  if(node.dataset.mounted==="1")return;
+  loadAdsense();node.hidden=false;node.dataset.mounted="1";
+  const ins=document.createElement("ins");ins.className="adsbygoogle";
+  ins.style.display="block";ins.style.minHeight="90px";ins.dataset.adClient=cfg.ADSENSE_CLIENT;ins.dataset.adSlot=slotId;
+  ins.dataset.adFormat="auto";ins.dataset.fullWidthResponsive="true";node.appendChild(ins);
+  try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(error){console.warn("AdSense slot not ready",error)}
+ });
+}
+let gptLoading=null;
+function loadGPT(){
+ if(window.googletag?.apiReady)return Promise.resolve(true);
+ if(gptLoading)return gptLoading;
+ gptLoading=new Promise(resolve=>{
+  window.googletag=window.googletag||{cmd:[]};
+  const script=document.createElement("script");script.async=true;script.src="https://securepubads.g.doubleclick.net/tag/js/gpt.js";
+  script.onload=()=>resolve(true);script.onerror=()=>resolve(false);document.head.appendChild(script);
+ });return gptLoading;
+}
+function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
+function isChapterUnlocked(post,index){return index===0||localStorage.getItem(unlockKey(post,index))==="1"}
+function grantChapter(post,index){localStorage.setItem(unlockKey(post,index),"1")}
+async function requestRewardedUnlock(post,index,onGranted){
+ const network=cfg.GAM_NETWORK_CODE,unit=cfg.GAM_REWARDED_AD_UNIT;
+ if(!validAdValue(network)||!validAdValue(unit)){alert("Rewarded Ads chưa được cấu hình. Nội dung vẫn bị khóa cho đến khi đơn vị quảng cáo được thiết lập.");return}
+ if(!window.confirm("Bạn có muốn tự nguyện xem quảng cáo có thưởng để mở khóa chương này không?"))return;
+ const loaded=await loadGPT();if(!loaded){alert("Không thể tải dịch vụ quảng cáo lúc này. Vui lòng thử lại sau.");return}
+ const gt=window.googletag;let slot=null,granted=false,finished=false;
+ const cleanup=()=>{if(slot){try{gt.destroySlots([slot])}catch(_){}}};
+ gt.cmd.push(()=>{
+  try{
+   slot=gt.defineOutOfPageSlot(unit,gt.enums.OutOfPageFormat.REWARDED);
+   if(!slot){alert("Thiết bị hoặc trang này chưa hỗ trợ quảng cáo có thưởng.");return}
+   slot.addService(gt.pubads());
+   const ready=e=>{if(e.slot!==slot)return;const shown=e.makeRewardedVisible();if(!shown){alert("Quảng cáo chưa thể hiển thị. Vui lòng thử lại.");cleanup()}};
+   const reward=e=>{if(e.slot!==slot||granted)return;granted=true;grantChapter(post,index);};
+   const closed=e=>{if(e.slot!==slot)return;finished=true;cleanup();if(granted)onGranted();else alert("Bạn đã đóng quảng cáo trước khi nhận thưởng. Chương vẫn đang khóa.")};
+   gt.pubads().addEventListener("rewardedSlotReady",ready);
+   gt.pubads().addEventListener("slotRenderEnded",e=>{if(e.slot===slot&&e.isEmpty){cleanup();alert("Hiện chưa có quảng cáo phù hợp. Chương vẫn đang khóa; bạn có thể thử lại sau.")}});
+   gt.pubads().addEventListener("rewardedSlotGranted",reward);
+   gt.pubads().addEventListener("rewardedSlotClosed",closed);
+   gt.enableServices();gt.display(slot);
+  }catch(error){console.error("Rewarded ad error",error);cleanup();alert("Không thể tải quảng cáo có thưởng.")}
+ });
+}
+function getViewSessionId(){
+ try{
+  let id=sessionStorage.getItem("storyorange-view-session");
+  if(!id){id=crypto.randomUUID();sessionStorage.setItem("storyorange-view-session",id)}
+  return id;
+ }catch(_){return crypto.randomUUID()}
+}
+async function recordStoryView(post,chapter){
+ if(!client||!post?.id)return;
+ const postKey="storyorange-view-post:"+post.id;
+ const chapterKey=chapter?.id?"storyorange-view-chapter:"+chapter.id:null;
+ let countPost=false,countChapter=false;
+ try{countPost=!sessionStorage.getItem(postKey);countChapter=!!chapterKey&&!sessionStorage.getItem(chapterKey)}
+ catch(_){countPost=true;countChapter=!!chapterKey}
+ if(!countPost&&!countChapter)return;
+ const session_id=getViewSessionId();
+ if(countPost){
+  const {error}=await client.from("story_view_events").insert({post_id:post.id,event_type:"post",session_id});
+  if(!error||error.code==="23505"){try{sessionStorage.setItem(postKey,"1")}catch(_){}}
+  else console.error("StoryOrange post view tracking:",error);
+ }
+ if(countChapter){
+  const {error}=await client.from("story_view_events").insert({post_id:post.id,chapter_id:chapter.id,event_type:"chapter",session_id});
+  if(!error||error.code==="23505"){try{sessionStorage.setItem(chapterKey,"1")}catch(_){}}
+  else console.error("StoryOrange chapter view tracking:",error);
+ }
+}
+function initTheme(){
+  if(localStorage.getItem("storyorange-theme")==="dark")document.body.classList.add("dark");
+  $("#themeToggle")?.addEventListener("click",()=>{document.body.classList.toggle("dark");localStorage.setItem("storyorange-theme",document.body.classList.contains("dark")?"dark":"light")});
+}
+function initMenu(){$("#menuToggle")?.addEventListener("click",()=>$("#mainNav")?.classList.toggle("open"))}
+function initCommon(){$("#year")&&($("#year").textContent=new Date().getFullYear());initTheme();initMenu()}
+function postExcerpt(post){return post.seo_description || plainText(post.intro_content || post.content || "").slice(0,180)}
+function cover(post){return post.image_url ? '<img loading="lazy" src="'+escapeHTML(post.image_url)+'" alt="'+escapeHTML(post.title)+'">' : '<span class="cover-symbol">'+(post.lang==="VI"?"✦":"✧")+'</span>'}
+function card(post){
+ const href="story.html?slug="+encodeURIComponent(post.slug);
+ const content=post.intro_content||post.content||"";
+ return '<article class="story-card"><a href="'+href+'"><div class="story-cover">'+cover(post)+'</div><div class="story-body"><div class="meta">'+escapeHTML(post.category||"Story")+' · '+escapeHTML(dateLabel(post.published_at||post.created_at))+' · '+escapeHTML(readTime(content))+'</div><h3>'+escapeHTML(post.title)+'</h3><p>'+escapeHTML(postExcerpt(post))+'</p><span class="read-link">READ STORY →</span></div></a></article>';
+}
+function renderHome(){
+ const grid=$("#storyGrid"); if(!grid)return;
+ const cats=[...new Set(stories.map(s=>s.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+ const filter=$("#categoryFilter");
+ if(filter){const previous=activeCategory;filter.innerHTML='<option value="all">All categories</option>'+cats.map(c=>'<option value="'+escapeHTML(c)+'">'+escapeHTML(c)+'</option>').join("");filter.value=cats.includes(previous)?previous:"all";activeCategory=filter.value;}
+ $("#categoryPills").innerHTML=["all",...cats].map(c=>'<button class="pill '+(activeCategory===c?'active':'')+'" data-cat="'+escapeHTML(c)+'">'+(c==="all"?"All stories":escapeHTML(c))+'</button>').join("");
+ const filtered=stories.filter(s=>(activeCategory==="all"||s.category===activeCategory)&&((s.title+" "+postExcerpt(s)+" "+(s.category||"")).toLowerCase().includes(query)));
+ const pages=Math.max(1,Math.ceil(filtered.length/perPage));page=Math.min(page,pages);
+ const shown=filtered.slice((page-1)*perPage,page*perPage);
+ grid.innerHTML=shown.map(card).join("");
+ mountAdSlots(document);
+ $("#emptyState").hidden=filtered.length>0;
+ $("#pagination").innerHTML=pages>1?Array.from({length:pages},(_,i)=>'<button class="page-btn '+(page===i+1?'active':'')+'" data-page="'+(i+1)+'">'+(i+1)+'</button>').join(""):"";
+ $("#categoryPills").querySelectorAll("[data-cat]").forEach(b=>b.addEventListener("click",()=>{activeCategory=b.dataset.cat;page=1;renderHome()}));
+ $("#pagination").querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>{page=Number(b.dataset.page);renderHome();$("#latest").scrollIntoView({behavior:"smooth"})}));
+}
+async function loadHome(){
+ if(!client){const status=$("#loadStatus");if(status)status.textContent="The reading service is not configured. Please try again later.";return}
+ const loadStatus=$("#loadStatus");if(loadStatus)loadStatus.textContent="Loading published stories…";
+ const {data,error}=await client.from("posts").select("id,title,slug,status,category,content,lang,post_type,image_url,seo_title,seo_description,views,published_at,created_at,featured,intro_content,skip_intro,audio_youtube_url").eq("status","published").order("featured",{ascending:false}).order("published_at",{ascending:false,nullsFirst:false}).order("created_at",{ascending:false});
+ if(error){console.error("StoryOrange load posts:",error);const status=$("#loadStatus");if(status)status.textContent="Stories could not be loaded right now. Please refresh in a moment.";return}
+ stories=data||[];const status=$("#loadStatus");if(status){status.hidden=stories.length>0;if(!stories.length)status.textContent="No published stories yet. New stories will appear here as soon as they are published.";}
+ renderHome();
+}
+function chapterRowsToContent(chapter){return chapter.content||""}
+async function renderStory(){
+ const host=$("#reader");if(!host)return;
+ if(!client){host.innerHTML='<div class="empty-state">The reading service is not configured. Please try again later.</div>';return}
+ const params=new URLSearchParams(location.search),slug=params.get("slug");
+ if(!slug){host.innerHTML='<div class="empty-state">Story not found. <a href="./">Return to the home page</a>.</div>';return}
+ const {data:post,error}=await client.from("posts").select("id,title,slug,category,content,lang,post_type,image_url,seo_title,seo_description,views,published_at,created_at,intro_content,skip_intro,audio_youtube_url").eq("slug",slug).eq("status","published").maybeSingle();
+ if(error||!post){console.error("StoryOrange story:",error);host.innerHTML='<div class="empty-state">This story is unavailable or has not been published. <a href="./">Browse published stories</a>.</div>';return}
+ const chapterResult=await client.from("post_chapters").select("id,chapter_number,title,slug,content,status,sort_order,published_at,views").eq("post_id",post.id).eq("status","published").order("sort_order",{ascending:true}).order("chapter_number",{ascending:true});
+ if(chapterResult.error){console.error("StoryOrange chapters:",chapterResult.error);host.innerHTML='<div class="empty-state">Chapters could not be loaded. Please try again later.</div>';return}
+ let chapters=chapterResult.data||[];
+ if(!chapters.length&&post.content)chapters=[{id:post.id,chapter_number:1,title:"Full story",content:post.content,sort_order:0}];
+ const requested=Math.max(1,Number(params.get("chapter")||1));
+ const activeIndex=Math.min(chapters.length-1,requested-1),current=chapters[activeIndex];
+ await recordStoryView(post,current&&current.id!==post.id?current:null);
+ document.title=(post.seo_title||post.title)+" — StoryOrange";
+ const meta=$('meta[name="description"]');if(meta)meta.content=post.seo_description||postExcerpt(post);
+ const saved=JSON.parse(localStorage.getItem("storyorange-saved")||"[]");
+ const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
+ const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
+ const audio=post.audio_youtube_url?'<p class="audio-note"><a href="'+escapeHTML(post.audio_youtube_url)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
+ const chapterTitle=current?current.title:"Coming soon";
+ const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
+ const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'LOCKED')+'</span></a>').join("");
+ const lockedPanel='<section class="locked-chapter-panel"><div class="lock-emblem">▣</div><p class="lock-kicker">THE NEXT PART IS WAITING</p><h2>This chapter is locked</h2><p>Choose to watch a rewarded ad to unlock this chapter, or return to an available chapter.</p><button class="unlock-button" id="unlockChapterBtn">Unlock chapter with an ad <span>→</span></button><small>Optional. You can close the ad at any time; no reward is given unless Google confirms completion.</small></section>';
+ host.innerHTML='<div class="reader-shell"><div class="reader-main"><div class="reader-brandline"><a class="reader-wordmark" href="./">storyorange</a><div class="reader-toplinks"><a href="blog.html">Blog</a><a href="terms.html">Terms and Conditions</a></div></div><div class="reader-breadcrumb"><a href="./">HOME</a><span>›</span><span>'+escapeHTML(post.category||'STORY')+'</span><span>›</span><span>'+escapeHTML(post.title)+'</span></div>'+
+ '<header class="story-heading">'+(post.image_url?'<img class="reader-cover" src="'+escapeHTML(post.image_url)+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><p>'+escapeHTML(post.seo_description||postExcerpt(post))+'</p><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
+ intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
+ '<div class="chapter-topbar"><div><small>NOW READING</small><strong>CHAPTER '+(activeIndex+1)+' <span>/ '+total+'</span></strong></div><div class="chapter-top-actions">'+nav('prevChapter','← PREVIOUS',activeIndex===0)+' '+nav('nextChapter','NEXT →',activeIndex===total-1)+'</div></div>'+
+ (locked?lockedPanel:'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+(current?safeRichText(chapterRowsToContent(current)):'<p>Chapters will be available soon.</p>')+'</article>')+
+ '<div class="ad-slot" data-ad-slot="story_inline"></div>'+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
+ '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div><div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div></section><div class="ad-slot" data-ad-slot="story_bottom"></div></div>'+
+ '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="./">← Browse all stories</a></aside></div>'+
+ (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>The rest of this story is locked</strong><span>Watch an optional rewarded ad to unlock this chapter.</span></div><button id="stickyUnlockBtn">Unlock now <b>→</b></button></div>':'');
+ mountAdSlots(host);
+ const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1);return}location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1)}};
+ ['prevChapter','prevBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex-1)));
+ ['nextChapter','nextBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex+1)));
+ const unlock=()=>requestRewardedUnlock(post,activeIndex,()=>location.reload());
+ $('#unlockChapterBtn')?.addEventListener('click',unlock);$('#stickyUnlockBtn')?.addEventListener('click',unlock);
+ $('#saveBtn')?.addEventListener('click',()=>{let list=JSON.parse(localStorage.getItem('storyorange-saved')||'[]');list=list.includes(post.id)?list.filter(x=>x!==post.id):[...list,post.id];localStorage.setItem('storyorange-saved',JSON.stringify(list));$('#saveBtn').textContent=list.includes(post.id)?'♥ SAVED':'♡ SAVE STORY'});
+ $('#shareBtn')?.addEventListener('click',async()=>{try{await navigator.share({title:post.title,url:location.href})}catch(e){try{await navigator.clipboard.writeText(location.href);$('#shareBtn').textContent='LINK COPIED'}catch(_){}}});
+ let size=19;$('#fontUp')?.addEventListener('click',()=>{size=Math.min(27,size+1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});$('#fontDown')?.addEventListener('click',()=>{size=Math.max(15,size-1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});
+}
+document.addEventListener("DOMContentLoaded",async()=>{
+ initCommon();
+ $("#searchInput")?.addEventListener("input",e=>{query=e.target.value.toLowerCase();page=1;renderHome()});
+ $("#categoryFilter")?.addEventListener("change",e=>{activeCategory=e.target.value;page=1;renderHome()});
+ $("#newsletterForm")?.addEventListener("submit",e=>{e.preventDefault();$("#newsletterMessage").textContent="Thanks for your interest! Email subscriptions are not enabled yet."});
+ await loadHome();
+ await renderStory();
+});
+})();
