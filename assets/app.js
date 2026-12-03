@@ -81,8 +81,28 @@ function mountAdSlots(root=document){
  loadAdsterraGlobalScripts();
 }
 function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
-function freeChapterCount(post){const total=Math.max(0,Number(post?._chapterCount)||0);return total?Math.max(1,Math.ceil(total*0.4)):1}
-function isChapterUnlocked(post,index){return index<freeChapterCount(post)||localStorage.getItem(unlockKey(post,index))==="1"}
+function chapterPreviewPercent(content){
+ const words=wordCount(content);
+ return Math.max(40,Math.min(70,Math.round(40+(words/2500)*30)));
+}
+function chapterPreviewHtml(content,percent){
+ const box=document.createElement("div");box.innerHTML=safeRichText(content);
+ const limit=Math.max(1,Math.ceil(wordCount(content)*percent/100));let used=0,cutoff=false;
+ const trim=node=>{
+  for(const child of Array.from(node.childNodes)){
+   if(cutoff){child.remove();continue}
+   if(child.nodeType===3){
+    const matches=Array.from(child.textContent.matchAll(/\\S+/g)),remaining=limit-used;
+    if(matches.length<=remaining){used+=matches.length;continue}
+    const last=matches[Math.max(0,remaining-1)];
+    child.textContent=remaining>0?child.textContent.slice(0,last.index+last[0].length):"";
+    used=limit;cutoff=true;
+   }else trim(child);
+  }
+ };
+ trim(box);return box.innerHTML;
+}
+function isChapterUnlocked(post,index){return localStorage.getItem(unlockKey(post,index))==="1"}
 function grantChapter(post,index){localStorage.setItem(unlockKey(post,index),"1")}
 async function requestRewardedUnlock(post,index,onGranted){
  const network=cfg.GAM_NETWORK_CODE,unit=cfg.GAM_REWARDED_AD_UNIT;
@@ -191,20 +211,20 @@ async function renderStory(){
  const meta=$('meta[name="description"]');if(meta)meta.content=post.seo_description||postExcerpt(post);
  const saved=JSON.parse(localStorage.getItem("storyorange-saved")||"[]");
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
+ const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
+ const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p>The remaining '+(100-previewPercent)+'% is reserved for a verified rewarded-ad unlock.</p><div class="ad-slot" data-ad-slot="story_inline"></div><small>Adsterra banners and pop-under ads can be displayed here, but they do not report a verified reward when viewed or clicked. We will not unlock content based on an ad click.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const chapterTitle=current?current.title:"Coming soon";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
- const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'LOCKED')+'</span></a>').join("");
- const lockedPanel='<section class="locked-chapter-panel"><div class="lock-emblem">▣</div><p class="lock-kicker">40% OF CHAPTERS ARE FREE</p><h2>This chapter is locked</h2><p>The first '+freeChapterCount(post)+' of '+total+' chapters are free. The remaining chapters are supported by Adsterra advertising.</p><small>These Adsterra placements are standard display and click-through ads. They do not provide a verified rewarded-view callback, so clicking or viewing an ad will not automatically unlock a chapter.</small></section>';
+ const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'PREVIEW')+'</span></a>').join("");
  host.innerHTML='<div class="reader-shell"><div class="reader-main"><div class="reader-brandline"><a class="reader-wordmark" href="./">storyorange</a><div class="reader-toplinks"><a href="blog.html">Blog</a><a href="terms.html">Terms and Conditions</a></div></div><div class="reader-breadcrumb"><a href="./">HOME</a><span>›</span><span>'+escapeHTML(post.category||'STORY')+'</span><span>›</span><span>'+escapeHTML(post.title)+'</span></div>'+
  '<header class="story-heading">'+(safeHttpsUrl(post.image_url)?'<img class="reader-cover" src="'+escapeHTML(safeHttpsUrl(post.image_url))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><p>'+escapeHTML(post.seo_description||postExcerpt(post))+'</p><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
  intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
  '<div class="chapter-topbar"><div><small>NOW READING</small><strong>CHAPTER '+(activeIndex+1)+' <span>/ '+total+'</span></strong></div><div class="chapter-top-actions">'+nav('prevChapter','← PREVIOUS',activeIndex===0)+' '+nav('nextChapter','NEXT →',activeIndex===total-1)+'</div></div>'+
- (locked?lockedPanel:'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+(current?safeRichText(chapterRowsToContent(current)):'<p>Chapters will be available soon.</p>')+'</article>')+
- '<div class="ad-slot" data-ad-slot="story_inline"></div>'+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
+ chapterMarkup+(locked?'':'<div class="ad-slot" data-ad-slot="story_inline"></div>')+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
  '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div><div class="ad-slot" data-ad-slot="adsterra_smartlink"></div></div>'+
- '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · '+freeChapterCount(post)+' free ('+Math.round(freeChapterCount(post)/Math.max(1,total)*100)+'%)</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="./">← Browse all stories</a></aside></div>'+
+ '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · 40–70% preview each</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="./">← Browse all stories</a></aside></div>'+
  (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Chapter locked</strong><span>40% of chapters are free. Adsterra supports this story.</span></div></div>':'');
  mountAdSlots(host);
  const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1);return}location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1)}};
