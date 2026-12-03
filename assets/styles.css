@@ -66,3 +66,9 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 .chapter-preview-gate>p:not(.lock-kicker){color:var(--muted);margin:0 0 16px}
 .chapter-preview-gate .adsterra-placement{margin:18px auto}
 .chapter-preview-gate small{display:block;max-width:650px;margin:14px auto 0;color:var(--muted);font-size:12px;line-height:1.6}
+
+
+/* Timed reading unlock */
+.reading-progress-track{width:100%;height:7px;margin:16px 0 18px;border-radius:99px;background:var(--line,rgba(255,255,255,.12));overflow:hidden}
+.reading-progress-track span{display:block;width:0;height:100%;border-radius:inherit;background:var(--accent,#f59e0b);transition:width .35s linear}
+.chapter-preview-gate [data-reading-status]{font-weight:600}
