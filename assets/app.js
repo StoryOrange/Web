@@ -104,6 +104,48 @@ function chapterPreviewHtml(content,percent){
 }
 function isChapterUnlocked(post,index){return localStorage.getItem(unlockKey(post,index))==="1"}
 function grantChapter(post,index){localStorage.setItem(unlockKey(post,index),"1")}
+const READING_UNLOCK_SECONDS=45;
+function readingProgressKey(post,index){return "storyorange-reading-seconds:"+post.id+":"+index}
+function startReadingUnlock(post,index,content){
+ const gate=document.querySelector(".chapter-preview-gate");
+ if(!gate||isChapterUnlocked(post,index))return;
+ const status=gate.querySelector("[data-reading-status]");
+ const bar=gate.querySelector("[data-reading-progress]");
+ let elapsed=Math.min(READING_UNLOCK_SECONDS,Math.max(0,Number(localStorage.getItem(readingProgressKey(post,index)))||0));
+ let last=Date.now(),timer=null,finished=false;
+ const paint=()=>{
+  const remaining=Math.max(0,READING_UNLOCK_SECONDS-elapsed);
+  if(status)status.textContent=remaining?("Continue reading — unlocks automatically in "+remaining+" seconds"):"Chapter unlocked";
+  if(bar)bar.style.width=Math.min(100,elapsed/READING_UNLOCK_SECONDS*100)+"%";
+ };
+ const finish=()=>{
+  if(finished)return;finished=true;stop();
+  grantChapter(post,index);
+  const article=document.querySelector("#chapterText");
+  if(article)article.innerHTML='<h2>'+escapeHTML(content.title||"Chapter")+'</h2>'+safeRichText(chapterRowsToContent(content));
+  document.querySelectorAll(".chapter-link.locked").forEach(link=>{
+   if(Number(new URL(link.href).searchParams.get("chapter"))===index+1){
+    link.classList.remove("locked");
+    const icon=link.querySelector(".chapter-link-icon"),state=link.querySelector(".chapter-link-state");
+    if(icon)icon.textContent="◉";if(state)state.textContent="READING";
+   }
+  });
+  const sticky=document.querySelector(".sticky-unlock-bar");if(sticky)sticky.remove();
+ };
+ const tick=()=>{
+  const now=Date.now();
+  if(document.visibilityState==="visible"&&now-last<5000){
+   elapsed=Math.min(READING_UNLOCK_SECONDS,elapsed+(now-last)/1000);
+   localStorage.setItem(readingProgressKey(post,index),String(Math.floor(elapsed)));
+  }
+  last=now;paint();
+  if(elapsed>=READING_UNLOCK_SECONDS)finish();
+ };
+ const stop=()=>{if(timer){clearInterval(timer);timer=null}};
+ const visibility=()=>{last=Date.now();if(document.visibilityState==="visible"&&!timer)timer=setInterval(tick,1000)};
+ document.addEventListener("visibilitychange",visibility);
+ timer=setInterval(tick,1000);paint();
+}
 async function requestRewardedUnlock(post,index,onGranted){
  const network=cfg.GAM_NETWORK_CODE,unit=cfg.GAM_REWARDED_AD_UNIT;
  if(!validAdValue(network)||!validAdValue(unit)){alert("Rewarded Ads chưa được cấu hình. Nội dung vẫn bị khóa cho đến khi đơn vị quảng cáo được thiết lập.");return}
@@ -213,7 +255,7 @@ async function renderStory(){
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
  const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
- const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p>The remaining '+(100-previewPercent)+'% is reserved for a verified rewarded-ad unlock.</p><div class="ad-slot" data-ad-slot="story_inline"></div><small>Adsterra banners and pop-under ads can be displayed here, but they do not report a verified reward when viewed or clicked. We will not unlock content based on an ad click.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
+ const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Keep reading to unlock the rest automatically.</p><div class="reading-progress-track"><span data-reading-progress></span></div><div class="ad-slot" data-ad-slot="story_inline"></div><small>Adsterra advertising is displayed separately. No click or ad interaction is required. The remaining chapter unlocks after 45 seconds of active reading.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
@@ -227,6 +269,7 @@ async function renderStory(){
  '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · 40–70% preview each</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="./">← Browse all stories</a></aside></div>'+
  (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Chapter locked</strong><span>40% of chapters are free. Adsterra supports this story.</span></div></div>':'');
  mountAdSlots(host);
+ if(locked&&current)startReadingUnlock(post,activeIndex,current);
  const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1);return}location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1)}};
  ['prevChapter','prevBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex-1)));
  ['nextChapter','nextBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex+1)));
