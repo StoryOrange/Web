@@ -59,7 +59,8 @@ function loadGPT(){
  });return gptLoading;
 }
 function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
-function isChapterUnlocked(post,index){return index===0||localStorage.getItem(unlockKey(post,index))==="1"}
+function freeChapterCount(post){const total=Math.max(0,Number(post?._chapterCount)||0);return total?Math.max(1,Math.ceil(total*0.4)):1}
+function isChapterUnlocked(post,index){return index<freeChapterCount(post)||localStorage.getItem(unlockKey(post,index))==="1"}
 function grantChapter(post,index){localStorage.setItem(unlockKey(post,index),"1")}
 async function requestRewardedUnlock(post,index,onGranted){
  const network=cfg.GAM_NETWORK_CODE,unit=cfg.GAM_REWARDED_AD_UNIT;
@@ -160,6 +161,7 @@ async function renderStory(){
  if(chapterResult.error){console.error("StoryOrange chapters:",chapterResult.error);host.innerHTML='<div class="empty-state">Chapters could not be loaded. Please try again later.</div>';return}
  let chapters=chapterResult.data||[];
  if(!chapters.length&&post.content)chapters=[{id:post.id,chapter_number:1,title:"Full story",content:post.content,sort_order:0}];
+ post._chapterCount=chapters.length;
  const requested=Math.max(1,Number(params.get("chapter")||1));
  const activeIndex=Math.min(chapters.length-1,requested-1),current=chapters[activeIndex];
  await recordStoryView(post,current&&current.id!==post.id?current:null);
@@ -172,7 +174,7 @@ async function renderStory(){
  const chapterTitle=current?current.title:"Coming soon";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
  const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'LOCKED')+'</span></a>').join("");
- const lockedPanel='<section class="locked-chapter-panel"><div class="lock-emblem">▣</div><p class="lock-kicker">THE NEXT PART IS WAITING</p><h2>This chapter is locked</h2><p>Choose to watch a rewarded ad to unlock this chapter, or return to an available chapter.</p><button class="unlock-button" id="unlockChapterBtn">Unlock chapter with an ad <span>→</span></button><small>Optional. You can close the ad at any time; no reward is given unless Google confirms completion.</small></section>';
+ const lockedPanel='<section class="locked-chapter-panel"><div class="lock-emblem">▣</div><p class="lock-kicker">40% OF CHAPTERS ARE FREE</p><h2>This chapter is locked</h2><p>The first '+freeChapterCount(post)+' of '+total+' chapters are free. Watch a rewarded ad to unlock this chapter and continue reading.</p><button class="unlock-button" id="unlockChapterBtn">Watch ad to unlock this chapter <span>→</span></button><small>Access is granted only after Google confirms the rewarded ad was completed. Each remaining chapter is unlocked separately on this device.</small></section>';
  host.innerHTML='<div class="reader-shell"><div class="reader-main"><div class="reader-brandline"><a class="reader-wordmark" href="./">storyorange</a><div class="reader-toplinks"><a href="blog.html">Blog</a><a href="terms.html">Terms and Conditions</a></div></div><div class="reader-breadcrumb"><a href="./">HOME</a><span>›</span><span>'+escapeHTML(post.category||'STORY')+'</span><span>›</span><span>'+escapeHTML(post.title)+'</span></div>'+
  '<header class="story-heading">'+(safeHttpsUrl(post.image_url)?'<img class="reader-cover" src="'+escapeHTML(safeHttpsUrl(post.image_url))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><p>'+escapeHTML(post.seo_description||postExcerpt(post))+'</p><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
  intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
@@ -180,8 +182,8 @@ async function renderStory(){
  (locked?lockedPanel:'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+(current?safeRichText(chapterRowsToContent(current)):'<p>Chapters will be available soon.</p>')+'</article>')+
  '<div class="ad-slot" data-ad-slot="story_inline"></div>'+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
  '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div><div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div></section><div class="ad-slot" data-ad-slot="story_bottom"></div></div>'+
- '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="./">← Browse all stories</a></aside></div>'+
- (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>The rest of this story is locked</strong><span>Watch an optional rewarded ad to unlock this chapter.</span></div><button id="stickyUnlockBtn">Unlock now <b>→</b></button></div>':'');
+ '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · '+freeChapterCount(post)+' free ('+Math.round(freeChapterCount(post)/Math.max(1,total)*100)+'%)</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="./">← Browse all stories</a></aside></div>'+
+ (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Unlock this chapter</strong><span>40% free · Watch a rewarded ad for each locked chapter.</span></div><button id="stickyUnlockBtn">Watch ad <b>→</b></button></div>':'');
  mountAdSlots(host);
  const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1);return}location.href='story.html?slug='+encodeURIComponent(post.slug)+'&chapter='+(n+1)}};
  ['prevChapter','prevBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex-1)));
