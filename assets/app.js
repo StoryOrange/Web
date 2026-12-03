@@ -92,7 +92,7 @@ function chapterPreviewHtml(content,percent){
   for(const child of Array.from(node.childNodes)){
    if(cutoff){child.remove();continue}
    if(child.nodeType===3){
-    const matches=Array.from(child.textContent.matchAll(/\\S+/g)),remaining=limit-used;
+    const matches=Array.from(child.textContent.matchAll(/\S+/g)),remaining=limit-used;
     if(matches.length<=remaining){used+=matches.length;continue}
     const last=matches[Math.max(0,remaining-1)];
     child.textContent=remaining>0?child.textContent.slice(0,last.index+last[0].length):"";
