@@ -26,37 +26,59 @@ const safeRichText = value => {
   if(window.DOMPurify)return DOMPurify.sanitize(source,{USE_PROFILES:{html:true},ADD_ATTR:["target","rel"]});
   return "<p>"+escapeHTML(source).replace(/\n/g,"</p><p>")+"</p>";
 };
-/* Standard display inventory: direct AdSense tags, never nested inside an iframe. */
-let adsenseLoaded=false;
-function validAdValue(value){return !!value && !String(value).includes("REPLACE_")}
-function loadAdsense(){
- const clientId=cfg.ADSENSE_CLIENT;
- if(adsenseLoaded||!/^ca-pub-\d{10,}$/.test(clientId||""))return false;
- const script=document.createElement("script");script.async=true;
- script.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+encodeURIComponent(clientId);
- script.crossOrigin="anonymous";document.head.appendChild(script);adsenseLoaded=true;return true;
+/* Adsterra placements supplied by the site owner. Third-party scripts are loaded only in their assigned containers. */
+const ADSTERRA_IFRAMES={
+ home_top_desktop:{key:"5a7c9f03a0d96f08fb2bb47d6aff23c1",width:728,height:90,src:"https://bauval.org/22/5a7c9f03a0d96f08fb2bb47d6aff23c1"},
+ home_top_mobile:{key:"5e548a0a65a79f42420633096bc3c9db",width:320,height:50,src:"https://bauval.org/22/5e548a0a65a79f42420633096bc3c9db"},
+ sidebar_medium:{key:"f7149c1b24b69e75001814a8a338863a",width:160,height:300,src:"https://bauval.org/22/f7149c1b24b69e75001814a8a338863a"},
+ sidebar_tall:{key:"bd91abb83aad8a0d14915d31058c72e0",width:160,height:600,src:"https://bauval.org/22/bd91abb83aad8a0d14915d31058c72e0"},
+ inline_rect:{key:"6e1cca65bc3c422bcb81d4d7b2d89e67",width:300,height:250,src:"https://bauval.org/22/6e1cca65bc3c422bcb81d4d7b2d89e67"},
+ footer_banner:{key:"d949ed6da94f26f4498af04a1fc15a87",width:468,height:60,src:"https://bauval.org/22/d949ed6da94f26f4498af04a1fc15a87"}
+};
+let adsterraQueue=Promise.resolve(),adsterraGlobalsLoaded=false;
+function loadAdsterraIframe(node,slot){
+ if(node.dataset.mounted==="1")return;
+ node.dataset.mounted="1";node.hidden=false;node.classList.add("adsterra-placement");
+ node.style.minHeight=slot.height+"px";
+ const frame=document.createElement("div");frame.className="adsterra-frame";frame.style.width=slot.width+"px";frame.style.height=slot.height+"px";frame.style.maxWidth="100%";frame.style.margin="0 auto";node.appendChild(frame);
+ adsterraQueue=adsterraQueue.then(()=>new Promise(resolve=>{
+  window.atOptions={key:slot.key,format:"iframe",height:slot.height,width:slot.width,params:{}};
+  const script=document.createElement("script");script.async=false;script.dataset.cfasync="false";script.src=slot.src;
+  script.onload=()=>resolve();script.onerror=()=>{console.warn("Adsterra ad failed to load:",slot.key);resolve()};
+  frame.appendChild(script);
+ }));
+}
+function loadAdsterraNative(node){
+ if(node.dataset.mounted==="1")return;
+ node.dataset.mounted="1";node.hidden=false;node.classList.add("adsterra-placement");
+ const container=document.createElement("div");container.id="container-7a6796445947a112153f3f4131579487";container.style.width="100%";node.appendChild(container);
+ const script=document.createElement("script");script.async=true;script.fetchPriority="high";script.dataset.cfasync="false";script.src="https://bauval.org/21/7a6796445947a112153f3f4131579487";node.appendChild(script);
+}
+function loadAdsterraSmartlink(node){
+ if(node.dataset.mounted==="1")return;
+ node.dataset.mounted="1";node.hidden=false;node.classList.add("adsterra-smartlink");
+ node.innerHTML='<span class="ad-label">SPONSORED</span><a href="https://araplhn.org/4/4377d20e05711066d5be8671872170a0" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore a sponsored offer ↗</a>';
+}
+function loadAdsterraGlobalScripts(){
+ if(adsterraGlobalsLoaded)return;adsterraGlobalsLoaded=true;
+ ["https://bauval.org/14/497dc70c9a5401a14d67c0de2835be20","https://abscloud.org/1/f2124de05c8da309d51aa99b32293c64"].forEach(src=>{
+  const script=document.createElement("script");script.async=true;script.dataset.cfasync="false";script.src=src;document.body.appendChild(script);
+ });
 }
 function mountAdSlots(root=document){
  root.querySelectorAll("[data-ad-slot]").forEach(node=>{
-  const slotId=cfg.ADSENSE_SLOTS?.[node.dataset.adSlot];
-  if(!validAdValue(cfg.ADSENSE_CLIENT)||!/^ca-pub-\d{10,}$/.test(cfg.ADSENSE_CLIENT)||!validAdValue(slotId)||!/^\d{5,}$/.test(String(slotId))){node.hidden=true;node.replaceChildren();return}
-  if(node.dataset.mounted==="1")return;
-  loadAdsense();node.hidden=false;node.dataset.mounted="1";
-  const ins=document.createElement("ins");ins.className="adsbygoogle";
-  ins.style.display="block";ins.style.minHeight="90px";ins.dataset.adClient=cfg.ADSENSE_CLIENT;ins.dataset.adSlot=slotId;
-  ins.dataset.adFormat="auto";ins.dataset.fullWidthResponsive="true";node.appendChild(ins);
-  try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(error){console.warn("AdSense slot not ready",error)}
+  const name=node.dataset.adSlot;
+  if(name==="home_top"||name==="story_top"){
+   loadAdsterraIframe(node,window.matchMedia("(max-width: 760px)").matches?ADSTERRA_IFRAMES.home_top_mobile:ADSTERRA_IFRAMES.home_top_desktop);
+  }else if(name==="home_inline"||name==="story_inline")loadAdsterraIframe(node,ADSTERRA_IFRAMES.inline_rect);
+  else if(name==="home_bottom"||name==="story_bottom")loadAdsterraIframe(node,ADSTERRA_IFRAMES.footer_banner);
+  else if(name==="reader_sidebar_medium")loadAdsterraIframe(node,ADSTERRA_IFRAMES.sidebar_medium);
+  else if(name==="reader_sidebar_tall")loadAdsterraIframe(node,ADSTERRA_IFRAMES.sidebar_tall);
+  else if(name==="adsterra_native")loadAdsterraNative(node);
+  else if(name==="adsterra_smartlink")loadAdsterraSmartlink(node);
+  else{node.hidden=true;node.replaceChildren()}
  });
-}
-let gptLoading=null;
-function loadGPT(){
- if(window.googletag?.apiReady)return Promise.resolve(true);
- if(gptLoading)return gptLoading;
- gptLoading=new Promise(resolve=>{
-  window.googletag=window.googletag||{cmd:[]};
-  const script=document.createElement("script");script.async=true;script.src="https://securepubads.g.doubleclick.net/tag/js/gpt.js";
-  script.onload=()=>resolve(true);script.onerror=()=>resolve(false);document.head.appendChild(script);
- });return gptLoading;
+ loadAdsterraGlobalScripts();
 }
 function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
 function freeChapterCount(post){const total=Math.max(0,Number(post?._chapterCount)||0);return total?Math.max(1,Math.ceil(total*0.4)):1}
