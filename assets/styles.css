@@ -39,3 +39,21 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Adsterra responsive ad presentation */
+.adsterra-placement{display:block!important;max-width:100%;margin:24px auto;text-align:center;overflow:hidden}
+.adsterra-frame{max-width:100%;overflow:hidden}
+.adsterra-frame iframe{display:block;max-width:100%;margin:0 auto;border:0}
+.adsterra-smartlink{display:flex!important;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:11px}
+.adsterra-smartlink .ad-label{font-size:9px;letter-spacing:1px;color:var(--muted);font-weight:800}
+.adsterra-smartlink a{color:var(--accent);text-decoration:underline;font-weight:700}
+.reader-sidebar .adsterra-placement{margin:14px auto;max-width:100%}
+.reader-sidebar .adsterra-frame{max-width:100%}
+.reader-sidebar .adsterra-frame iframe{max-width:100%}
+@media(max-width:760px){
+ .adsterra-placement{margin:16px auto}
+ .adsterra-frame{max-width:100%}
+ .adsterra-frame iframe{max-width:100%}
+ .reader-sidebar .adsterra-placement{display:none!important}
+}
