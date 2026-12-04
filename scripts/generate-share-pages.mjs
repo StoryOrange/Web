@@ -1,5 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import crypto from "node:crypto";
+import sharp from "sharp";
 
 const ROOT = process.cwd();
 const CONFIG = await fs.readFile(path.join(ROOT, "assets/supabase-config.js"), "utf8");
@@ -8,39 +10,26 @@ const KEY = CONFIG.match(/SUPABASE_PUBLISHABLE_KEY:\s*"([^"]+)"/)?.[1];
 if (!SUPABASE_URL || !KEY) throw new Error("Missing public Supabase configuration");
 
 const SITE = "https://storyorange.github.io/Web";
-const response = await fetch(
-  SUPABASE_URL + "/rest/v1/posts?select=title,slug,image_url,seo_title,seo_description,intro_content,content,status,updated_at,published_at&status=eq.published&order=updated_at.desc",
-  { headers: { apikey: KEY, Authorization: "Bearer " + KEY } }
-);
-if (!response.ok) throw new Error("Supabase query failed: " + response.status + " " + (await response.text()).slice(0, 500));
-const posts = await response.json();
+const PAGE_SIZE = 1000;
+const posts = [];
+for (let offset = 0; ; offset += PAGE_SIZE) {
+  const url = new URL(SUPABASE_URL + "/rest/v1/posts");
+  url.searchParams.set("select", "title,slug,aliases,image_url,seo_title,seo_description,intro_content,content,status,updated_at,published_at");
+  url.searchParams.set("status", "eq.published");
+  url.searchParams.set("order", "updated_at.desc");
+  const response = await fetch(url, {
+    headers: { apikey: KEY, Authorization: "Bearer " + KEY, "Range-Unit": "items", Range: `${offset}-${offset + PAGE_SIZE - 1}` }
+  });
+  if (!response.ok) throw new Error("Supabase query failed: " + response.status + " " + (await response.text()).slice(0, 500));
+  const batch = await response.json();
+  posts.push(...batch);
+  if (batch.length < PAGE_SIZE) break;
+}
 
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 }[c]));
 const plain = value => String(value ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
-const imageDimensions = (b, mime) => {
-  try {
-    if (mime === "image/png" && b.length > 24) return { width: b.readUInt32BE(16), height: b.readUInt32BE(20) };
-    if (mime === "image/gif" && b.length > 10) return { width: b.readUInt16LE(6), height: b.readUInt16LE(8) };
-    if (mime === "image/jpeg") {
-      let i = 2;
-      while (i + 9 < b.length) {
-        if (b[i] !== 0xff) { i++; continue; }
-        const marker = b[i + 1], len = b.readUInt16BE(i + 2);
-        if ([0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf].includes(marker)) {
-          return { width: b.readUInt16BE(i + 7), height: b.readUInt16BE(i + 5) };
-        }
-        if (!len || len < 2) break;
-        i += 2 + len;
-      }
-    }
-    if (mime === "image/webp" && b.toString("ascii", 12, 16) === "VP8X" && b.length >= 30) {
-      return { width: 1 + b.readUIntLE(24, 3), height: 1 + b.readUIntLE(27, 3) };
-    }
-  } catch {}
-  return null;
-};
 const shareSlug = slug => {
   if (slug.length <= 180) return slug;
   let hash = 2166136261;
@@ -48,78 +37,80 @@ const shareSlug = slug => {
   return slug.slice(0, 160) + "-" + (hash >>> 0).toString(36);
 };
 
-const generated = new Set();
-for (const post of posts) {
-  const slug = String(post.slug || "");
-  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) continue;
-  const routeSlug = shareSlug(slug);
-  const dir = path.join(ROOT, "s", routeSlug);
-  await fs.mkdir(dir, { recursive: true });
+async function buildSocialCover(sourceUrl) {
+  const response = await fetch(sourceUrl, { redirect: "follow" });
+  if (!response.ok) throw new Error("Cover download failed (" + response.status + "): " + sourceUrl);
+  const type = (response.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
+  if (!type.startsWith("image/")) throw new Error("Cover URL did not return an image (" + type + "): " + sourceUrl);
+  const input = Buffer.from(await response.arrayBuffer());
+  if (!input.length || input.length > 20 * 1024 * 1024) throw new Error("Cover image is empty or exceeds 20 MB: " + sourceUrl);
+  const metadata = await sharp(input, { failOn: "error" }).rotate().metadata();
+  if (!metadata.width || !metadata.height || metadata.width < 200 || metadata.height < 200) throw new Error("Cover must be at least 200x200 pixels: " + sourceUrl);
+  const background = await sharp(input).rotate().resize(1200, 630, { fit: "cover", position: "attention" }).blur(28).modulate({ brightness: 0.52 }).jpeg({ quality: 86 }).toBuffer();
+  const foreground = await sharp(input).rotate().resize(1120, 580, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+  const output = await sharp(background).composite([{ input: foreground, gravity: "centre" }]).jpeg({ quality: 90, mozjpeg: true }).toBuffer();
+  const hash = crypto.createHash("sha256").update(output).digest("hex").slice(0, 16);
+  return { bytes: output, fileName: "cover-" + hash + ".jpg", width: 1200, height: 630, sourceWidth: metadata.width, sourceHeight: metadata.height };
+}
 
-  const version = String(Date.parse(post.updated_at || post.published_at || "") || 1);
-  const pagePath = "/s/" + encodeURIComponent(routeSlug) + "/";
-  const pageUrl = SITE + pagePath + "?v=" + version;
-  const target = SITE + "/story.html?slug=" + encodeURIComponent(slug);
+const generated = new Set();
+const manifest = [];
+for (const post of posts) {
+  const canonicalSlug = String(post.slug || "");
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(canonicalSlug)) {
+    console.warn("Skipping published post with invalid slug:", canonicalSlug || "(empty)");
+    continue;
+  }
+  const aliases = Array.isArray(post.aliases) ? post.aliases : [];
+  const routeSlugs = [canonicalSlug, ...aliases.map(x => String(x || "").trim())]
+    .filter((value, index, array) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value) && array.indexOf(value) === index);
   const title = post.seo_title || post.title || "StoryOrange";
   const description = (post.seo_description || plain(post.intro_content || post.content).slice(0, 220) || "Read this story on StoryOrange.").slice(0, 300);
-  let image = "", imageType = "", dimensions = null;
-  try {
-    const parsed = new URL(String(post.image_url || ""));
-    if (parsed.protocol === "https:") {
-      const remoteImage = parsed.href;
-      const imageResponse = await fetch(remoteImage, { headers: { "User-Agent": "StoryOrangeSharePageGenerator/1.0" } });
-      if (imageResponse.ok) {
-        const mime = (imageResponse.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
-        const ext = ({ "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif" })[mime];
-        if (ext) {
-          const bytes = Buffer.from(await imageResponse.arrayBuffer());
-          if (bytes.length > 0 && bytes.length <= 8 * 1024 * 1024) {
-            const filename = "cover." + ext;
-            await fs.writeFile(path.join(dir, filename), bytes);
-            image = SITE + pagePath + filename + "?v=" + version;
-            imageType = mime;
-            dimensions = imageDimensions(bytes, mime);
-          }
-        }
-      }
-      if (!image) image = remoteImage;
+  const sourceImage = String(post.image_url || "");
+  let socialCover = null;
+  if (sourceImage) {
+    try {
+      socialCover = await buildSocialCover(sourceImage);
+    } catch (error) {
+      console.warn("Could not prepare social cover for " + canonicalSlug + ": " + error.message);
     }
-  } catch (error) {
-    console.warn("Could not mirror cover for " + slug + ": " + error.message);
   }
-  const imageMeta = image ? `<meta property="og:image" content="${esc(image)}"><meta property="og:image:secure_url" content="${esc(image)}"><meta property="og:image:type" content="${esc(imageType || "image/jpeg")}">${dimensions ? `<meta property="og:image:width" content="${dimensions.width}"><meta property="og:image:height" content="${dimensions.height}">` : ""}<meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(image)}">` : '<meta name="twitter:card" content="summary">';
-
-  const html = `<!doctype html>
+  const readerUrl = SITE + "/story.html?slug=" + encodeURIComponent(canonicalSlug);
+  for (const routeSourceSlug of routeSlugs) {
+    const routeSlug = shareSlug(routeSourceSlug);
+    if (generated.has(routeSlug)) throw new Error("Duplicate share route slug or alias: " + routeSlug);
+    generated.add(routeSlug);
+    const dir = path.join(ROOT, "s", routeSlug);
+    await fs.mkdir(dir, { recursive: true });
+    const shareUrl = SITE + "/s/" + encodeURIComponent(routeSlug) + "/";
+    const coverUrl = socialCover ? shareUrl + socialCover.fileName : sourceImage;
+    if (socialCover) await fs.writeFile(path.join(dir, socialCover.fileName), socialCover.bytes);
+    const html = `<!doctype html>
 <!-- STORYORANGE_GENERATED_SHARE_PAGE -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)} — StoryOrange</title>
-<meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${esc(pageUrl)}">
+<title>${esc(title)} — StoryOrange</title><meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${esc(shareUrl)}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="StoryOrange">
-<meta property="og:url" content="${esc(pageUrl)}"><meta property="og:title" content="${esc(title)}">
+<meta property="og:url" content="${esc(shareUrl)}"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-${imageMeta}
+${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta property="og:image:secure_url" content="${esc(coverUrl)}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(coverUrl)}">` : '<meta name="twitter:card" content="summary">'}
 <meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}">
-<script>const target=new URL(${JSON.stringify(target)});const chapter=new URLSearchParams(location.search).get("chapter");if(chapter&&/^[1-9][0-9]*$/.test(chapter))target.searchParams.set("chapter",chapter);location.replace(target.href);</script>
-</head><body><p>Opening <a href="${esc(target)}">${esc(title)}</a>…</p></body></html>`;
-  await fs.writeFile(path.join(dir, "index.html"), html, "utf8");
-  generated.add(routeSlug);
-  console.log(`Generated share page: /s/${routeSlug}/ -> /story.html?slug=${slug}`);
+<script>const shareTarget=new URL(${JSON.stringify(readerUrl)});const chapter=new URLSearchParams(location.search).get("chapter");if(chapter&&/^[1-9][0-9]*$/.test(chapter))shareTarget.searchParams.set("chapter",chapter);location.replace(shareTarget.href);</script>
+</head><body><p>Opening <a href="${esc(readerUrl)}">${esc(title)}</a>…</p></body></html>`;
+    await fs.writeFile(path.join(dir, "index.html"), html, "utf8");
+    manifest.push({ slug: routeSourceSlug, canonicalSlug, routeSlug, title, shareUrl, readerUrl, isAlias: routeSourceSlug !== canonicalSlug, hasCover: !!coverUrl, coverUrl: coverUrl || null, sourceCoverUrl: sourceImage || null, coverWidth: socialCover?.width || null, coverHeight: socialCover?.height || null, sourceWidth: socialCover?.sourceWidth || null, sourceHeight: socialCover?.sourceHeight || null });
+  }
 }
-
-const root = path.join(ROOT, "s");
-await fs.mkdir(root, { recursive: true });
-for (const entry of await fs.readdir(root, { withFileTypes: true })) {
+const shareRoot = path.join(ROOT, "s");
+await fs.mkdir(shareRoot, { recursive: true });
+await fs.writeFile(path.join(shareRoot, "share-manifest.json"), JSON.stringify({ generatedAt: new Date().toISOString(), count: manifest.length, stories: manifest }, null, 2) + "\n", "utf8");
+for (const entry of await fs.readdir(shareRoot, { withFileTypes: true })) {
   if (!entry.isDirectory() || generated.has(entry.name)) continue;
-  const file = path.join(root, entry.name, "index.html");
+  const file = path.join(shareRoot, entry.name, "index.html");
   try {
     const old = await fs.readFile(file, "utf8");
-    if (old.includes("STORYORANGE_GENERATED_SHARE_PAGE")) {
-      await fs.rm(path.join(root, entry.name), { recursive: true, force: true });
-    }
+    if (old.includes("STORYORANGE_GENERATED_SHARE_PAGE")) await fs.rm(path.join(shareRoot, entry.name), { recursive: true, force: true });
   } catch {}
 }
-console.log(`Generated ${generated.size} story share pages.`);
-
-// Keep static preview pages synchronized with newly published stories.
-// This generator writes /s/<slug>/index.html into the GitHub Pages artifact.
+console.log(`Generated ${manifest.length} share pages from published CMS stories.`);
+console.log(`Prepared ${manifest.filter(x => x.hasCover).length}/${manifest.length} social cover images as local 1200x630 JPEGs.`);
