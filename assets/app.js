@@ -239,7 +239,9 @@ function chapterImageMarkup(chapter){
  return image?'<figure class="chapter-image" style="margin:18px 0 24px"><img src="'+escapeHTML(image)+'" alt="'+escapeHTML(chapter?.title||"Chapter illustration")+'" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:680px;object-fit:contain;border-radius:14px"></figure>':"";
 }
 function shareStoryUrl(slug){
- return String(cfg.SUPABASE_URL||"").replace(/\/$/,"")+"/functions/v1/story-share?slug="+encodeURIComponent(slug);
+ let routeSlug=String(slug||"");
+ if(routeSlug.length>180){let hash=2166136261;for(let i=0;i<routeSlug.length;i++){hash^=routeSlug.charCodeAt(i);hash=Math.imul(hash,16777619)}routeSlug=routeSlug.slice(0,160)+"-"+(hash>>>0).toString(36)}
+ return location.origin+"/Web/s/"+encodeURIComponent(routeSlug)+"/";
 }
 async function renderStory(){
  const host=$("#reader");if(!host)return;
