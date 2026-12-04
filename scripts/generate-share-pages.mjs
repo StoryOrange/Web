@@ -74,3 +74,5 @@ for (const entry of await fs.readdir(root, { withFileTypes: true })) {
   } catch {}
 }
 console.log(`Generated ${generated.size} story share pages.`);
+
+// Keep static preview pages synchronized with newly published stories.
