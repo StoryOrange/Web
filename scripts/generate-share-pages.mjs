@@ -103,7 +103,7 @@ ${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta propert
 </body></html>`;
 
     await fs.writeFile(path.join(dir, "index.html"), html, "utf8");
-    manifest.push({ slug: routeSourceSlug, canonicalSlug, routeSlug, title, shareUrl, readerUrl, isAlias: routeSourceSlug !== canonicalSlug, hasCover: !!coverUrl, coverUrl: coverUrl || null, sourceCoverUrl: sourceImage || null, coverWidth: socialCover?.width || null, coverHeight: socialCover?.height || null, sourceWidth: socialCover?.sourceWidth || null, sourceHeight: socialCover?.sourceHeight || null });
+    manifest.push({ slug: routeSourceSlug, canonicalSlug, routeSlug, title, shareUrl, isAlias: routeSourceSlug !== canonicalSlug, hasCover: !!coverUrl, coverUrl: coverUrl || null, sourceCoverUrl: sourceImage || null, coverWidth: socialCover?.width || null, coverHeight: socialCover?.height || null, sourceWidth: socialCover?.sourceWidth || null, sourceHeight: socialCover?.sourceHeight || null });
   }
 }
 const shareRoot = path.join(ROOT, "s");
