@@ -1,1 +1,15 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Page not found — StoryOrange</title><link rel="stylesheet" href="assets/styles.css"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="manifest" href="site.webmanifest"></head><body><main class="wrap legal"><span class="eyebrow">404</span><h1>Page not found</h1><p>The page you are looking for may have moved or is no longer available.</p><a class="button" href="./">Return to StoryOrange</a></main></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Page not found — StoryOrange</title><link rel="stylesheet" href="assets/styles.css"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="manifest" href="site.webmanifest"></head><body><main class="wrap legal"><span class="eyebrow">404</span><h1>Page not found</h1><p>The page you are looking for may have moved or is no longer available.</p><a class="button" href="./">Return to StoryOrange</a></main><script>
+(function () {
+  var parts = location.pathname.split("/").filter(Boolean);
+  if (parts.length >= 3 && parts[0].toLowerCase() === "web" && parts[1] === "s") {
+    var slug = decodeURIComponent(parts[2]);
+    if (/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+      var target = new URL("/Web/story.html", location.origin);
+      target.searchParams.set("slug", slug);
+      var chapter = new URLSearchParams(location.search).get("chapter");
+      if (chapter && /^[1-9][0-9]*$/.test(chapter)) target.searchParams.set("chapter", chapter);
+      location.replace(target.href);
+    }
+  }
+})();
+</script></body></html>
