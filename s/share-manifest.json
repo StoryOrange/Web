@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-04T15:47:17.963Z",
+  "generatedAt": "2026-12-04T16:45:09.395Z",
   "count": 20,
   "stories": [
+    {
+      "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
+      "canonicalSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
+      "routeSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
+      "title": "\"My Husband Tied My Paralyzed Legs to His Car and Dragged Me Across the Yard While Our Friends Laughed. But He Forgot One Thing: I Still Had a Voice.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/cover-39d888d8f2b1c44e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/fad62548-7b9e-4037-8a08-d6fb1380a39e-795189518_122103400160558905_1807045276611167077_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "my-husband-s-mistress-slapped-me-outside-the-courtroom-he-told-me-to-let-it-go-then-the-judge-walked-in-and-everyone-froze",
       "canonicalSlug": "my-husband-s-mistress-slapped-me-outside-the-courtroom-he-told-me-to-let-it-go-then-the-judge-walked-in-and-everyone-froze",
@@ -42,21 +57,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/my-daughter-was-fighting-for-her-life-in-the-icu-my-husband-was-drinking-champagne-on-my-yacht/cover-a0d62921c9f5c904.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/bcb73b64-22f4-4a9c-83fe-dedd99272e39-8_-_nguyen_toan.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
-      "canonicalSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
-      "routeSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
-      "title": "\"My Husband Tied My Paralyzed Legs to His Car and Dragged Me Across the Yard While Our Friends Laughed. But He Forgot One Thing: I Still Had a Voice.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/cover-39d888d8f2b1c44e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/fad62548-7b9e-4037-8a08-d6fb1380a39e-795189518_122103400160558905_1807045276611167077_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
