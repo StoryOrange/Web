@@ -30,6 +30,7 @@ jobs:
           test -s assets/styles.css
           test -s assets/supabase-config.js
           node -e 'const fs=require("fs"); const s=fs.readFileSync("assets/supabase-config.js","utf8"); const m=s.match(/SUPABASE_PUBLISHABLE_KEY\s*:\s*["\x27]([^"\x27]+)["\x27]/); if (!m || /service_role|sb_secret_/i.test(m[1])) process.exit(1);'
+# Rebuild static Open Graph pages from published CMS stories on every deployment and every five minutes.
       - name: Generate story share pages from current CMS posts
         run: node scripts/generate-share-pages.mjs
       - name: Prepare Pages artifact
