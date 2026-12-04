@@ -75,7 +75,6 @@ for (const post of posts) {
       console.warn("Could not prepare social cover for " + canonicalSlug + ": " + error.message);
     }
   }
-  const readerUrl = SITE + "/story.html?slug=" + encodeURIComponent(canonicalSlug);
   for (const routeSourceSlug of routeSlugs) {
     const routeSlug = shareSlug(routeSourceSlug);
     if (generated.has(routeSlug)) throw new Error("Duplicate share route slug or alias: " + routeSlug);
@@ -87,16 +86,22 @@ for (const post of posts) {
     if (socialCover) await fs.writeFile(path.join(dir, socialCover.fileName), socialCover.bytes);
     const html = `<!doctype html>
 <!-- STORYORANGE_GENERATED_SHARE_PAGE -->
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)} — StoryOrange</title><meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${esc(shareUrl)}">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>${esc(title)} — StoryOrange</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#fff9f2">
+<link rel="canonical" href="${esc(shareUrl)}"><link rel="stylesheet" href="../../assets/styles.css">
 <meta property="og:type" content="article"><meta property="og:site_name" content="StoryOrange">
 <meta property="og:url" content="${esc(shareUrl)}"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 ${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta property="og:image:secure_url" content="${esc(coverUrl)}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(coverUrl)}">` : '<meta name="twitter:card" content="summary">'}
 <meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}">
-<script>const shareTarget=new URL(${JSON.stringify(readerUrl)});const chapter=new URLSearchParams(location.search).get("chapter");if(chapter&&/^[1-9][0-9]*$/.test(chapter))shareTarget.searchParams.set("chapter",chapter);location.replace(shareTarget.href);</script>
-</head><body><p>Opening <a href="${esc(readerUrl)}">${esc(title)}</a>…</p></body></html>`;
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script><script src="../../assets/supabase-config.js"></script><script defer src="../../assets/app.js?v=20261204-direct-share-reader"></script>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg"><link rel="manifest" href="../../site.webmanifest"></head>
+<body data-story-slug="${esc(canonicalSlug)}">
+<header class="site-header"><div class="nav wrap"><a class="brand" href="/Web/"><span class="brand-mark">O</span> StoryOrange</a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><nav id="mainNav"><a href="/Web/">Home</a><a href="/Web/#latest">Latest stories</a><a href="/Web/blog.html">Blog</a><a href="/Web/about.html">About</a><a href="/Web/contact.html">Contact</a></nav><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button></div></header>
+<main class="wrap reader-wrap"><div id="reader"><div class="status-message">Loading story…</div></div></main>
+<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="/Web/"><span class="brand-mark">O</span> StoryOrange</a><div class="footer-links"><a href="/Web/privacy.html">Privacy</a><a href="/Web/terms.html">Terms</a><a href="/Web/contact.html">Contact</a></div><small>© <span id="year"></span> StoryOrange.</small></div></footer>
+</body></html>`;
+
     await fs.writeFile(path.join(dir, "index.html"), html, "utf8");
     manifest.push({ slug: routeSourceSlug, canonicalSlug, routeSlug, title, shareUrl, readerUrl, isAlias: routeSourceSlug !== canonicalSlug, hasCover: !!coverUrl, coverUrl: coverUrl || null, sourceCoverUrl: sourceImage || null, coverWidth: socialCover?.width || null, coverHeight: socialCover?.height || null, sourceWidth: socialCover?.sourceWidth || null, sourceHeight: socialCover?.sourceHeight || null });
   }
