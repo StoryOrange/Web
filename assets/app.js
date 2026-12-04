@@ -122,7 +122,7 @@ function startReadingUnlock(post,index,content){
   if(finished)return;finished=true;stop();
   grantChapter(post,index);
   const article=document.querySelector("#chapterText");
-  if(article)article.innerHTML='<h2>'+escapeHTML(content.title||"Chapter")+'</h2>'+safeRichText(chapterRowsToContent(content));
+  if(article)article.innerHTML='<h2>'+escapeHTML(content.title||"Chapter")+'</h2>'+chapterImageMarkup(content)+safeRichText(chapterRowsToContent(content));
   document.querySelectorAll(".chapter-link.locked").forEach(link=>{
    if(Number(new URL(link.href).searchParams.get("chapter"))===index+1){
     link.classList.remove("locked");
@@ -234,6 +234,13 @@ async function loadHome(){
  renderHome();
 }
 function chapterRowsToContent(chapter){return chapter.content||""}
+function chapterImageMarkup(chapter){
+ const image=safeHttpsUrl(chapter?.image_url);
+ return image?'<figure class="chapter-image" style="margin:18px 0 24px"><img src="'+escapeHTML(image)+'" alt="'+escapeHTML(chapter?.title||"Chapter illustration")+'" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:680px;object-fit:contain;border-radius:14px"></figure>':"";
+}
+function shareStoryUrl(slug){
+ return String(cfg.SUPABASE_URL||"").replace(/\/$/,"")+"/functions/v1/story-share?slug="+encodeURIComponent(slug);
+}
 async function renderStory(){
  const host=$("#reader");if(!host)return;
  if(!client){host.innerHTML='<div class="empty-state">The reading service is not configured. Please try again later.</div>';return}
@@ -241,7 +248,7 @@ async function renderStory(){
  if(!slug){host.innerHTML='<div class="empty-state">Story not found. <a href="./">Return to the home page</a>.</div>';return}
  const {data:post,error}=await client.from("posts").select("id,title,slug,category,content,lang,post_type,image_url,seo_title,seo_description,views,published_at,created_at,intro_content,skip_intro,audio_youtube_url").eq("slug",slug).eq("status","published").maybeSingle();
  if(error||!post){console.error("StoryOrange story:",error);host.innerHTML='<div class="empty-state">This story is unavailable or has not been published. <a href="./">Browse published stories</a>.</div>';return}
- const chapterResult=await client.from("post_chapters").select("id,chapter_number,title,slug,content,status,sort_order,published_at,views").eq("post_id",post.id).eq("status","published").order("sort_order",{ascending:true}).order("chapter_number",{ascending:true});
+ const chapterResult=await client.from("post_chapters").select("id,chapter_number,title,slug,content,image_url,status,sort_order,published_at,views").eq("post_id",post.id).eq("status","published").order("sort_order",{ascending:true}).order("chapter_number",{ascending:true});
  if(chapterResult.error){console.error("StoryOrange chapters:",chapterResult.error);host.innerHTML='<div class="empty-state">Chapters could not be loaded. Please try again later.</div>';return}
  let chapters=chapterResult.data||[];
  if(!chapters.length&&post.content)chapters=[{id:post.id,chapter_number:1,title:"Full story",content:post.content,sort_order:0}];
@@ -255,7 +262,7 @@ async function renderStory(){
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
  const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
- const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Keep reading to unlock the rest automatically.</p><div class="reading-progress-track"><span data-reading-progress></span></div><div class="ad-slot" data-ad-slot="story_inline"></div><small>Adsterra advertising is displayed separately. No click or ad interaction is required. The remaining chapter unlocks after 45 seconds of active reading.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
+ const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Keep reading to unlock the rest automatically.</p><div class="reading-progress-track"><span data-reading-progress></span></div><div class="ad-slot" data-ad-slot="story_inline"></div><small>Adsterra advertising is displayed separately. No click or ad interaction is required. The remaining chapter unlocks after 45 seconds of active reading.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
@@ -276,7 +283,7 @@ async function renderStory(){
  const unlock=()=>requestRewardedUnlock(post,activeIndex,()=>location.reload());
  $('#unlockChapterBtn')?.addEventListener('click',unlock);$('#stickyUnlockBtn')?.addEventListener('click',unlock);
  $('#saveBtn')?.addEventListener('click',()=>{let list=JSON.parse(localStorage.getItem('storyorange-saved')||'[]');list=list.includes(post.id)?list.filter(x=>x!==post.id):[...list,post.id];localStorage.setItem('storyorange-saved',JSON.stringify(list));$('#saveBtn').textContent=list.includes(post.id)?'♥ SAVED':'♡ SAVE STORY'});
- $('#shareBtn')?.addEventListener('click',async()=>{try{await navigator.share({title:post.title,url:location.href})}catch(e){try{await navigator.clipboard.writeText(location.href);$('#shareBtn').textContent='LINK COPIED'}catch(_){}}});
+ $('#shareBtn')?.addEventListener('click',async()=>{try{await navigator.share({title:post.title,url:shareStoryUrl(post.slug)})}catch(e){try{await navigator.clipboard.writeText(location.href);$('#shareBtn').textContent='LINK COPIED'}catch(_){}}});
  let size=19;$('#fontUp')?.addEventListener('click',()=>{size=Math.min(27,size+1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});$('#fontDown')?.addEventListener('click',()=>{size=Math.max(15,size-1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});
 }
 document.addEventListener("DOMContentLoaded",async()=>{
