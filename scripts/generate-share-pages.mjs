@@ -59,6 +59,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}"><meta property="og:
 </head><body><p>Opening <a href="${esc(target)}">${esc(title)}</a>…</p></body></html>`;
   await fs.writeFile(path.join(dir, "index.html"), html, "utf8");
   generated.add(routeSlug);
+  console.log(`Generated share page: /s/${routeSlug}/ -> /story.html?slug=${slug}`);
 }
 
 const root = path.join(ROOT, "s");
