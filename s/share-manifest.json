@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:41:08.839Z",
+  "generatedAt": "2026-12-05T13:54:50.980Z",
   "count": 25,
   "stories": [
     {
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "canonicalSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "routeSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "title": "\"SHE SAVED HER EX-LOVER'S LIFE IN FRONT OF 200 GUESTS—BUT THE FIANCÉE WHO SCREAMED 'GET AWAY' WAS HIDING A DEADLY SECRET\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/cover-3ed6ffc301d698fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/769b4bdf-d7e0-4d73-b0dd-2aa80b4834a9-8585467b-c1de-447a-b291-f8b1b15ff4b8.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 466,
+      "sourceHeight": 631
     },
     {
       "slug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
@@ -61,21 +76,6 @@
       "coverHeight": null,
       "sourceWidth": null,
       "sourceHeight": null
-    },
-    {
-      "slug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "canonicalSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "routeSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "title": "\"SHE SAVED HER EX-LOVER'S LIFE IN FRONT OF 200 GUESTS—BUT THE FIANCÉE WHO SCREAMED 'GET AWAY' WAS HIDING A DEADLY SECRET\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/cover-3ed6ffc301d698fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/769b4bdf-d7e0-4d73-b0dd-2aa80b4834a9-8585467b-c1de-447a-b291-f8b1b15ff4b8.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 466,
-      "sourceHeight": 631
     },
     {
       "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
