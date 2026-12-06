@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:20:05.532Z",
+  "generatedAt": "2026-12-06T01:45:17.507Z",
   "count": 25,
   "stories": [
     {
@@ -18,19 +18,19 @@
       "sourceHeight": 621
     },
     {
-      "slug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "canonicalSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "routeSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "title": "\"SHE SAVED HER EX-LOVER'S LIFE IN FRONT OF 200 GUESTS—BUT THE FIANCÉE WHO SCREAMED 'GET AWAY' WAS HIDING A DEADLY SECRET\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/",
+      "slug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
+      "canonicalSlug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
+      "routeSlug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
+      "title": "\"My Mistress Was Still Asleep in Our Bed When a Lawyer Told Me My Wife Had Divorced Me Yesterday\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/cover-3ed6ffc301d698fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/769b4bdf-d7e0-4d73-b0dd-2aa80b4834a9-8585467b-c1de-447a-b291-f8b1b15ff4b8.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday/cover-889843d03cedba56.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/a7226245-6f83-45f3-bc2b-08f931abbec7-7_-_nguyen_toan.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 466,
-      "sourceHeight": 631
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
@@ -46,6 +46,21 @@
       "coverHeight": 630,
       "sourceWidth": 464,
       "sourceHeight": 626
+    },
+    {
+      "slug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "canonicalSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "routeSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "title": "\"SHE SAVED HER EX-LOVER'S LIFE IN FRONT OF 200 GUESTS—BUT THE FIANCÉE WHO SCREAMED 'GET AWAY' WAS HIDING A DEADLY SECRET\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/cover-3ed6ffc301d698fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/769b4bdf-d7e0-4d73-b0dd-2aa80b4834a9-8585467b-c1de-447a-b291-f8b1b15ff4b8.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 466,
+      "sourceHeight": 631
     },
     {
       "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
@@ -106,21 +121,6 @@
       "coverHeight": 630,
       "sourceWidth": 1087,
       "sourceHeight": 1447
-    },
-    {
-      "slug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
-      "canonicalSlug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
-      "routeSlug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
-      "title": "\"My Mistress Was Still Asleep in Our Bed When a Lawyer Told Me My Wife Had Divorced Me Yesterday\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday/cover-889843d03cedba56.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/a7226245-6f83-45f3-bc2b-08f931abbec7-7_-_nguyen_toan.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "my-husband-s-mistress-slapped-me-outside-the-courtroom-he-told-me-to-let-it-go-then-the-judge-walked-in-and-everyone-froze",
