@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-06T04:49:23.062Z",
-  "count": 29,
+  "generatedAt": "2026-12-06T05:47:58.521Z",
+  "count": 30,
   "stories": [
+    {
+      "slug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "canonicalSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "routeSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "title": "\"My wife begged me to come home. I turned my phone facedown and raised my champagne.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/cover-a81aca65ea7cf141.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/8969dc4d-f209-4ae0-b8a4-c395ca1a1dc3-939706502_122130286725423781_3254866321911357236_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -16,21 +31,6 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
-    },
-    {
-      "slug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
-      "canonicalSlug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
-      "routeSlug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
-      "title": "\"The Receptionist Gave Me the Wrong Key. I Walked Into a Billionaire's Room, and Three Weeks Later, Three Pregnancy Tests Changed My Life.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/cover-f8893b488b6b740a.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/704019d1-f38f-4c23-8afa-c0879d3d0bcc-939641116_122136823713364479_2801750004469967892_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
@@ -57,6 +57,21 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/put-me-on-speaker-my-billionaire-father-in-law-said-4-words-and-my-husband-s-face-turned-ghost-white/cover-24daaa158202d382.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/343a8d0b-3079-4830-a518-5286a0c6f07c-939720963_122130316743423781_7622316237459257384_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
+      "canonicalSlug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
+      "routeSlug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
+      "title": "\"The Receptionist Gave Me the Wrong Key. I Walked Into a Billionaire's Room, and Three Weeks Later, Three Pregnancy Tests Changed My Life.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/cover-f8893b488b6b740a.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/704019d1-f38f-4c23-8afa-c0879d3d0bcc-939641116_122136823713364479_2801750004469967892_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
