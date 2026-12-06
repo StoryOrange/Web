@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-12-06T02:42:14.830Z",
-  "count": 26,
+  "generatedAt": "2026-12-06T03:42:33.030Z",
+  "count": 27,
   "stories": [
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
+    },
+    {
+      "slug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
+      "canonicalSlug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
+      "routeSlug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
+      "title": "\"I Thanked My Husband's Mistress In Front Of 500 Employees at 3:17 A.M. — By Morning, His Whole Empire Was Shaking\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking/cover-204ea3a8379a75d8.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/7249b739-0324-4601-b7a0-ef5eb337daf7-939719817_122130321675423781_7747681675659228271_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
+      "canonicalSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
+      "routeSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
+      "title": "\"My Husband Tied My Paralyzed Legs to His Car and Dragged Me Across the Yard While Our Friends Laughed. But He Forgot One Thing: I Still Had a Voice.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/cover-39d888d8f2b1c44e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/fad62548-7b9e-4037-8a08-d6fb1380a39e-795189518_122103400160558905_1807045276611167077_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
       "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
@@ -31,21 +76,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
     },
     {
       "slug": "how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him",
@@ -91,21 +121,6 @@
       "coverHeight": 630,
       "sourceWidth": 466,
       "sourceHeight": 631
-    },
-    {
-      "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
-      "canonicalSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
-      "routeSlug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
-      "title": "\"My Husband Tied My Paralyzed Legs to His Car and Dragged Me Across the Yard While Our Friends Laughed. But He Forgot One Thing: I Still Had a Voice.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice/cover-39d888d8f2b1c44e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/fad62548-7b9e-4037-8a08-d6fb1380a39e-795189518_122103400160558905_1807045276611167077_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
