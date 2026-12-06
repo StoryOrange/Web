@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T15:27:25.675Z",
-  "count": 33,
+  "generatedAt": "2026-12-06T16:23:54.530Z",
+  "count": 34,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "he-caught-a-little-girl-at-o-hare-and-realized-she-had-his-eyes",
+      "canonicalSlug": "he-caught-a-little-girl-at-o-hare-and-realized-she-had-his-eyes",
+      "routeSlug": "he-caught-a-little-girl-at-o-hare-and-realized-she-had-his-eyes",
+      "title": "\"He Caught a Little Girl at O'Hare… and Realized She Had His Eyes.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-caught-a-little-girl-at-o-hare-and-realized-she-had-his-eyes/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-caught-a-little-girl-at-o-hare-and-realized-she-had-his-eyes/cover-e56a787017bfb131.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/452a748b-de40-4952-9b86-ddf57f9652d0-3_-_nguyen_toan.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why",
