@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-06T01:45:17.507Z",
-  "count": 25,
+  "generatedAt": "2026-12-06T02:42:14.830Z",
+  "count": 26,
   "stories": [
+    {
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 464,
+      "sourceHeight": 626
+    },
+    {
+      "slug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "canonicalSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "routeSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "title": "\"'You Wanted to Be a Mother, So Act Like One,' My Husband Said Before Leaving Me Alone With Our Twin Babies. Four Days Later, He Opened the Door and Froze.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/cover-8c9f4a378dd1730e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c106d07a-261c-40b5-8217-b33467836b7d-523cb522-9bd8-4719-a4c1-f9e85781b204.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -18,6 +48,21 @@
       "sourceHeight": 621
     },
     {
+      "slug": "how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him",
+      "canonicalSlug": "how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him",
+      "routeSlug": "how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him",
+      "title": "\"How Did You Know My Brakes Were Going to Fail?\" The Mafia Boss Demanded, Gun Pointed at the Waitress Who Saved Him",
+      "shareUrl": "https://storyorange.github.io/Web/s/how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him/cover-b3876abd8798feaf.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/ff3eef43-0135-40df-a66c-6662eef70f51-855340299_122129629221364479_5131687430320783093_n__1_.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
       "slug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
       "canonicalSlug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
       "routeSlug": "my-mistress-was-still-asleep-in-our-bed-when-a-lawyer-told-me-my-wife-had-divorced-me-yesterday",
@@ -31,21 +76,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
     },
     {
       "slug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
@@ -301,21 +331,6 @@
       "coverHeight": 630,
       "sourceWidth": 1072,
       "sourceHeight": 1467
-    },
-    {
-      "slug": "how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him",
-      "canonicalSlug": "how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him",
-      "routeSlug": "how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him",
-      "title": "\"How Did You Know My Brakes Were Going to Fail?\" The Mafia Boss Demanded, Gun Pointed at the Waitress Who Saved Him",
-      "shareUrl": "https://storyorange.github.io/Web/s/how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/how-did-you-know-my-brakes-were-going-to-fail-the-mafia-boss-demanded-gun-pointed-at-the-waitress-who-saved-him/cover-b3876abd8798feaf.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/ff3eef43-0135-40df-a66c-6662eef70f51-855340299_122129629221364479_5131687430320783093_n__1_.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "he-hadn-t-touched-a-woman-in-three-years-then-a-waitress-said-one-sentence-that-made-a-crime-boss-say-bring-her-to-me",
