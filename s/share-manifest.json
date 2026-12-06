@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T03:42:33.030Z",
-  "count": 27,
+  "generatedAt": "2026-12-06T04:49:23.062Z",
+  "count": 29,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -16,6 +16,51 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
+      "canonicalSlug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
+      "routeSlug": "the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life",
+      "title": "\"The Receptionist Gave Me the Wrong Key. I Walked Into a Billionaire's Room, and Three Weeks Later, Three Pregnancy Tests Changed My Life.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/cover-f8893b488b6b740a.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/704019d1-f38f-4c23-8afa-c0879d3d0bcc-939641116_122136823713364479_2801750004469967892_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 464,
+      "sourceHeight": 626
+    },
+    {
+      "slug": "put-me-on-speaker-my-billionaire-father-in-law-said-4-words-and-my-husband-s-face-turned-ghost-white",
+      "canonicalSlug": "put-me-on-speaker-my-billionaire-father-in-law-said-4-words-and-my-husband-s-face-turned-ghost-white",
+      "routeSlug": "put-me-on-speaker-my-billionaire-father-in-law-said-4-words-and-my-husband-s-face-turned-ghost-white",
+      "title": "\"Put Me on Speaker.\" My Billionaire Father-in-Law Said 4 Words, and My Husband's Face Turned Ghost White",
+      "shareUrl": "https://storyorange.github.io/Web/s/put-me-on-speaker-my-billionaire-father-in-law-said-4-words-and-my-husband-s-face-turned-ghost-white/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/put-me-on-speaker-my-billionaire-father-in-law-said-4-words-and-my-husband-s-face-turned-ghost-white/cover-24daaa158202d382.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/343a8d0b-3079-4830-a518-5286a0c6f07c-939720963_122130316743423781_7622316237459257384_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
@@ -46,21 +91,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
     },
     {
       "slug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
