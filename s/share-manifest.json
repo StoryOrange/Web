@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T14:35:44.919Z",
-  "count": 32,
+  "generatedAt": "2026-12-06T15:27:25.675Z",
+  "count": 33,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why",
+      "canonicalSlug": "my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why",
+      "routeSlug": "my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why",
+      "title": "My Husband Pretended to Be Deaf for 3 Years to Avoid Talking to Me, Then I Overheard Why",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why/cover-d8aef69e43c1cc83.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b03e936f-3ead-471b-afb9-54cefd2e102c-9_-_nguyen_toan.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
