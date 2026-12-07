@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T02:47:44.738Z",
-  "count": 34,
+  "generatedAt": "2026-12-07T03:51:06.668Z",
+  "count": 35,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "routeSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "title": "\"He Walked Through Arrivals With Another Woman While I Held His Three Newborn Daughters… Then I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/",
+      "isAlias": false,
+      "hasCover": false,
+      "coverUrl": null,
+      "sourceCoverUrl": null,
+      "coverWidth": null,
+      "coverHeight": null,
+      "sourceWidth": null,
+      "sourceHeight": null
     },
     {
       "slug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
