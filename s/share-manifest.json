@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-07T19:08:19.348Z",
+  "generatedAt": "2026-12-07T20:38:50.536Z",
   "count": 43,
   "stories": [
-    {
-      "slug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
-      "canonicalSlug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
-      "routeSlug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
-      "title": "\"I Thanked My Husband's Mistress In Front Of 500 Employees at 3:17 A.M. — By Morning, His Whole Empire Was Shaking\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking/cover-204ea3a8379a75d8.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/7249b739-0324-4601-b7a0-ef5eb337daf7-939719817_122130321675423781_7747681675659228271_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -33,21 +18,6 @@
       "sourceHeight": 621
     },
     {
-      "slug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
-      "canonicalSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
-      "routeSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
-      "title": "\"The Doctor Said Something That Didn't Match Her Injury, and My Blood Ran Cold.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/cover-7dff763e84433e87.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b6df44fe-d43f-455c-9a17-4693d9404a06-376d06fc-9c5b-4c99-8ac8-949bad0ae454.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 511,
-      "sourceHeight": 709
-    },
-    {
       "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
       "canonicalSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
       "routeSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
@@ -61,6 +31,36 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
+    },
+    {
+      "slug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
+      "canonicalSlug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
+      "routeSlug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
+      "title": "\"I Thanked My Husband's Mistress In Front Of 500 Employees at 3:17 A.M. — By Morning, His Whole Empire Was Shaking\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking/cover-204ea3a8379a75d8.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/7249b739-0324-4601-b7a0-ef5eb337daf7-939719817_122130321675423781_7747681675659228271_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
+      "canonicalSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
+      "routeSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
+      "title": "\"The Doctor Said Something That Didn't Match Her Injury, and My Blood Ran Cold.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/cover-7dff763e84433e87.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b6df44fe-d43f-455c-9a17-4693d9404a06-376d06fc-9c5b-4c99-8ac8-949bad0ae454.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 511,
+      "sourceHeight": 709
     },
     {
       "slug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
