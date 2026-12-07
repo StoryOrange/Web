@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T05:06:08.239Z",
-  "count": 38,
+  "generatedAt": "2026-12-07T06:25:38.982Z",
+  "count": 40,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -18,19 +18,34 @@
       "sourceHeight": 621
     },
     {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "canonicalSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "routeSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "title": "My Husband Ran Away With My Best Friend, and Her Husband Said: \"Why Don't You and I Give Them Something to Regret?\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/cover-f3a7a656b6bea9d0.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/06f7b3d2-dd19-4a08-9fce-2153fb466ba2-939721761_122143873556780475_5362072850774325615_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire",
+      "canonicalSlug": "they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire",
+      "routeSlug": "they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire",
+      "title": "\"They Poured Ice Water on a Pregnant 'Nobody' at Dinner. Ten Minutes Later, She Owned Their Entire Empire.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire/cover-f931a46782c0fdf4.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/612e4435-1af4-40a6-8054-b42f641c1974-936708295_122164824135353696_7632419257370537128_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
@@ -46,6 +61,21 @@
       "coverHeight": 630,
       "sourceWidth": 466,
       "sourceHeight": 620
+    },
+    {
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 464,
+      "sourceHeight": 626
     },
     {
       "slug": "a-homeless-girl-whispered-one-sentence-and-the-mafia-boss-dropped-his-glass",
