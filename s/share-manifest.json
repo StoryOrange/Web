@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:16:04.561Z",
+  "generatedAt": "2026-12-07T09:47:45.461Z",
   "count": 40,
   "stories": [
     {
@@ -18,21 +18,6 @@
       "sourceHeight": 621
     },
     {
-      "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
-      "canonicalSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
-      "routeSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
-      "title": "My Husband Ran Away With My Best Friend, and Her Husband Said: \"Why Don't You and I Give Them Something to Regret?\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/cover-f3a7a656b6bea9d0.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/06f7b3d2-dd19-4a08-9fce-2153fb466ba2-939721761_122143873556780475_5362072850774325615_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
       "slug": "they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire",
       "canonicalSlug": "they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire",
       "routeSlug": "they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire",
@@ -42,6 +27,36 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire/cover-f931a46782c0fdf4.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/612e4435-1af4-40a6-8054-b42f641c1974-936708295_122164824135353696_7632419257370537128_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body",
+      "canonicalSlug": "i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body",
+      "routeSlug": "i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body",
+      "title": "\"I BURIED MY BABY TWO YEARS AGO!\" the waitress whispered as the Mafia boss's silent daughter screamed \"MAMA!\" at her, and then he said, \"Neither did I see my daughter's body…\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body/",
+      "isAlias": false,
+      "hasCover": false,
+      "coverUrl": null,
+      "sourceCoverUrl": null,
+      "coverWidth": null,
+      "coverHeight": null,
+      "sourceWidth": null,
+      "sourceHeight": null
+    },
+    {
+      "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "canonicalSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "routeSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "title": "My Husband Ran Away With My Best Friend, and Her Husband Said: \"Why Don't You and I Give Them Something to Regret?\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/cover-f3a7a656b6bea9d0.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/06f7b3d2-dd19-4a08-9fce-2153fb466ba2-939721761_122143873556780475_5362072850774325615_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
@@ -331,21 +346,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body",
-      "canonicalSlug": "i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body",
-      "routeSlug": "i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body",
-      "title": "\"I BURIED MY BABY TWO YEARS AGO!\" the waitress whispered as the Mafia boss's silent daughter screamed \"MAMA!\" at her, and then he said, \"Neither did I see my daughter's body…\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-buried-my-baby-two-years-ago-the-waitress-whispered-as-the-mafia-boss-s-silent-daughter-screamed-mama-at-her-and-then-he-said-neither-did-i-see-my-daughter-s-body/",
-      "isAlias": false,
-      "hasCover": false,
-      "coverUrl": null,
-      "sourceCoverUrl": null,
-      "coverWidth": null,
-      "coverHeight": null,
-      "sourceWidth": null,
-      "sourceHeight": null
     },
     {
       "slug": "the-judge-ruled-i-would-leave-with-nothing-then-a-billionaire-kicked-open-the-courtroom-doors-and-said-that-s-my-daughter",
