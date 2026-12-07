@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:45:27.764Z",
+  "generatedAt": "2026-12-07T02:47:44.738Z",
   "count": 34,
   "stories": [
     {
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
+      "canonicalSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
+      "routeSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
+      "title": "\"The Doctor Said Something That Didn't Match Her Injury, and My Blood Ran Cold.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/cover-7dff763e84433e87.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b6df44fe-d43f-455c-9a17-4693d9404a06-376d06fc-9c5b-4c99-8ac8-949bad0ae454.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 511,
+      "sourceHeight": 709
     },
     {
       "slug": "my-husband-tied-my-paralyzed-legs-to-his-car-and-dragged-me-across-the-yard-while-our-friends-laughed-but-he-forgot-one-thing-i-still-had-a-voice",
@@ -61,21 +76,6 @@
       "coverHeight": 630,
       "sourceWidth": 466,
       "sourceHeight": 631
-    },
-    {
-      "slug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
-      "canonicalSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
-      "routeSlug": "the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold",
-      "title": "\"The Doctor Said Something That Didn't Match Her Injury, and My Blood Ran Cold.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/the-doctor-said-something-that-didn-t-match-her-injury-and-my-blood-ran-cold/cover-7dff763e84433e87.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b6df44fe-d43f-455c-9a17-4693d9404a06-376d06fc-9c5b-4c99-8ac8-949bad0ae454.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 511,
-      "sourceHeight": 709
     },
     {
       "slug": "my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why",
