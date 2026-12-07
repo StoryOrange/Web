@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T14:40:08.512Z",
-  "count": 42,
+  "generatedAt": "2026-12-07T15:49:38.269Z",
+  "count": 43,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -16,6 +16,36 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "canonicalSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "routeSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "title": "\"My wife begged me to come home. I turned my phone facedown and raised my champagne.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/cover-a81aca65ea7cf141.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/8969dc4d-f209-4ae0-b8a4-c395ca1a1dc3-939706502_122130286725423781_3254866321911357236_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "the-detective-whispered-the-family-owns-this-entire-county-i-looked-at-my-wife-s-broken-face-and-said-good-my-authority-extends-well-beyond-this-county",
+      "canonicalSlug": "the-detective-whispered-the-family-owns-this-entire-county-i-looked-at-my-wife-s-broken-face-and-said-good-my-authority-extends-well-beyond-this-county",
+      "routeSlug": "the-detective-whispered-the-family-owns-this-entire-county-i-looked-at-my-wife-s-broken-face-and-said-good-my-authority-extends-well-beyond-this-county",
+      "title": "\"The Detective Whispered, 'The Family Owns This Entire County.' I Looked at My Wife's Broken Face and Said, 'Good. My Authority Extends Well Beyond This County.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-detective-whispered-the-family-owns-this-entire-county-i-looked-at-my-wife-s-broken-face-and-said-good-my-authority-extends-well-beyond-this-county/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-detective-whispered-the-family-owns-this-entire-county-i-looked-at-my-wife-s-broken-face-and-said-good-my-authority-extends-well-beyond-this-county/cover-68480899859f175e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b69128ea-0807-456a-be29-a8f484dc10c5-9_-_nguyen_toan.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased",
@@ -312,21 +342,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/cover-f8893b488b6b740a.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/704019d1-f38f-4c23-8afa-c0879d3d0bcc-939641116_122136823713364479_2801750004469967892_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
-      "canonicalSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
-      "routeSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
-      "title": "\"My wife begged me to come home. I turned my phone facedown and raised my champagne.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/cover-a81aca65ea7cf141.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/8969dc4d-f209-4ae0-b8a4-c395ca1a1dc3-939706502_122130286725423781_3254866321911357236_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
