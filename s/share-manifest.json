@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:51:53.482Z",
+  "generatedAt": "2026-12-07T17:56:56.428Z",
   "count": 43,
   "stories": [
     {
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "canonicalSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "routeSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
+      "title": "My Husband Ran Away With My Best Friend, and Her Husband Said: \"Why Don't You and I Give Them Something to Regret?\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/cover-f3a7a656b6bea9d0.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/06f7b3d2-dd19-4a08-9fce-2153fb466ba2-939721761_122143873556780475_5362072850774325615_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
@@ -136,21 +151,6 @@
       "coverHeight": null,
       "sourceWidth": null,
       "sourceHeight": null
-    },
-    {
-      "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
-      "canonicalSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
-      "routeSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
-      "title": "My Husband Ran Away With My Best Friend, and Her Husband Said: \"Why Don't You and I Give Them Something to Regret?\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret/cover-f3a7a656b6bea9d0.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/06f7b3d2-dd19-4a08-9fce-2153fb466ba2-939721761_122143873556780475_5362072850774325615_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
