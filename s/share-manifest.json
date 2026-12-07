@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T13:19:15.103Z",
-  "count": 40,
+  "generatedAt": "2026-12-07T14:40:08.512Z",
+  "count": 42,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -16,6 +16,36 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased",
+      "canonicalSlug": "he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased",
+      "routeSlug": "he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased",
+      "title": "\"He Came Home With His Young Intern, Only to Find Our Mansion Dark, Every Servant Gone, and My Whole Life Erased.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased/cover-7f6a13adbfcc70e6.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/aa8e6a70-b556-4170-aa00-3f0174bcf516-57f9eb46-3225-42df-aeaa-e93e7da36a1e.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 484,
+      "sourceHeight": 641
+    },
+    {
+      "slug": "i-swear-i-ll-kill-you-he-snarled-then-plunged-the-knife-into-my-stomach-over-a-tiny-scratch-he-had-no-idea-what-was-growing-inside-me",
+      "canonicalSlug": "i-swear-i-ll-kill-you-he-snarled-then-plunged-the-knife-into-my-stomach-over-a-tiny-scratch-he-had-no-idea-what-was-growing-inside-me",
+      "routeSlug": "i-swear-i-ll-kill-you-he-snarled-then-plunged-the-knife-into-my-stomach-over-a-tiny-scratch-he-had-no-idea-what-was-growing-inside-me",
+      "title": "\"I swear I'll kill you,\" He Snarled, Then Plunged the Knife Into My Stomach Over a Tiny Scratch, He Had No Idea What Was Growing Inside Me",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-swear-i-ll-kill-you-he-snarled-then-plunged-the-knife-into-my-stomach-over-a-tiny-scratch-he-had-no-idea-what-was-growing-inside-me/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-swear-i-ll-kill-you-he-snarled-then-plunged-the-knife-into-my-stomach-over-a-tiny-scratch-he-had-no-idea-what-was-growing-inside-me/cover-0f9712903ab1f5db.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/f7b99916-51f4-4b16-a083-4f9e1aa1aebf-68ea529e-73f4-435b-b936-f6b995d02c94.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 486,
+      "sourceHeight": 651
     },
     {
       "slug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
