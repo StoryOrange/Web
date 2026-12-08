@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-08T04:27:45.663Z",
-  "count": 44,
+  "generatedAt": "2026-12-08T05:33:07.340Z",
+  "count": 47,
   "stories": [
+    {
+      "slug": "six-days-after-giving-birth-my-husband-took-my-car-and-said-stay-home-then-his-mother-texted-me-the-cruelest-words",
+      "canonicalSlug": "six-days-after-giving-birth-my-husband-took-my-car-and-said-stay-home-then-his-mother-texted-me-the-cruelest-words",
+      "routeSlug": "six-days-after-giving-birth-my-husband-took-my-car-and-said-stay-home-then-his-mother-texted-me-the-cruelest-words",
+      "title": "\"Six Days After Giving Birth, My Husband Took My Car and Said 'Stay Home.' Then His Mother Texted Me the Cruelest Words.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/six-days-after-giving-birth-my-husband-took-my-car-and-said-stay-home-then-his-mother-texted-me-the-cruelest-words/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/six-days-after-giving-birth-my-husband-took-my-car-and-said-stay-home-then-his-mother-texted-me-the-cruelest-words/cover-232b80daacee26c3.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/ee8e9fcb-d207-4992-8e49-e3a412051e83-1e9a30f3-d4bf-44f1-9703-e1711d0d3090.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 518,
+      "sourceHeight": 727
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -33,6 +48,21 @@
       "sourceHeight": 1402
     },
     {
+      "slug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
+      "canonicalSlug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
+      "routeSlug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
+      "title": "\"I Told 500 Employees to Keep My Husband and His Secretary Forever.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-told-500-employees-to-keep-my-husband-and-his-secretary-forever/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-told-500-employees-to-keep-my-husband-and-his-secretary-forever/cover-dd31fa95f78bc43c.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/7a5f3b03-9f32-4a5d-b96f-9eb350b09e22-1_-_nguyen_toan.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
       "slug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
       "canonicalSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
       "routeSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
@@ -46,6 +76,51 @@
       "coverHeight": 630,
       "sourceWidth": 519,
       "sourceHeight": 717
+    },
+    {
+      "slug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
+      "canonicalSlug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
+      "routeSlug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
+      "title": "\"He Said He Was in an Emergency Meeting—Until I Saw Him Walk Into a Hotel With His Ex in a White Dress.",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress/cover-8b90ca0b317e1d25.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5b93cd35-65e3-4968-8288-ff06dac18375-63913c12-72d1-4f35-97cc-1281470c9d38.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 466,
+      "sourceHeight": 620
+    },
+    {
+      "slug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "canonicalSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "routeSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "title": "\"12 Armed Men Laughed at the Fat Baker… Until She Lit the Alley on Fire to Save the Mafia Boss\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/cover-c9c6c3f3e1b9c69e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/af752ea4-9ae9-422a-bb6f-465e1071a386-e687f24f-716f-4867-a3ef-824c4370a793.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 613,
+      "sourceHeight": 673
+    },
+    {
+      "slug": "i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine",
+      "canonicalSlug": "i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine",
+      "routeSlug": "i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine",
+      "title": "\"I Found the Woman I Loved Barefoot on a Mountain Road. Then I Saw the Mark Behind Her Daughter's Ear... It Was Mine.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine/cover-3792814d1be9fa65.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/f6113470-d36a-48a8-a050-d7151904eae9-916057631_122139135416950353_86601551056720427_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1086,
+      "sourceHeight": 1448
     },
     {
       "slug": "my-husband-s-mistress-slapped-me-outside-the-courtroom-he-told-me-to-let-it-go-then-the-judge-walked-in-and-everyone-froze",
@@ -196,21 +271,6 @@
       "coverHeight": null,
       "sourceWidth": null,
       "sourceHeight": null
-    },
-    {
-      "slug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
-      "canonicalSlug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
-      "routeSlug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
-      "title": "\"He Said He Was in an Emergency Meeting—Until I Saw Him Walk Into a Hotel With His Ex in a White Dress.",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress/cover-8b90ca0b317e1d25.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5b93cd35-65e3-4968-8288-ff06dac18375-63913c12-72d1-4f35-97cc-1281470c9d38.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 466,
-      "sourceHeight": 620
     },
     {
       "slug": "a-homeless-girl-whispered-one-sentence-and-the-mafia-boss-dropped-his-glass",
@@ -492,21 +552,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/don-t-touch-my-husband-with-those-filthy-hands-she-shoved-my-7-year-old-to-the-floor-unaware-that-i-was-the-one-who-built-her-entire-business/cover-3fb58eb2abc62bcb.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1bc98ef4-2646-4b62-902b-176ed042e8a7-913155531_122138783018950353_5453386859502086871_n__2_.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1086,
-      "sourceHeight": 1448
-    },
-    {
-      "slug": "i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine",
-      "canonicalSlug": "i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine",
-      "routeSlug": "i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine",
-      "title": "\"I Found the Woman I Loved Barefoot on a Mountain Road. Then I Saw the Mark Behind Her Daughter's Ear... It Was Mine.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine/cover-3792814d1be9fa65.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/f6113470-d36a-48a8-a050-d7151904eae9-916057631_122139135416950353_86601551056720427_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1086,
