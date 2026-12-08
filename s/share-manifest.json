@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:44:14.270Z",
+  "generatedAt": "2026-12-08T00:41:24.715Z",
   "count": 43,
   "stories": [
     {
@@ -33,6 +33,36 @@
       "sourceHeight": 1402
     },
     {
+      "slug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "canonicalSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "routeSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
+      "title": "\"My wife begged me to come home. I turned my phone facedown and raised my champagne.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/cover-a81aca65ea7cf141.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/8969dc4d-f209-4ae0-b8a4-c395ca1a1dc3-939706502_122130286725423781_3254866321911357236_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 464,
+      "sourceHeight": 626
+    },
+    {
       "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
       "canonicalSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
       "routeSlug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
@@ -61,21 +91,6 @@
       "coverHeight": 630,
       "sourceWidth": 511,
       "sourceHeight": 709
-    },
-    {
-      "slug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
-      "canonicalSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
-      "routeSlug": "my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne",
-      "title": "\"My wife begged me to come home. I turned my phone facedown and raised my champagne.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-wife-begged-me-to-come-home-i-turned-my-phone-facedown-and-raised-my-champagne/cover-a81aca65ea7cf141.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/8969dc4d-f209-4ae0-b8a4-c395ca1a1dc3-939706502_122130286725423781_3254866321911357236_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "the-detective-whispered-the-family-owns-this-entire-county-i-looked-at-my-wife-s-broken-face-and-said-good-my-authority-extends-well-beyond-this-county",
@@ -121,21 +136,6 @@
       "coverHeight": 630,
       "sourceWidth": 486,
       "sourceHeight": 651
-    },
-    {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
     },
     {
       "slug": "they-poured-ice-water-on-a-pregnant-nobody-at-dinner-ten-minutes-later-she-owned-their-entire-empire",
