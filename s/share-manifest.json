@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-08T15:09:46.648Z",
+  "generatedAt": "2026-12-08T16:20:45.749Z",
   "count": 47,
   "stories": [
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
-    },
     {
       "slug": "my-husband-s-mistress-slapped-me-outside-the-courtroom-he-told-me-to-let-it-go-then-the-judge-walked-in-and-everyone-froze",
       "canonicalSlug": "my-husband-s-mistress-slapped-me-outside-the-courtroom-he-told-me-to-let-it-go-then-the-judge-walked-in-and-everyone-froze",
@@ -31,6 +16,36 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
+    },
+    {
+      "slug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "canonicalSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "routeSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
+      "title": "\"SHE SAVED HER EX-LOVER'S LIFE IN FRONT OF 200 GUESTS—BUT THE FIANCÉE WHO SCREAMED 'GET AWAY' WAS HIDING A DEADLY SECRET\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/cover-3ed6ffc301d698fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/769b4bdf-d7e0-4d73-b0dd-2aa80b4834a9-8585467b-c1de-447a-b291-f8b1b15ff4b8.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 466,
+      "sourceHeight": 631
+    },
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
     },
     {
       "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
@@ -361,21 +376,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "canonicalSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "routeSlug": "she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret",
-      "title": "\"SHE SAVED HER EX-LOVER'S LIFE IN FRONT OF 200 GUESTS—BUT THE FIANCÉE WHO SCREAMED 'GET AWAY' WAS HIDING A DEADLY SECRET\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/she-saved-her-ex-lover-s-life-in-front-of-200-guests-but-the-fiancee-who-screamed-get-away-was-hiding-a-deadly-secret/cover-3ed6ffc301d698fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/769b4bdf-d7e0-4d73-b0dd-2aa80b4834a9-8585467b-c1de-447a-b291-f8b1b15ff4b8.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 466,
-      "sourceHeight": 631
     },
     {
       "slug": "my-husband-pretended-to-be-deaf-for-3-years-to-avoid-talking-to-me-then-i-overheard-why",
