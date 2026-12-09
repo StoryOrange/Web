@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-09T05:02:48.702Z",
+  "generatedAt": "2026-12-09T06:47:01.006Z",
   "count": 48,
   "stories": [
     {
-      "slug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
-      "canonicalSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
-      "routeSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
-      "title": "\"Go Find a Man Before Sunrise,\" My Fiancé Laughed With His Ex in His Lap. So I Walked Straight to His Best Friend.",
-      "shareUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/",
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/cover-07552af629737809.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4b3a1575-df40-4b06-a86e-9ed08b28a384-50947c65-4107-4339-a309-22b0aca0f565.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 519,
-      "sourceHeight": 717
+      "sourceWidth": 464,
+      "sourceHeight": 626
     },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -33,34 +33,19 @@
       "sourceHeight": 621
     },
     {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "slug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "routeSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "title": "\"He Walked Through Arrivals With Another Woman While I Held His Three Newborn Daughters… Then I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/34b495b3-7f4d-4a11-b5e9-9a3271c92ff8-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
-    },
-    {
-      "slug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
-      "canonicalSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
-      "routeSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
-      "title": "\"The Man Behind You Is the One Who Arranged My Shooting Nine Years Ago.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/cover-1ee6d17416e3122d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/71b243fb-6f32-4e9b-b356-184577b2d5ca-886706131_122139447272780475_3848245181044373106_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
     },
     {
       "slug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
@@ -76,6 +61,36 @@
       "coverHeight": 630,
       "sourceWidth": 613,
       "sourceHeight": 673
+    },
+    {
+      "slug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
+      "canonicalSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
+      "routeSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
+      "title": "\"Go Find a Man Before Sunrise,\" My Fiancé Laughed With His Ex in His Lap. So I Walked Straight to His Best Friend.",
+      "shareUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/cover-07552af629737809.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4b3a1575-df40-4b06-a86e-9ed08b28a384-50947c65-4107-4339-a309-22b0aca0f565.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 519,
+      "sourceHeight": 717
+    },
+    {
+      "slug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "canonicalSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "routeSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "title": "\"The Man Behind You Is the One Who Arranged My Shooting Nine Years Ago.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/cover-1ee6d17416e3122d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/71b243fb-6f32-4e9b-b356-184577b2d5ca-886706131_122139447272780475_3848245181044373106_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
@@ -136,21 +151,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
-      "routeSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
-      "title": "\"He Walked Through Arrivals With Another Woman While I Held His Three Newborn Daughters… Then I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/34b495b3-7f4d-4a11-b5e9-9a3271c92ff8-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
     },
     {
       "slug": "six-days-after-giving-birth-my-husband-took-my-car-and-said-stay-home-then-his-mother-texted-me-the-cruelest-words",
