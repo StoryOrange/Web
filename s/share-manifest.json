@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-12-09T10:42:23.940Z",
-  "count": 51,
+  "generatedAt": "2026-12-09T12:18:22.395Z",
+  "count": 52,
   "stories": [
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
+    },
+    {
+      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 464,
+      "sourceHeight": 626
+    },
     {
       "slug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
       "canonicalSlug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
@@ -33,21 +78,6 @@
       "sourceHeight": 647
     },
     {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
-    },
-    {
       "slug": "he-whipped-me-twenty-times-to-please-his-pregnant-mistress-five-minutes-later-he-was-begging-on-his-knees",
       "canonicalSlug": "he-whipped-me-twenty-times-to-please-his-pregnant-mistress-five-minutes-later-he-was-begging-on-his-knees",
       "routeSlug": "he-whipped-me-twenty-times-to-please-his-pregnant-mistress-five-minutes-later-he-was-begging-on-his-knees",
@@ -61,21 +91,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
     },
     {
       "slug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
