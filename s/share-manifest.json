@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-08T23:35:47.897Z",
+  "generatedAt": "2026-12-09T00:39:13.957Z",
   "count": 47,
   "stories": [
+    {
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 464,
+      "sourceHeight": 626
+    },
+    {
+      "slug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "canonicalSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "routeSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "title": "\"12 Armed Men Laughed at the Fat Baker… Until She Lit the Alley on Fire to Save the Mafia Boss\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/cover-c9c6c3f3e1b9c69e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/af752ea4-9ae9-422a-bb6f-465e1071a386-e687f24f-716f-4867-a3ef-824c4370a793.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 613,
+      "sourceHeight": 673
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -18,19 +48,19 @@
       "sourceHeight": 621
     },
     {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "slug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
+      "canonicalSlug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
+      "routeSlug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
+      "title": "\"I Told 500 Employees to Keep My Husband and His Secretary Forever.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-told-500-employees-to-keep-my-husband-and-his-secretary-forever/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/i-told-500-employees-to-keep-my-husband-and-his-secretary-forever/cover-dd31fa95f78bc43c.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/7a5f3b03-9f32-4a5d-b96f-9eb350b09e22-1_-_nguyen_toan.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
@@ -123,21 +153,6 @@
       "sourceHeight": 727
     },
     {
-      "slug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
-      "canonicalSlug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
-      "routeSlug": "i-told-500-employees-to-keep-my-husband-and-his-secretary-forever",
-      "title": "\"I Told 500 Employees to Keep My Husband and His Secretary Forever.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-told-500-employees-to-keep-my-husband-and-his-secretary-forever/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-told-500-employees-to-keep-my-husband-and-his-secretary-forever/cover-dd31fa95f78bc43c.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/7a5f3b03-9f32-4a5d-b96f-9eb350b09e22-1_-_nguyen_toan.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
-    },
-    {
       "slug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
       "canonicalSlug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
       "routeSlug": "he-said-he-was-in-an-emergency-meeting-until-i-saw-him-walk-into-a-hotel-with-his-ex-in-a-white-dress",
@@ -151,21 +166,6 @@
       "coverHeight": 630,
       "sourceWidth": 466,
       "sourceHeight": 620
-    },
-    {
-      "slug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
-      "canonicalSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
-      "routeSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
-      "title": "\"12 Armed Men Laughed at the Fat Baker… Until She Lit the Alley on Fire to Save the Mafia Boss\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/cover-c9c6c3f3e1b9c69e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/af752ea4-9ae9-422a-bb6f-465e1071a386-e687f24f-716f-4867-a3ef-824c4370a793.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 613,
-      "sourceHeight": 673
     },
     {
       "slug": "i-found-the-woman-i-loved-barefoot-on-a-mountain-road-then-i-saw-the-mark-behind-her-daughter-s-ear-it-was-mine",
