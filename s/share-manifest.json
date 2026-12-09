@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-09T08:54:12.121Z",
-  "count": 49,
+  "generatedAt": "2026-12-09T10:42:23.940Z",
+  "count": 51,
   "stories": [
+    {
+      "slug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
+      "canonicalSlug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
+      "routeSlug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
+      "title": "\"My Flight Was Canceled. I Came Home at 1:47 A.M. and Found My Mother Holding My Pregnant Wife Down.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down/cover-a309e755bece55f1.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/234aa278-95f9-4c10-8519-521ee45944c9-932200690_122164743567353696_361679734289348312_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
+      "canonicalSlug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
+      "routeSlug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
+      "title": "\"A Waitress Fought Three Armed Men With a Broken Chair Leg… Not Knowing Who She Was Saving\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving/cover-2ce38cd9c69a5b4b.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/0fd87d7e-5acb-4581-a377-786fbe7c2a92-243b8ca9-9400-41a6-8d99-ec991208b9cf.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 599,
+      "sourceHeight": 647
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
