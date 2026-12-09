@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-09T02:06:40.746Z",
-  "count": 47,
+  "generatedAt": "2026-12-09T03:25:48.340Z",
+  "count": 48,
   "stories": [
+    {
+      "slug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "canonicalSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "routeSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "title": "\"The Man Behind You Is the One Who Arranged My Shooting Nine Years Ago.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/cover-1ee6d17416e3122d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/71b243fb-6f32-4e9b-b356-184577b2d5ca-886706131_122139447272780475_3848245181044373106_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
