@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T12:18:22.395Z",
-  "count": 52,
+  "generatedAt": "2026-12-09T14:15:08.979Z",
+  "count": 54,
   "stories": [
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -18,19 +18,34 @@
       "sourceHeight": 621
     },
     {
-      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
+      "slug": "my-husband-pushed-me-eight-months-pregnant-into-a-pot-of-boiling-soup-and-his-mother-whispered-you-deserved-it",
+      "canonicalSlug": "my-husband-pushed-me-eight-months-pregnant-into-a-pot-of-boiling-soup-and-his-mother-whispered-you-deserved-it",
+      "routeSlug": "my-husband-pushed-me-eight-months-pregnant-into-a-pot-of-boiling-soup-and-his-mother-whispered-you-deserved-it",
+      "title": "\"My husband pushed me, eight months pregnant, into a pot of boiling soup, and his mother whispered, 'You deserved it.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-pushed-me-eight-months-pregnant-into-a-pot-of-boiling-soup-and-his-mother-whispered-you-deserved-it/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-pushed-me-eight-months-pregnant-into-a-pot-of-boiling-soup-and-his-mother-whispered-you-deserved-it/cover-e83ab91fd043c11a.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/01b96876-e7a5-4683-9c5b-e2ecb2b76817-933423022_122133342405313759_2570081022793710225_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "he-let-his-mistress-burn-my-face-while-i-carried-his-triplets-three-years-later-i-came-back-to-destroy-him",
+      "canonicalSlug": "he-let-his-mistress-burn-my-face-while-i-carried-his-triplets-three-years-later-i-came-back-to-destroy-him",
+      "routeSlug": "he-let-his-mistress-burn-my-face-while-i-carried-his-triplets-three-years-later-i-came-back-to-destroy-him",
+      "title": "\"He Let His Mistress Burn My Face While I Carried His Triplets… Three Years Later, I Came Back to Destroy Him\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-let-his-mistress-burn-my-face-while-i-carried-his-triplets-three-years-later-i-came-back-to-destroy-him/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-let-his-mistress-burn-my-face-while-i-carried-his-triplets-three-years-later-i-came-back-to-destroy-him/cover-70faff47e7ae674c.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/346ee450-0e9a-4260-b5df-245e4a808320-938709449_122133379449313759_1308889296670155395_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
@@ -61,6 +76,21 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
+    },
+    {
+      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
