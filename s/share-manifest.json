@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-09T03:25:48.340Z",
+  "generatedAt": "2026-12-09T05:02:48.702Z",
   "count": 48,
   "stories": [
     {
-      "slug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
-      "canonicalSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
-      "routeSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
-      "title": "\"The Man Behind You Is the One Who Arranged My Shooting Nine Years Ago.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/",
+      "slug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
+      "canonicalSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
+      "routeSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
+      "title": "\"Go Find a Man Before Sunrise,\" My Fiancé Laughed With His Ex in His Lap. So I Walked Straight to His Best Friend.",
+      "shareUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/cover-1ee6d17416e3122d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/71b243fb-6f32-4e9b-b356-184577b2d5ca-886706131_122139447272780475_3848245181044373106_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/cover-07552af629737809.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4b3a1575-df40-4b06-a86e-9ed08b28a384-50947c65-4107-4339-a309-22b0aca0f565.png",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
+      "sourceWidth": 519,
+      "sourceHeight": 717
     },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -48,19 +48,19 @@
       "sourceHeight": 626
     },
     {
-      "slug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
-      "canonicalSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
-      "routeSlug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
-      "title": "\"Go Find a Man Before Sunrise,\" My Fiancé Laughed With His Ex in His Lap. So I Walked Straight to His Best Friend.",
-      "shareUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/",
+      "slug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "canonicalSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "routeSlug": "the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago",
+      "title": "\"The Man Behind You Is the One Who Arranged My Shooting Nine Years Ago.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend/cover-07552af629737809.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4b3a1575-df40-4b06-a86e-9ed08b28a384-50947c65-4107-4339-a309-22b0aca0f565.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/the-man-behind-you-is-the-one-who-arranged-my-shooting-nine-years-ago/cover-1ee6d17416e3122d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/71b243fb-6f32-4e9b-b356-184577b2d5ca-886706131_122139447272780475_3848245181044373106_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 519,
-      "sourceHeight": 717
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
