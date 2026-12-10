@@ -103,3 +103,10 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 .reader-main>.ad-slot-vertical-medium{width:100%;max-width:100%;min-height:300px;margin:22px auto;display:flex;justify-content:center;align-items:flex-start}
 .reader-main>.ad-slot-vertical-medium .adsterra-frame{flex:0 0 160px}
 @media(max-width:680px){.reader-sidebar{overflow:visible}.reader-sidebar .ad-slot{margin:18px auto}.reader-sidebar .ad-slot-vertical-tall{min-height:600px}.reader-main>.ad-slot-vertical-medium{margin:18px auto}}
+
+/* Keep chapter navigation readable; vertical ads must never squeeze it */
+.reader-sidebar{max-height:none;overflow:visible;align-self:start}
+.reader-sidebar .sidebar-chapter-list{flex:0 0 auto;min-height:180px;max-height:340px;overflow-y:auto;overscroll-behavior:contain}
+.reader-sidebar .ad-slot-vertical-tall{flex:0 0 auto;min-height:600px;margin:18px auto 12px}
+@media(min-width:681px){.reader-sidebar{position:sticky;top:18px}}
+@media(max-width:680px){.reader-sidebar{position:static;max-height:none;overflow:visible}.reader-sidebar .sidebar-chapter-list{min-height:0;max-height:340px}.reader-sidebar .ad-slot-vertical-tall{min-height:600px}}
