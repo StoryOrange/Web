@@ -91,7 +91,7 @@ function chapterPreviewHtml(content,percent){
 }
 function isChapterUnlocked(post,index){return localStorage.getItem(unlockKey(post,index))==="1"}
 function grantChapter(post,index){localStorage.setItem(unlockKey(post,index),"1")}
-const READING_UNLOCK_SECONDS=45;
+const READING_UNLOCK_SECONDS=30;
 function readingProgressKey(post,index){return "storyorange-reading-seconds:"+post.id+":"+index}
 function startReadingUnlock(post,index,content){
  const gate=document.querySelector(".chapter-preview-gate");if(!gate||isChapterUnlocked(post,index))return;
@@ -226,7 +226,7 @@ async function renderStory(){
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
  const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
- const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><div class="ad-slot" data-ad-slot="story_inline"></div><small>The rest of the chapter unlocks after 45 seconds of active time from when you reach this section.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
+ const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><div class="ad-slot" data-ad-slot="story_inline"></div><small>The rest of the chapter unlocks after 30 seconds of active reading time.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
