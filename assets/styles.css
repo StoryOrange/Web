@@ -110,3 +110,9 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 .reader-sidebar .ad-slot-vertical-tall{flex:0 0 auto;min-height:600px;margin:18px auto 12px}
 @media(min-width:681px){.reader-sidebar{position:sticky;top:18px}}
 @media(max-width:680px){.reader-sidebar{position:static;max-height:none;overflow:visible}.reader-sidebar .sidebar-chapter-list{min-height:0;max-height:340px}.reader-sidebar .ad-slot-vertical-tall{min-height:600px}}
+
+/* FIX: sidebar ad placements were hidden by an old blanket rule */
+.reader-sidebar .adsterra-placement{display:block!important;visibility:visible!important;opacity:1!important}
+.reader-sidebar .adsterra-placement iframe{display:block!important;visibility:visible!important;max-width:100%}
+.reader-sidebar .adsterra-frame{display:block!important;visibility:visible!important;margin:0 auto!important}
+.reader-sidebar .ad-slot-vertical-tall{display:block!important;min-height:600px!important}
