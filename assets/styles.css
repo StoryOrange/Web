@@ -81,3 +81,14 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 /* Per-chapter readership counts */
 .sidebar-chapter-list .chapter-link-views{font-size:9px;letter-spacing:.2px;color:#d5a45f;white-space:nowrap}
 .chapter-topbar .current-chapter-views{font-size:9px;letter-spacing:.2px;color:#b8b9b1}
+
+/* Locked chapter curiosity effect */
+.chapter-preview-gate{position:relative;isolation:isolate;margin-top:34px;padding:30px 24px 26px;border:1px solid rgba(221,165,82,.34);border-radius:14px;background:linear-gradient(180deg,rgba(20,22,21,.72),rgba(12,13,13,.96));box-shadow:0 -18px 42px rgba(0,0,0,.22);overflow:hidden}
+.chapter-preview-gate:before{content:"";position:absolute;z-index:-1;inset:-24px;background:radial-gradient(ellipse at 50% 0%,rgba(220,157,67,.20),transparent 68%);filter:blur(18px);pointer-events:none}
+.chapter-preview-gate:after{content:"";position:absolute;left:0;right:0;top:-34px;height:44px;background:linear-gradient(180deg,transparent,rgba(12,13,13,.72));filter:blur(8px);pointer-events:none}
+.chapter-preview-gate h3{font-size:24px;letter-spacing:.2px}
+.chapter-preview-gate [data-reading-status]{font-size:14px;color:#f0d5aa!important}
+.reading-progress-track{height:8px;background:rgba(255,255,255,.13);box-shadow:0 0 18px rgba(224,157,66,.12)}
+.reading-progress-track span{box-shadow:0 0 12px rgba(232,166,75,.55)}
+.sticky-unlock-bar{background:rgba(15,16,15,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(225,165,83,.32);box-shadow:0 -14px 42px rgba(0,0,0,.48)}
+.sticky-unlock-bar:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(229,163,68,.07),transparent 48%,rgba(229,163,68,.07));pointer-events:none}
