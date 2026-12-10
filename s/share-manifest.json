@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:30:55.905Z",
+  "generatedAt": "2026-12-10T21:56:19.141Z",
   "count": 66,
   "stories": [
     {
@@ -18,21 +18,6 @@
       "sourceHeight": 692
     },
     {
-      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
-    },
-    {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -46,6 +31,51 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything/cover-df7969a584b6f1ed.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "canonicalSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "routeSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "title": "\"I woke up with a mafia boss's arm around my waist, and by breakfast, his guards were announcing our engagement.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/cover-622a918b06dbc215.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3ce9048e-2ea6-4c0b-a074-d5c8f2a59199-904538313_122133460929364479_1784141440424015424_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
@@ -177,36 +207,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/my-husband-pushed-me-eight-months-pregnant-into-a-pot-of-boiling-soup-and-his-mother-whispered-you-deserved-it/cover-e83ab91fd043c11a.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/01b96876-e7a5-4683-9c5b-e2ecb2b76817-933423022_122133342405313759_2570081022793710225_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "canonicalSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "routeSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "title": "\"I woke up with a mafia boss's arm around my waist, and by breakfast, his guards were announcing our engagement.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/cover-622a918b06dbc215.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3ce9048e-2ea6-4c0b-a074-d5c8f2a59199-904538313_122133460929364479_1784141440424015424_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything/cover-df7969a584b6f1ed.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
