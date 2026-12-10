@@ -66,7 +66,6 @@ function mountAdSlots(root=document){
   else if(name==="adsterra_native")loadAdsterraNative(node);
   else{node.hidden=true;node.replaceChildren()}
  });
- loadAdsterraGlobalScripts();
 }
 function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
 function chapterPreviewPercent(content){
