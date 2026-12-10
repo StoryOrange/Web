@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-10T21:56:19.141Z",
+  "generatedAt": "2026-12-10T23:17:58.902Z",
   "count": 66,
   "stories": [
+    {
+      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
+      "slug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
+      "canonicalSlug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
+      "routeSlug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
+      "title": "\"Your Wife Has Been Shot Twice!\" the Nurse Whispered at 2 AM, and the Mafia Boss Realized His Wife Had Been Lying to Him",
+      "shareUrl": "https://storyorange.github.io/Web/s/your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him/cover-cd74e45b2bd19520.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b9442473-b50d-4ba4-b6c7-196528e15b78-939768311_122138913842754968_7178056967888341492_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1086,
+      "sourceHeight": 1448
+    },
     {
       "slug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
       "canonicalSlug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
@@ -61,36 +91,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
-    },
-    {
-      "slug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
-      "canonicalSlug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
-      "routeSlug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
-      "title": "\"Your Wife Has Been Shot Twice!\" the Nurse Whispered at 2 AM, and the Mafia Boss Realized His Wife Had Been Lying to Him",
-      "shareUrl": "https://storyorange.github.io/Web/s/your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him/cover-cd74e45b2bd19520.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/b9442473-b50d-4ba4-b6c7-196528e15b78-939768311_122138913842754968_7178056967888341492_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1086,
-      "sourceHeight": 1448
     },
     {
       "slug": "my-husband-ran-away-with-my-best-friend-and-her-husband-said-why-don-t-you-and-i-give-them-something-to-regret",
