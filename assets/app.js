@@ -54,6 +54,17 @@ function loadAdsterraNative(node){
  const container=document.createElement("div");container.id="container-7a6796445947a112153f3f4131579487";container.style.width="100%";node.appendChild(container);
  const script=document.createElement("script");script.async=true;script.fetchPriority="high";script.dataset.cfasync="false";script.src="https://bauval.org/21/7a6796445947a112153f3f4131579487";node.appendChild(script);
 }
+function loadAdsterraSmartlink(node){
+ if(node.dataset.mounted==="1")return;
+ node.dataset.mounted="1";node.hidden=false;node.classList.add("adsterra-smartlink");
+ node.innerHTML='<span class="ad-label">SPONSORED</span><a href="https://araplhn.org/4/4377d20e05711066d5be8671872170a0" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore a sponsored offer ↗</a>';
+}
+function loadAdsterraGlobalScripts(){
+ if(adsterraGlobalsLoaded)return;adsterraGlobalsLoaded=true;
+ ["https://bauval.org/14/497dc70c9a5401a14d67c0de2835be20","https://abscloud.org/1/f2124de05c8da309d51aa99b32293c64"].forEach(src=>{
+  const script=document.createElement("script");script.async=true;script.dataset.cfasync="false";script.src=src;document.body.appendChild(script);
+ });
+}
 function mountAdSlots(root=document){
  root.querySelectorAll("[data-ad-slot]").forEach(node=>{
   const name=node.dataset.adSlot;
@@ -64,8 +75,10 @@ function mountAdSlots(root=document){
   else if(name==="reader_sidebar_medium")loadAdsterraIframe(node,ADSTERRA_IFRAMES.sidebar_medium);
   else if(name==="reader_sidebar_tall")loadAdsterraIframe(node,ADSTERRA_IFRAMES.sidebar_tall);
   else if(name==="adsterra_native")loadAdsterraNative(node);
+  else if(name==="adsterra_smartlink")loadAdsterraSmartlink(node);
   else{node.hidden=true;node.replaceChildren()}
  });
+ loadAdsterraGlobalScripts();
 }
 function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
 function chapterPreviewPercent(content){
@@ -236,7 +249,7 @@ async function renderStory(){
  intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
  '<div class="chapter-topbar"><div><small>NOW READING</small><strong>CHAPTER '+(activeIndex+1)+' <span>/ '+total+'</span></strong><small class="current-chapter-views">👁 '+Number(current?.views||0).toLocaleString("en-US")+' views</small></div><div class="chapter-top-actions">'+nav('prevChapter','← PREVIOUS',activeIndex===0)+' '+nav('nextChapter','NEXT →',activeIndex===total-1)+'</div></div>'+
  chapterMarkup+(locked?'':'<div class="ad-slot" data-ad-slot="story_inline"></div>')+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
- '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div></div>'+
+ '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div><div class="ad-slot" data-ad-slot="adsterra_smartlink"></div></div>'+
  '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · 40–70% preview each</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="/Web/">← Browse all stories</a></aside></div>'+
  (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Chapter locked</strong><span>Scroll to the end of the preview to start the unlock timer.</span></div></div>':'');
  mountAdSlots(host);
