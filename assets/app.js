@@ -91,18 +91,22 @@ function chapterPreviewHtml(content,percent){
 }
 function isChapterUnlocked(post,index){return localStorage.getItem(unlockKey(post,index))==="1"}
 function grantChapter(post,index){localStorage.setItem(unlockKey(post,index),"1")}
-function validAdValue(value){return typeof value==="string"&&value.trim()!==""&&!/REPLACE|YOUR_|INSERT|PLACEHOLDER/i.test(value)}
-let gptLoadingPromise=null;
-function loadGPT(){
- if(window.googletag&&window.googletag.apiReady)return Promise.resolve(true);
- if(gptLoadingPromise)return gptLoadingPromise;
- gptLoadingPromise=new Promise(resolve=>{
-  window.googletag=window.googletag||{cmd:[]};
-  const script=document.createElement("script");script.async=true;script.src="https://securepubads.g.doubleclick.net/tag/js/gpt.js";
-  script.onload=()=>{window.googletag.cmd.push(()=>resolve(true))};
-  script.onerror=()=>resolve(false);document.head.appendChild(script);
- });
- return gptLoadingPromise;
+const READING_UNLOCK_SECONDS=45;
+function readingProgressKey(post,index){return "storyorange-reading-seconds:"+post.id+":"+index}
+function startReadingUnlock(post,index,content){
+ const gate=document.querySelector(".chapter-preview-gate");if(!gate||isChapterUnlocked(post,index))return;
+ const status=gate.querySelector("[data-reading-status]"),bar=gate.querySelector("[data-reading-progress]");
+ let elapsed=Math.min(READING_UNLOCK_SECONDS,Math.max(0,Number(localStorage.getItem(readingProgressKey(post,index)))||0));
+ let last=Date.now(),timer=null,finished=false,started=false,observer=null;
+ const paint=()=>{const remaining=Math.max(0,Math.ceil(READING_UNLOCK_SECONDS-elapsed));if(status)status.textContent=started?(remaining?("Continue reading — unlocks automatically in "+remaining+" seconds"):"Chapter unlocked"):"Scroll to the end of the preview to start the timer.";if(bar)bar.style.width=Math.min(100,elapsed/READING_UNLOCK_SECONDS*100)+"%"};
+ const stop=()=>{if(timer){clearInterval(timer);timer=null}if(observer){observer.disconnect();observer=null}document.removeEventListener("visibilitychange",visibility)};
+ const finish=()=>{if(finished)return;finished=true;stop();grantChapter(post,index);const article=document.querySelector("#chapterText");if(article)article.innerHTML='<h2>'+escapeHTML(content.title||"Chapter")+'</h2>'+chapterImageMarkup(content)+safeRichText(chapterRowsToContent(content));document.querySelectorAll(".chapter-link.locked").forEach(link=>{if(Number(new URL(link.href).searchParams.get("chapter"))===index+1){link.classList.remove("locked");const icon=link.querySelector(".chapter-link-icon"),state=link.querySelector(".chapter-link-state");if(icon)icon.textContent="◉";if(state)state.textContent="READING"}});const sticky=document.querySelector(".sticky-unlock-bar");if(sticky)sticky.remove()};
+ const tick=()=>{const now=Date.now();if(document.visibilityState==="visible"&&now-last<5000){elapsed=Math.min(READING_UNLOCK_SECONDS,elapsed+(now-last)/1000);localStorage.setItem(readingProgressKey(post,index),String(Math.floor(elapsed)))}last=now;paint();if(elapsed>=READING_UNLOCK_SECONDS)finish()};
+ const visibility=()=>{last=Date.now();if(document.visibilityState==="visible"&&started&&!timer)timer=setInterval(tick,1000);if(document.visibilityState!=="visible"&&timer){clearInterval(timer);timer=null}};
+ const begin=()=>{if(started||finished)return;started=true;last=Date.now();paint();document.addEventListener("visibilitychange",visibility);if(document.visibilityState==="visible")timer=setInterval(tick,1000)};
+ if("IntersectionObserver" in window){observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting&&entry.intersectionRatio>=0.15))begin()},{threshold:[0.15]});observer.observe(gate)}
+ else{const check=()=>{const r=gate.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0){window.removeEventListener("scroll",check);begin()}};window.addEventListener("scroll",check,{passive:true});check()}
+ paint();
 }
 async function requestRewardedUnlock(post,index,onGranted){
  const network=cfg.GAM_NETWORK_CODE,unit=cfg.GAM_REWARDED_AD_UNIT;
@@ -222,7 +226,7 @@ async function renderStory(){
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
  const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
- const chapterMarkup=current?(locked?'<article class="chapter-text chapter-locked" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+'<div class="chapter-preview-content">'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'</div><section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>The rest of this chapter is locked</h3><p>Watch one short, optional ad to unlock the full chapter and keep reading.</p><button class="unlock-button" id="unlockChapterBtn" type="button">🔒 Watch an ad to unlock <span>→</span></button><small>Rewarded advertising is optional. The chapter unlocks only after the ad reward is confirmed.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
+ const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'<section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><div class="ad-slot" data-ad-slot="story_inline"></div><small>The rest of the chapter unlocks after 45 seconds of active time from when you reach this section.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
@@ -234,8 +238,9 @@ async function renderStory(){
  chapterMarkup+(locked?'':'<div class="ad-slot" data-ad-slot="story_inline"></div>')+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
  '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div></div>'+
  '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · 40–70% preview each</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><a class="sidebar-back" href="/Web/">← Browse all stories</a></aside></div>'+
- (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">🔒</div><div><strong>The rest of this article is locked</strong><span>Watch one short ad to unlock and keep reading.</span></div><button id="stickyUnlockBtn" type="button">Unlock <b>→</b></button></div>':'');
+ (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Chapter locked</strong><span>Scroll to the end of the preview to start the unlock timer.</span></div></div>':'');
  mountAdSlots(host);
+ if(locked&&current)startReadingUnlock(post,activeIndex,current);
 
  const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1);return}location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1)}};
  ['prevChapter','prevBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex-1)));
