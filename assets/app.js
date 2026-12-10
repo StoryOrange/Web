@@ -61,7 +61,7 @@ function loadAdsterraSmartlink(node){
 }
 function loadAdsterraGlobalScripts(){
  if(adsterraGlobalsLoaded)return;adsterraGlobalsLoaded=true;
- ["https://bauval.org/14/497dc70c9a5401a14d67c0de2835be20","https://abscloud.org/1/f2124de05c8da309d51aa99b32293c64"].forEach(src=>{
+ ["https://bauval.org/14/497dc70c9a5401a14d67c0de2835be20"].forEach(src=>{
   const script=document.createElement("script");script.async=true;script.dataset.cfasync="false";script.src=src;document.body.appendChild(script);
  });
 }
