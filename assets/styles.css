@@ -95,3 +95,11 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 
 .chapter-preview-content{position:relative;overflow:hidden}
 .chapter-preview-content:after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:0;height:64px;pointer-events:none;background:linear-gradient(180deg,rgba(15,16,15,0),rgba(15,16,15,.82));backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+
+/* Adsterra vertical placements: responsive reader column and mobile fallback */
+.reader-sidebar{overflow-y:auto;overscroll-behavior:contain}
+.reader-sidebar .ad-slot{flex:0 0 auto;width:100%;max-width:100%;padding:8px 0;margin:16px auto;overflow:visible}
+.reader-sidebar .ad-slot-vertical-tall{min-height:600px}
+.reader-main>.ad-slot-vertical-medium{width:100%;max-width:100%;min-height:300px;margin:22px auto;display:flex;justify-content:center;align-items:flex-start}
+.reader-main>.ad-slot-vertical-medium .adsterra-frame{flex:0 0 160px}
+@media(max-width:680px){.reader-sidebar{overflow:visible}.reader-sidebar .ad-slot{margin:18px auto}.reader-sidebar .ad-slot-vertical-tall{min-height:600px}.reader-main>.ad-slot-vertical-medium{margin:18px auto}}
