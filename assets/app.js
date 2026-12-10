@@ -35,7 +35,7 @@ const ADSTERRA_IFRAMES={
  inline_rect:{key:"6e1cca65bc3c422bcb81d4d7b2d89e67",width:300,height:250,src:"https://bauval.org/22/6e1cca65bc3c422bcb81d4d7b2d89e67"},
  footer_banner:{key:"d949ed6da94f26f4498af04a1fc15a87",width:468,height:60,src:"https://bauval.org/22/d949ed6da94f26f4498af04a1fc15a87"}
 };
-let adsterraQueue=Promise.resolve(),adsterraGlobalsLoaded=false;
+let adsterraQueue=Promise.resolve();
 function loadAdsterraIframe(node,slot){
  if(node.dataset.mounted==="1")return;
  node.dataset.mounted="1";node.hidden=false;node.classList.add("adsterra-placement");
@@ -59,12 +59,6 @@ function loadAdsterraSmartlink(node){
  node.dataset.mounted="1";node.hidden=false;node.classList.add("adsterra-smartlink");
  node.innerHTML='<span class="ad-label">SPONSORED</span><a href="https://araplhn.org/4/4377d20e05711066d5be8671872170a0" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore a sponsored offer ↗</a>';
 }
-function loadAdsterraGlobalScripts(){
- if(adsterraGlobalsLoaded)return;adsterraGlobalsLoaded=true;
- ["https://bauval.org/14/497dc70c9a5401a14d67c0de2835be20"].forEach(src=>{
-  const script=document.createElement("script");script.async=true;script.dataset.cfasync="false";script.src=src;document.body.appendChild(script);
- });
-}
 function mountAdSlots(root=document){
  root.querySelectorAll("[data-ad-slot]").forEach(node=>{
   const name=node.dataset.adSlot;
@@ -78,8 +72,7 @@ function mountAdSlots(root=document){
   else if(name==="adsterra_smartlink")loadAdsterraSmartlink(node);
   else{node.hidden=true;node.replaceChildren()}
  });
- loadAdsterraGlobalScripts();
-}
+ }
 function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
 function chapterPreviewPercent(content){
  const words=wordCount(content);
