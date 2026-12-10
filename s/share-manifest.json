@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-10T04:32:03.672Z",
-  "count": 59,
+  "generatedAt": "2026-12-10T06:25:19.834Z",
+  "count": 60,
   "stories": [
-    {
-      "slug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "canonicalSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "routeSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "title": "\"I woke up with a mafia boss's arm around my waist, and by breakfast, his guards were announcing our engagement.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/cover-622a918b06dbc215.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3ce9048e-2ea6-4c0b-a074-d5c8f2a59199-904538313_122133460929364479_1784141440424015424_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
     {
       "slug": "18-surgeons-said-cut-his-arm-off-the-maid-said-you-stitched-the-wrong-thread",
       "canonicalSlug": "18-surgeons-said-cut-his-arm-off-the-maid-said-you-stitched-the-wrong-thread",
@@ -33,6 +18,36 @@
       "sourceHeight": 1402
     },
     {
+      "slug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "canonicalSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "routeSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
+      "title": "\"12 Armed Men Laughed at the Fat Baker… Until She Lit the Alley on Fire to Save the Mafia Boss\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/cover-c9c6c3f3e1b9c69e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/af752ea4-9ae9-422a-bb6f-465e1071a386-e687f24f-716f-4867-a3ef-824c4370a793.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 613,
+      "sourceHeight": 673
+    },
+    {
+      "slug": "they-locked-the-most-dangerous-man-in-chicago-in-a-burning-freezer-only-the-cleaning-lady-they-laughed-at-ran-back-in",
+      "canonicalSlug": "they-locked-the-most-dangerous-man-in-chicago-in-a-burning-freezer-only-the-cleaning-lady-they-laughed-at-ran-back-in",
+      "routeSlug": "they-locked-the-most-dangerous-man-in-chicago-in-a-burning-freezer-only-the-cleaning-lady-they-laughed-at-ran-back-in",
+      "title": "\"They Locked the Most Dangerous Man in Chicago in a Burning Freezer. Only the Cleaning Lady They Laughed At Ran Back In.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/they-locked-the-most-dangerous-man-in-chicago-in-a-burning-freezer-only-the-cleaning-lady-they-laughed-at-ran-back-in/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/they-locked-the-most-dangerous-man-in-chicago-in-a-burning-freezer-only-the-cleaning-lady-they-laughed-at-ran-back-in/cover-fc50eb6069c0d710.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/9fe7ca52-e613-4c00-91e4-23c388163a42-893596567_122132919093364479_1312346663053755621_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
       "slug": "the-most-feared-man-in-boston-was-begging-me-to-wake-up-and-then-the-doctor-said-i-was-pregnant",
       "canonicalSlug": "the-most-feared-man-in-boston-was-begging-me-to-wake-up-and-then-the-doctor-said-i-was-pregnant",
       "routeSlug": "the-most-feared-man-in-boston-was-begging-me-to-wake-up-and-then-the-doctor-said-i-was-pregnant",
@@ -42,6 +57,21 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/the-most-feared-man-in-boston-was-begging-me-to-wake-up-and-then-the-doctor-said-i-was-pregnant/cover-952f4d57906319a9.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/e42d8f94-cbae-4898-bd23-0794b5c79512-902019673_122133654339364479_1936418000292905174_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "canonicalSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "routeSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "title": "\"I woke up with a mafia boss's arm around my waist, and by breakfast, his guards were announcing our engagement.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/cover-622a918b06dbc215.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3ce9048e-2ea6-4c0b-a074-d5c8f2a59199-904538313_122133460929364479_1784141440424015424_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
@@ -241,21 +271,6 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
-    },
-    {
-      "slug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
-      "canonicalSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
-      "routeSlug": "12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss",
-      "title": "\"12 Armed Men Laughed at the Fat Baker… Until She Lit the Alley on Fire to Save the Mafia Boss\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/12-armed-men-laughed-at-the-fat-baker-until-she-lit-the-alley-on-fire-to-save-the-mafia-boss/cover-c9c6c3f3e1b9c69e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/af752ea4-9ae9-422a-bb6f-465e1071a386-e687f24f-716f-4867-a3ef-824c4370a793.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 613,
-      "sourceHeight": 673
     },
     {
       "slug": "go-find-a-man-before-sunrise-my-fiance-laughed-with-his-ex-in-his-lap-so-i-walked-straight-to-his-best-friend",
