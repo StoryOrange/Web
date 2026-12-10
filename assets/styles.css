@@ -92,3 +92,6 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 .reading-progress-track span{box-shadow:0 0 12px rgba(232,166,75,.55)}
 .sticky-unlock-bar{background:rgba(15,16,15,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(225,165,83,.32);box-shadow:0 -14px 42px rgba(0,0,0,.48)}
 .sticky-unlock-bar:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(229,163,68,.07),transparent 48%,rgba(229,163,68,.07));pointer-events:none}
+
+.chapter-preview-content{position:relative;overflow:hidden}
+.chapter-preview-content:after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:0;height:64px;pointer-events:none;background:linear-gradient(180deg,rgba(15,16,15,0),rgba(15,16,15,.82));backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
