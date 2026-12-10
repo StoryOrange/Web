@@ -81,3 +81,26 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 /* Per-chapter readership counts */
 .sidebar-chapter-list .chapter-link-views{font-size:9px;letter-spacing:.2px;color:#d5a45f;white-space:nowrap}
 .chapter-topbar .current-chapter-views{font-size:9px;letter-spacing:.2px;color:#b8b9b1}
+
+
+/* Rewarded chapter unlock — blurred preview and fixed unlock strip */
+.chapter-locked .chapter-preview-content{position:relative;overflow:hidden;padding-bottom:34px}
+.chapter-locked .chapter-preview-content:after{content:"";position:absolute;z-index:1;left:0;right:0;bottom:0;height:155px;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);background:linear-gradient(to bottom,rgba(22,24,22,0),rgba(18,20,18,.94))}
+.chapter-preview-gate{margin:0 6% 36px;padding:22px 24px;border:1px solid #443a2b;border-radius:12px;background:#191b19;text-align:center;color:#f2efe8}
+.chapter-preview-gate h3{color:#f5f2e9}
+.chapter-preview-gate>p:not(.lock-kicker){color:#b7b7af}
+.chapter-preview-gate .unlock-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:9px;background:linear-gradient(110deg,#f3a51f,#e87900);color:#171512;font-weight:800;padding:13px 20px;cursor:pointer;font-size:12px}
+.chapter-preview-gate .unlock-button:hover,.sticky-unlock-bar button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.chapter-preview-gate small{color:#a6a69e}
+.sticky-unlock-bar{z-index:80;justify-content:center;gap:14px;padding:14px 20px;background:rgba(18,18,17,.97);border-top:1px solid #3b3328;box-shadow:0 -12px 40px rgba(0,0,0,.45);backdrop-filter:blur(12px)}
+.sticky-unlock-bar .sticky-lock-icon{width:38px;height:38px;flex:0 0 38px;border-radius:10px;background:#f2a11c;color:#171512;font-size:18px}
+.sticky-unlock-bar strong{font-size:12px;color:#fff}
+.sticky-unlock-bar span{font-size:10px;color:#c1beb6}
+.sticky-unlock-bar button{border-radius:9px;background:linear-gradient(110deg,#f3a51f,#e87900);padding:12px 20px;font-size:11px}
+@media(max-width:680px){
+ .chapter-preview-gate{margin:0 18px 28px;padding:18px 14px}
+ .sticky-unlock-bar{justify-content:space-between;padding:10px 12px;gap:9px}
+ .sticky-unlock-bar strong{font-size:10px}
+ .sticky-unlock-bar span{font-size:8px}
+ .sticky-unlock-bar button{font-size:9px;padding:10px 12px}
+}
