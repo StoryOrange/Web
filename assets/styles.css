@@ -142,3 +142,24 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
  .related-section{padding:22px 16px}
  .locked-chapter-panel{margin:30px 12px;padding:26px 16px}
 }
+
+
+/* Mobile cleanup: protect the story cover and reduce end-of-page ad clutter */
+@media(max-width:680px){
+  .reader-shell{gap:12px}
+  .story-heading{position:relative;z-index:1;display:flex;flex-direction:column}
+  .story-heading .reader-cover{width:min(100%,320px);height:auto;max-height:none;aspect-ratio:2/3;object-fit:cover;margin:0 auto 18px;position:relative;z-index:2}
+  .reader-sidebar{order:2;margin:8px 12px 18px;padding:12px}
+  .reader-sidebar .sidebar-story-title{padding-bottom:10px}
+  .reader-sidebar .sidebar-chapter-heading{padding:10px 0 8px}
+  .reader-sidebar .sidebar-chapter-list{max-height:190px;min-height:0;overflow-y:auto}
+  .reader-sidebar .ad-slot,
+  .reader-sidebar .adsterra-placement{display:none!important}
+  .reader-sidebar .ad-slot-vertical-tall{display:none!important;min-height:0!important}
+  .reader-main>.ad-slot[data-ad-slot="story_bottom"]{margin:14px auto 18px}
+  .reader-main>.ad-slot[data-ad-slot="adsterra_native"],
+  .reader-main>.ad-slot[data-ad-slot="adsterra_smartlink_secondary"]{display:none!important}
+  .reader-main>.ad-slot[data-ad-slot="story_bottom"]~.ad-slot[data-ad-slot="story_bottom"]{display:none!important}
+  .reader-main>.ad-slot{margin-block:12px}
+  .related-section{margin-top:8px}
+}
