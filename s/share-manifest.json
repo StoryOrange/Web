@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:22:02.098Z",
+  "generatedAt": "2026-12-11T04:03:30.941Z",
   "count": 66,
   "stories": [
     {
@@ -18,21 +18,6 @@
       "sourceHeight": 1467
     },
     {
-      "slug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
-      "routeSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
-      "title": "\"He Walked Through Arrivals With Another Woman While I Held His Three Newborn Daughters… Then I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/34b495b3-7f4d-4a11-b5e9-9a3271c92ff8-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
-    },
-    {
       "slug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
       "canonicalSlug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
       "routeSlug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
@@ -46,6 +31,21 @@
       "coverHeight": 630,
       "sourceWidth": 474,
       "sourceHeight": 692
+    },
+    {
+      "slug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "routeSlug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
+      "title": "\"He Walked Through Arrivals With Another Woman While I Held His Three Newborn Daughters… Then I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/34b495b3-7f4d-4a11-b5e9-9a3271c92ff8-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
     },
     {
       "slug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
