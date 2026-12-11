@@ -249,18 +249,33 @@ async function renderStory(){
  '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div><div class="ad-slot" data-ad-slot="adsterra_smartlink"></div><div class="ad-slot adsterra-smartlink-secondary" data-ad-slot="adsterra_smartlink_secondary" data-smartlink-url="https://asiafilm.org/4/eea969f0949766e15d108e945849277b" data-smartlink-label="Discover another sponsored offer ↗"></div></div>'+
  '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · 40–70% preview each</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><div class="ad-slot ad-slot-vertical-tall" data-ad-slot="reader_sidebar_tall"></div><a class="sidebar-back" href="/Web/">← Browse all stories</a></aside></div>'+
  (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Chapter locked</strong><span>Scroll to the end of the preview to start the unlock timer.</span></div></div>':'');
- // On phones, place the compact chapter navigator beside the story cover.
+ // Build a dedicated two-column cover + chapter navigator row on phones.
  const mobileReaderLayout=window.matchMedia("(max-width:680px)");
- const placeMobileChapterList=()=>{
+ const syncMobileCoverToc=()=>{
   const heading=host.querySelector(".story-heading"),sidebar=host.querySelector(".reader-sidebar"),cover=heading?.querySelector(".reader-cover");
   if(!heading||!sidebar||!cover)return;
-  if(mobileReaderLayout.matches){cover.insertAdjacentElement("afterend",sidebar);}
-  else{host.querySelector(".reader-shell")?.appendChild(sidebar);}
+  let row=heading.querySelector(":scope > .mobile-cover-toc");
+  if(mobileReaderLayout.matches){
+   if(!row){row=document.createElement("div");row.className="mobile-cover-toc";heading.insertBefore(row,cover);}
+   row.append(cover,sidebar);
+  }else{
+   const meta=heading.querySelector(".story-heading-meta");
+   if(row){row.remove();}
+   if(meta)heading.insertBefore(cover,meta);else heading.prepend(cover);
+   host.querySelector(".reader-shell")?.appendChild(sidebar);
+  }
  };
- placeMobileChapterList();
- if(!window.__storyOrangeChapterLayoutBound){
-  window.__storyOrangeChapterLayoutBound=true;
-  mobileReaderLayout.addEventListener?.("change",()=>{const h=document.querySelector("#reader .story-heading"),side=document.querySelector("#reader .reader-sidebar"),img=h?.querySelector(".reader-cover");if(!h||!side||!img)return;if(mobileReaderLayout.matches)img.insertAdjacentElement("afterend",side);else document.querySelector("#reader .reader-shell")?.appendChild(side);});
+ syncMobileCoverToc();
+ if(!window.__storyOrangeCoverTocListener){
+  window.__storyOrangeCoverTocListener=true;
+  window.addEventListener("resize",()=>{
+   const root=document.querySelector("#reader"),heading=root?.querySelector(".story-heading"),sidebar=root?.querySelector(".reader-sidebar"),cover=heading?.querySelector(".reader-cover");
+   if(!heading||!sidebar||!cover)return;
+   const mobile=window.matchMedia("(max-width:680px)").matches;
+   let row=heading.querySelector(":scope > .mobile-cover-toc");
+   if(mobile){if(!row){row=document.createElement("div");row.className="mobile-cover-toc";heading.insertBefore(row,cover);}row.append(cover,sidebar);}
+   else{if(row)row.remove();const meta=heading.querySelector(".story-heading-meta");if(meta)heading.insertBefore(cover,meta);root.querySelector(".reader-shell")?.appendChild(sidebar);}
+  },{passive:true});
  }
  const chapterArticle=host.querySelector("#chapterText");
  if(chapterArticle){
