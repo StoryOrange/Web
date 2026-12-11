@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:03:30.941Z",
+  "generatedAt": "2026-12-11T05:46:44.363Z",
   "count": 66,
   "stories": [
     {
@@ -18,6 +18,21 @@
       "sourceHeight": 1467
     },
     {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
+    },
+    {
       "slug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
       "canonicalSlug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
       "routeSlug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
@@ -31,6 +46,21 @@
       "coverHeight": 630,
       "sourceWidth": 474,
       "sourceHeight": 692
+    },
+    {
+      "slug": "miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold",
+      "canonicalSlug": "miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold",
+      "routeSlug": "miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold",
+      "title": "\"Miss Hollis, please explain the quarterly projections.\" He looked at me like a stranger, but he was the father of the child I never got to hold.",
+      "shareUrl": "https://storyorange.github.io/Web/s/miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold/cover-31a09c134715c997.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/be316878-f156-4bd7-a364-421149ba1afe-935699634_122139807452950353_1747589006128525274_n__1_.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1087,
+      "sourceHeight": 1447
     },
     {
       "slug": "he-walked-through-arrivals-with-another-woman-while-i-held-his-three-newborn-daughters-then-i-smiled-and-said-absolutely",
@@ -91,21 +121,6 @@
       "coverHeight": 630,
       "sourceWidth": 1086,
       "sourceHeight": 1448
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
     },
     {
       "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
@@ -897,21 +912,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/he-humiliated-me-in-court-never-knowing-i-had-50-million-and-one-phone-call-waiting/cover-9827720681ef9ce8.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/71dce589-1f89-4654-b18e-72f2c9e6a5a6-927572567_122139673850950353_6378888872436275253_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1087,
-      "sourceHeight": 1447
-    },
-    {
-      "slug": "miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold",
-      "canonicalSlug": "miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold",
-      "routeSlug": "miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold",
-      "title": "\"Miss Hollis, please explain the quarterly projections.\" He looked at me like a stranger, but he was the father of the child I never got to hold.",
-      "shareUrl": "https://storyorange.github.io/Web/s/miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold/cover-31a09c134715c997.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/be316878-f156-4bd7-a364-421149ba1afe-935699634_122139807452950353_1747589006128525274_n__1_.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1087,
