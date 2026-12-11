@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-11T05:46:44.363Z",
-  "count": 66,
+  "generatedAt": "2026-12-11T07:21:10.737Z",
+  "count": 67,
   "stories": [
+    {
+      "slug": "does-it-hurt-yet-my-mother-in-law-asked-coldly-while-my-husband-hammered-my-foot-not-knowing-my-sister-was-saving-everything",
+      "canonicalSlug": "does-it-hurt-yet-my-mother-in-law-asked-coldly-while-my-husband-hammered-my-foot-not-knowing-my-sister-was-saving-everything",
+      "routeSlug": "does-it-hurt-yet-my-mother-in-law-asked-coldly-while-my-husband-hammered-my-foot-not-knowing-my-sister-was-saving-everything",
+      "title": "\"Does it hurt yet?\" My Mother-in-Law Asked Coldly While My Husband Hammered My Foot, Not Knowing My Sister Was Saving Everything",
+      "shareUrl": "https://storyorange.github.io/Web/s/does-it-hurt-yet-my-mother-in-law-asked-coldly-while-my-husband-hammered-my-foot-not-knowing-my-sister-was-saving-everything/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/does-it-hurt-yet-my-mother-in-law-asked-coldly-while-my-husband-hammered-my-foot-not-knowing-my-sister-was-saving-everything/cover-23c90a2e8918201f.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/615697cf-72f9-47a7-b34c-6b699570c7ff-819898366_122103448964558905_2272767301311503644_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
+      "slug": "a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was",
+      "canonicalSlug": "a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was",
+      "routeSlug": "a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was",
+      "title": "\"A Woman Needs to Be Hit to Learn Her Place!\" My Husband Screamed, Flipping the Table. He Had No Idea What I Really Was.",
+      "shareUrl": "https://storyorange.github.io/Web/s/a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was/cover-b1b5510c8e7313c7.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/237ccdd7-956f-4f5e-9845-f763894a24ff-917337028_122131208289313759_8310306091942251766_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
       "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
@@ -18,21 +48,6 @@
       "sourceHeight": 1467
     },
     {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
-    },
-    {
       "slug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
       "canonicalSlug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
       "routeSlug": "your-twins-are-doing-beautifully-mr-mitchell-and-my-mistress-went-pale",
@@ -46,6 +61,21 @@
       "coverHeight": 630,
       "sourceWidth": 474,
       "sourceHeight": 692
+    },
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
     },
     {
       "slug": "miss-hollis-please-explain-the-quarterly-projections-he-looked-at-me-like-a-stranger-but-he-was-the-father-of-the-child-i-never-got-to-hold",
@@ -207,21 +237,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/stay-with-me-tonight-not-as-my-maid-as-the-only-person-who-chose-to-be-here-without-me-having-to-buy-it-the-dying-billionaire-s-last-request-that-left-his-maid-frozen/cover-a6dcbcae4da54a79.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4c9899c9-084e-4206-b60f-1df6f9a6b380-705682088_122114333708950353_974949091568578755_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was",
-      "canonicalSlug": "a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was",
-      "routeSlug": "a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was",
-      "title": "\"A Woman Needs to Be Hit to Learn Her Place!\" My Husband Screamed, Flipping the Table. He Had No Idea What I Really Was.",
-      "shareUrl": "https://storyorange.github.io/Web/s/a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/a-woman-needs-to-be-hit-to-learn-her-place-my-husband-screamed-flipping-the-table-he-had-no-idea-what-i-really-was/cover-b1b5510c8e7313c7.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/237ccdd7-956f-4f5e-9845-f763894a24ff-917337028_122131208289313759_8310306091942251766_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
