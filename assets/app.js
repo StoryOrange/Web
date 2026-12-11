@@ -69,7 +69,7 @@ function mountAdSlots(root=document){
   }else if(name==="home_inline"||name==="story_inline")loadAdsterraIframe(node,ADSTERRA_IFRAMES.inline_rect);
   else if(name==="home_bottom"||name==="story_bottom")loadAdsterraIframe(node,ADSTERRA_IFRAMES.footer_banner);
   else if(name==="reader_sidebar_medium")loadAdsterraIframe(node,ADSTERRA_IFRAMES.sidebar_medium);
-  else if(name==="reader_sidebar_tall")loadAdsterraIframe(node,ADSTERRA_IFRAMES.sidebar_tall);
+  else if(name==="reader_sidebar_tall")loadAdsterraIframe(node,window.matchMedia("(max-width: 760px)").matches?ADSTERRA_IFRAMES.sidebar_medium:ADSTERRA_IFRAMES.sidebar_tall);
   else if(name==="adsterra_native")loadAdsterraNative(node);
   else if(name==="adsterra_smartlink"||name==="adsterra_smartlink_secondary")loadAdsterraSmartlink(node);
   else{node.hidden=true;node.replaceChildren()}
@@ -234,7 +234,7 @@ async function renderStory(){
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
  const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
- const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+'<div class="chapter-preview-content">'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'</div><section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><div class="ad-slot" data-ad-slot="story_inline"></div><small>The rest of the chapter unlocks after 30 seconds of active reading time.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
+ const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+'<div class="chapter-preview-content">'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'</div><section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><small>The rest of the chapter unlocks after 30 seconds of active reading time.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
@@ -243,10 +243,23 @@ async function renderStory(){
  '<header class="story-heading">'+(safeHttpsUrl(post.image_url)?'<img class="reader-cover" src="'+escapeHTML(safeHttpsUrl(post.image_url))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><p>'+escapeHTML(post.seo_description||postExcerpt(post))+'</p><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
  intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
  '<div class="chapter-topbar"><div><small>NOW READING</small><strong>CHAPTER '+(activeIndex+1)+' <span>/ '+total+'</span></strong><small class="current-chapter-views">👁 '+Number(current?.views||0).toLocaleString("en-US")+' views</small></div><div class="chapter-top-actions">'+nav('prevChapter','← PREVIOUS',activeIndex===0)+' '+nav('nextChapter','NEXT →',activeIndex===total-1)+'</div></div>'+
- chapterMarkup+'<div class="ad-slot ad-slot-vertical-medium" data-ad-slot="reader_sidebar_medium"></div>'+(locked?'':'<div class="ad-slot" data-ad-slot="story_inline"></div>')+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
+ chapterMarkup+'<div class="ad-slot" data-ad-slot="story_bottom"></div>'+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
  '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div><div class="ad-slot" data-ad-slot="adsterra_smartlink"></div><div class="ad-slot adsterra-smartlink-secondary" data-ad-slot="adsterra_smartlink_secondary" data-smartlink-url="https://asiafilm.org/4/eea969f0949766e15d108e945849277b" data-smartlink-label="Discover another sponsored offer ↗"></div></div>'+
  '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · 40–70% preview each</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><div class="ad-slot ad-slot-vertical-tall" data-ad-slot="reader_sidebar_tall"></div><a class="sidebar-back" href="/Web/">← Browse all stories</a></aside></div>'+
  (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Chapter locked</strong><span>Scroll to the end of the preview to start the unlock timer.</span></div></div>':'');
+ const chapterArticle=host.querySelector("#chapterText");
+ if(chapterArticle){
+  const adContent=chapterArticle.querySelector(".chapter-preview-content")||chapterArticle;
+  const paragraphs=adContent.querySelectorAll(":scope > p");
+  if(paragraphs.length>=2){
+   const target=paragraphs[Math.min(paragraphs.length-1,Math.max(1,Math.floor(paragraphs.length/2)))];
+   const midAd=document.createElement("div");midAd.className="ad-slot ad-slot-vertical-medium";midAd.dataset.adSlot="reader_sidebar_medium";
+   target.insertAdjacentElement("afterend",midAd);
+  }else if(adContent===chapterArticle){
+   const midAd=document.createElement("div");midAd.className="ad-slot ad-slot-vertical-medium";midAd.dataset.adSlot="reader_sidebar_medium";
+   chapterArticle.insertBefore(midAd,chapterArticle.querySelector(".chapter-preview-gate")||null);
+  }
+ }
  mountAdSlots(host);
  if(locked&&current)startReadingUnlock(post,activeIndex,current);
 
