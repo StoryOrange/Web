@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:17:58.902Z",
+  "generatedAt": "2026-12-11T00:31:05.100Z",
   "count": 66,
   "stories": [
     {
@@ -16,6 +16,36 @@
       "coverHeight": 630,
       "sourceWidth": 1072,
       "sourceHeight": 1467
+    },
+    {
+      "slug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
+      "canonicalSlug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
+      "routeSlug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
+      "title": "\"A Waitress Fought Three Armed Men With a Broken Chair Leg… Not Knowing Who She Was Saving\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving/cover-2ce38cd9c69a5b4b.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/0fd87d7e-5acb-4581-a377-786fbe7c2a92-243b8ca9-9400-41a6-8d99-ec991208b9cf.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 599,
+      "sourceHeight": 647
+    },
+    {
+      "slug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "canonicalSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "routeSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "title": "\"'You Wanted to Be a Mother, So Act Like One,' My Husband Said Before Leaving Me Alone With Our Twin Babies. Four Days Later, He Opened the Door and Froze.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/cover-8c9f4a378dd1730e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c106d07a-261c-40b5-8217-b33467836b7d-523cb522-9bd8-4719-a4c1-f9e85781b204.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "your-wife-has-been-shot-twice-the-nurse-whispered-at-2-am-and-the-mafia-boss-realized-his-wife-had-been-lying-to-him",
@@ -301,21 +331,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
-      "canonicalSlug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
-      "routeSlug": "a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving",
-      "title": "\"A Waitress Fought Three Armed Men With a Broken Chair Leg… Not Knowing Who She Was Saving\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/a-waitress-fought-three-armed-men-with-a-broken-chair-leg-not-knowing-who-she-was-saving/cover-2ce38cd9c69a5b4b.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/0fd87d7e-5acb-4581-a377-786fbe7c2a92-243b8ca9-9400-41a6-8d99-ec991208b9cf.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 599,
-      "sourceHeight": 647
     },
     {
       "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
@@ -732,21 +747,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/the-receptionist-gave-me-the-wrong-key-i-walked-into-a-billionaire-s-room-and-three-weeks-later-three-pregnancy-tests-changed-my-life/cover-f8893b488b6b740a.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/704019d1-f38f-4c23-8afa-c0879d3d0bcc-939641116_122136823713364479_2801750004469967892_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
-      "canonicalSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
-      "routeSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
-      "title": "\"'You Wanted to Be a Mother, So Act Like One,' My Husband Said Before Leaving Me Alone With Our Twin Babies. Four Days Later, He Opened the Door and Froze.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/cover-8c9f4a378dd1730e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c106d07a-261c-40b5-8217-b33467836b7d-523cb522-9bd8-4719-a4c1-f9e85781b204.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
