@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-12T12:43:43.071Z",
+  "generatedAt": "2026-12-12T14:11:25.794Z",
   "count": 90,
   "stories": [
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
+    },
     {
       "slug": "he-whipped-me-thirty-times-at-my-own-birthday-party-then-i-made-one-phone-call",
       "canonicalSlug": "he-whipped-me-thirty-times-at-my-own-birthday-party-then-i-made-one-phone-call",
@@ -226,21 +241,6 @@
       "coverHeight": 630,
       "sourceWidth": 474,
       "sourceHeight": 692
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
     },
     {
       "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
