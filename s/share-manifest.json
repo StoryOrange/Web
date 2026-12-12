@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-12T17:41:39.022Z",
+  "generatedAt": "2026-12-12T18:40:04.937Z",
   "count": 97,
   "stories": [
+    {
+      "slug": "the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests",
+      "canonicalSlug": "the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests",
+      "routeSlug": "the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests",
+      "title": "\"The Mafia Boss Mocked His Maid: 'Dance With Me and I'll Marry You!' — Then His Grandmother Whispered a Name That Silenced 200 Guests\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests/cover-d30c0ae0b2cc5797.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/f232b275-995b-410b-9cb0-a15a6c5256ae-ed552fae-b33c-4c3a-bd8c-5ee9a4bb0c37.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 520,
+      "sourceHeight": 709
+    },
+    {
+      "slug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "canonicalSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "routeSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "title": "\"I Was the Most Feared Mafia Boss in New York, Yet the Sight of Her Dragging Herself Across the Snow Brought Me to My Knees.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/cover-4791b33d6635e0e3.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4ac41937-04bf-4421-a161-b1e7f7af2152-932199996_122135564997364479_780363253803142534_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -31,21 +61,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests",
-      "canonicalSlug": "the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests",
-      "routeSlug": "the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests",
-      "title": "\"The Mafia Boss Mocked His Maid: 'Dance With Me and I'll Marry You!' — Then His Grandmother Whispered a Name That Silenced 200 Guests\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/the-mafia-boss-mocked-his-maid-dance-with-me-and-i-ll-marry-you-then-his-grandmother-whispered-a-name-that-silenced-200-guests/cover-d30c0ae0b2cc5797.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/f232b275-995b-410b-9cb0-a15a6c5256ae-ed552fae-b33c-4c3a-bd8c-5ee9a4bb0c37.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 520,
-      "sourceHeight": 709
     },
     {
       "slug": "she-walked-into-divorce-court-alone-and-her-mother-in-law-laughed-then-i-opened-my-folder",
@@ -106,21 +121,6 @@
       "coverHeight": 630,
       "sourceWidth": 474,
       "sourceHeight": 692
-    },
-    {
-      "slug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
-      "canonicalSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
-      "routeSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
-      "title": "\"I Was the Most Feared Mafia Boss in New York, Yet the Sight of Her Dragging Herself Across the Snow Brought Me to My Knees.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/cover-4791b33d6635e0e3.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4ac41937-04bf-4421-a161-b1e7f7af2152-932199996_122135564997364479_780363253803142534_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "six-months-pregnant-with-triplets-i-was-thrown-into-the-freezing-rain-by-my-husband-then-a-billionaire-stranger-called-me-by-name",
