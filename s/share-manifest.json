@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-12T15:24:17.667Z",
-  "count": 90,
+  "generatedAt": "2026-12-12T16:35:57.357Z",
+  "count": 92,
   "stories": [
+    {
+      "slug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "canonicalSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "routeSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "title": "\"I Was the Most Feared Mafia Boss in New York, Yet the Sight of Her Dragging Herself Across the Snow Brought Me to My Knees.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/cover-4791b33d6635e0e3.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4ac41937-04bf-4421-a161-b1e7f7af2152-932199996_122135564997364479_780363253803142534_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "six-months-pregnant-with-triplets-i-was-thrown-into-the-freezing-rain-by-my-husband-then-a-billionaire-stranger-called-me-by-name",
+      "canonicalSlug": "six-months-pregnant-with-triplets-i-was-thrown-into-the-freezing-rain-by-my-husband-then-a-billionaire-stranger-called-me-by-name",
+      "routeSlug": "six-months-pregnant-with-triplets-i-was-thrown-into-the-freezing-rain-by-my-husband-then-a-billionaire-stranger-called-me-by-name",
+      "title": "\"Six Months Pregnant With Triplets, I Was Thrown Into the Freezing Rain by My Husband… Then a Billionaire Stranger Called Me by Name.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/six-months-pregnant-with-triplets-i-was-thrown-into-the-freezing-rain-by-my-husband-then-a-billionaire-stranger-called-me-by-name/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/six-months-pregnant-with-triplets-i-was-thrown-into-the-freezing-rain-by-my-husband-then-a-billionaire-stranger-called-me-by-name/cover-da69b3185a974bc0.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/bae9ba7d-fcf7-436c-a4ce-7ec70e11d793-939706302_122134028019299366_1334082592293145037_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
