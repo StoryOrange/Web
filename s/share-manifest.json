@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-12T22:24:22.949Z",
+  "generatedAt": "2026-12-12T23:28:07.253Z",
   "count": 97,
   "stories": [
     {
-      "slug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
-      "canonicalSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
-      "routeSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
-      "title": "\"'You Wanted to Be a Mother, So Act Like One,' My Husband Said Before Leaving Me Alone With Our Twin Babies. Four Days Later, He Opened the Door and Froze.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/",
+      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/cover-8c9f4a378dd1730e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c106d07a-261c-40b5-8217-b33467836b7d-523cb522-9bd8-4719-a4c1-f9e85781b204.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
     },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -33,19 +33,19 @@
       "sourceHeight": 621
     },
     {
-      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/",
+      "slug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "canonicalSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "routeSlug": "you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze",
+      "title": "\"'You Wanted to Be a Mother, So Act Like One,' My Husband Said Before Leaving Me Alone With Our Twin Babies. Four Days Later, He Opened the Door and Froze.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/cover-8c9f4a378dd1730e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c106d07a-261c-40b5-8217-b33467836b7d-523cb522-9bd8-4719-a4c1-f9e85781b204.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
