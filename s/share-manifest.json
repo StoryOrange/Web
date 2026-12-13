@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:28:29.092Z",
+  "generatedAt": "2026-12-13T16:37:43.977Z",
   "count": 116,
   "stories": [
     {
@@ -31,6 +31,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
+      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
@@ -91,21 +106,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "canonicalSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "routeSlug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
-      "title": "\"She Whipped Me for Breaking a $50,000 Bottle, But I Did It to Save the Mafia Boss's Life\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life/cover-ade9af300c16907e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/517dbf8d-178f-4381-b42b-c8d46795e96b-894227822_122152142373354758_2157350555780583305_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
     },
     {
       "slug": "he-poured-boiling-water-on-me-every-day-until-the-doctor-said-she-was-never-infertile",
