@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-13T12:42:45.073Z",
+  "generatedAt": "2026-12-13T14:11:23.645Z",
   "count": 116,
   "stories": [
+    {
+      "slug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "canonicalSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "routeSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
+      "title": "\"I Was the Most Feared Mafia Boss in New York, Yet the Sight of Her Dragging Herself Across the Snow Brought Me to My Knees.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/cover-4791b33d6635e0e3.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4ac41937-04bf-4421-a161-b1e7f7af2152-932199996_122135564997364479_780363253803142534_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "canonicalSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "routeSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
+      "title": "\"I woke up with a mafia boss's arm around my waist, and by breakfast, his guards were announcing our engagement.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/cover-622a918b06dbc215.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3ce9048e-2ea6-4c0b-a074-d5c8f2a59199-904538313_122133460929364479_1784141440424015424_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -18,21 +48,6 @@
       "sourceHeight": 621
     },
     {
-      "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "canonicalSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "routeSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "title": "\"Four Little Boys Walked Into a Restaurant Bathroom… and Each One Had My Face.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/cover-72946c292f6e1dc1.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/16e489aa-8680-4b7f-b1af-ba30ffd44f18-769309507_122117301561299366_5520382231290478968_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1134,
-      "sourceHeight": 1387
-    },
-    {
       "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
       "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
       "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
@@ -46,6 +61,21 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "canonicalSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "routeSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "title": "\"Four Little Boys Walked Into a Restaurant Bathroom… and Each One Had My Face.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/cover-72946c292f6e1dc1.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/16e489aa-8680-4b7f-b1af-ba30ffd44f18-769309507_122117301561299366_5520382231290478968_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1134,
+      "sourceHeight": 1387
     },
     {
       "slug": "my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded",
@@ -273,21 +303,6 @@
       "sourceHeight": 1402
     },
     {
-      "slug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "canonicalSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "routeSlug": "i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement",
-      "title": "\"I woke up with a mafia boss's arm around my waist, and by breakfast, his guards were announcing our engagement.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-woke-up-with-a-mafia-boss-s-arm-around-my-waist-and-by-breakfast-his-guards-were-announcing-our-engagement/cover-622a918b06dbc215.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3ce9048e-2ea6-4c0b-a074-d5c8f2a59199-904538313_122133460929364479_1784141440424015424_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
       "slug": "he-locked-me-in-the-cellar-while-i-was-in-labor-with-twins-so-he-could-fly-away-with-his-mistress-then-i-dialed-a-number-i-swore-i-d-never-use",
       "canonicalSlug": "he-locked-me-in-the-cellar-while-i-was-in-labor-with-twins-so-he-could-fly-away-with-his-mistress-then-i-dialed-a-number-i-swore-i-d-never-use",
       "routeSlug": "he-locked-me-in-the-cellar-while-i-was-in-labor-with-twins-so-he-could-fly-away-with-his-mistress-then-i-dialed-a-number-i-swore-i-d-never-use",
@@ -436,21 +451,6 @@
       "coverHeight": 630,
       "sourceWidth": 464,
       "sourceHeight": 626
-    },
-    {
-      "slug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
-      "canonicalSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
-      "routeSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
-      "title": "\"I Was the Most Feared Mafia Boss in New York, Yet the Sight of Her Dragging Herself Across the Snow Brought Me to My Knees.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees/cover-4791b33d6635e0e3.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4ac41937-04bf-4421-a161-b1e7f7af2152-932199996_122135564997364479_780363253803142534_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "he-slammed-my-eight-month-pregnant-belly-into-a-counter-over-a-14-blanket-then-a-stranger-grabbed-him-by-the-collar-and-whispered-i-know-exactly-who-you-are",
