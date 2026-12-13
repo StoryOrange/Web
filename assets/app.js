@@ -243,9 +243,9 @@ async function renderStory(){
  document.title=(post.seo_title||post.title)+" — StoryOrange";
  const meta=$('meta[name="description"]');if(meta)meta.content=post.seo_description||postExcerpt(post);
  const saved=JSON.parse(localStorage.getItem("storyorange-saved")||"[]");
+ post._chapterIds=chapters.map(chapter=>chapter.id);
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
-  post._chapterIds=chapters.map(chapter=>chapter.id);
   const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+buildChapterGate(safeRichText(chapterRowsToContent(current)),activeIndex)+'</article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
   const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
