@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:35:41.061Z",
+  "generatedAt": "2026-12-13T12:42:45.073Z",
   "count": 116,
   "stories": [
     {
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "canonicalSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "routeSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "title": "\"Four Little Boys Walked Into a Restaurant Bathroom… and Each One Had My Face.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/cover-72946c292f6e1dc1.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/16e489aa-8680-4b7f-b1af-ba30ffd44f18-769309507_122117301561299366_5520382231290478968_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1134,
+      "sourceHeight": 1387
     },
     {
       "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
@@ -136,21 +151,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "canonicalSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "routeSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "title": "\"Four Little Boys Walked Into a Restaurant Bathroom… and Each One Had My Face.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/cover-72946c292f6e1dc1.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/16e489aa-8680-4b7f-b1af-ba30ffd44f18-769309507_122117301561299366_5520382231290478968_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1134,
-      "sourceHeight": 1387
     },
     {
       "slug": "she-was-freezing-in-a-car-at-28-below-zero-then-her-mafia-boss-father-opened-the-door",
