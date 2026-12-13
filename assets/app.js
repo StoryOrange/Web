@@ -303,8 +303,9 @@ async function renderStory(){
  $('#unlockChapterBtn')?.addEventListener('click',unlock);$('#stickyUnlockBtn')?.addEventListener('click',unlock);
  $('#chapterSmartlinkUnlock')?.addEventListener('click',()=>{
   const smartlink='https://araplhn.org/4/4377d20e05711066d5be8671872170a0';
-  const opened=window.open(smartlink,'_blank','noopener,noreferrer');
-  if(!opened){alert('Trình duyệt đã chặn cửa sổ quảng cáo. Hãy cho phép mở tab mới rồi thử lại.');return}
+  const sponsoredLink=document.createElement('a');
+  sponsoredLink.href=smartlink;sponsoredLink.target='_blank';sponsoredLink.rel='sponsored nofollow noopener noreferrer';
+  sponsoredLink.style.display='none';document.body.appendChild(sponsoredLink);sponsoredLink.click();sponsoredLink.remove();
   grantChapter(post,activeIndex);
   const article=document.querySelector('#chapterText');
   if(article){article.innerHTML='<h2>'+escapeHTML(current.title||'Chapter')+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current));mountChapterInlineBanner(article);mountAdSlots(article)}
