@@ -216,7 +216,7 @@ function mountChapterInlineBanner(article){
   const target=paragraphs[Math.min(paragraphs.length-1,Math.max(0,Math.floor(paragraphs.length/2)))];
   target.insertAdjacentElement('afterend',banner);
  }else{
-  article.insertBefore(banner,article.querySelector('.chapter-preview-gate')||null);
+  article.insertBefore(banner,article.querySelector('.chapter-gate')||null);
  }
 }
 function shareStoryUrl(slug){
