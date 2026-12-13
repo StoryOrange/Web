@@ -76,66 +76,62 @@ function mountAdSlots(root=document){
  });
  }
 function unlockKey(post,index){return "storyorange-unlocked:"+post.id+":"+index}
-function chapterPreviewPercent(content){
- const words=wordCount(content);
- return Math.max(40,Math.min(70,Math.round(40+(words/2500)*30)));
+function isChapterUnlocked(post,index){
+ try{
+  if(localStorage.getItem(unlockKey(post,index))==="1")return true;
+  const chapterId=post?._chapterIds?.[index];
+  return !!chapterId&&localStorage.getItem("orangestories-chapter-unlocked:"+post.id+":"+chapterId)==="1";
+ }catch(_){return false}
 }
-function chapterPreviewHtml(content,percent){
- const box=document.createElement("div");box.innerHTML=safeRichText(content);
- const limit=Math.max(1,Math.ceil(wordCount(content)*percent/100));let used=0,cutoff=false;
- const trim=node=>{
-  for(const child of Array.from(node.childNodes)){
-   if(cutoff){child.remove();continue}
-   if(child.nodeType===3){
-    const matches=Array.from(child.textContent.matchAll(/\S+/g)),remaining=limit-used;
-    if(matches.length<=remaining){used+=matches.length;continue}
-    const last=matches[Math.max(0,remaining-1)];
-    child.textContent=remaining>0?child.textContent.slice(0,last.index+last[0].length):"";
-    used=limit;cutoff=true;
-   }else trim(child);
+function grantChapter(post,index){
+ try{localStorage.setItem(unlockKey(post,index),"1");return true}
+ catch(error){console.warn("Could not persist chapter unlock:",error);return false}
+}
+function buildChapterGate(html,index){
+ const parsed=document.createElement("div");parsed.innerHTML=html;
+ const walker=document.createTreeWalker(parsed,NodeFilter.SHOW_TEXT);
+ const textNodes=[];let totalChars=0,node;
+ while((node=walker.nextNode()))if(node.nodeValue){textNodes.push(node);totalChars+=node.nodeValue.length}
+ if(totalChars<2||!textNodes.length)return html;
+ const target=Math.max(1,Math.floor(totalChars*.40));
+ let seen=0,boundaryNode=null,boundaryOffset=0;
+ for(const textNode of textNodes){
+  const length=textNode.nodeValue.length;
+  if(seen+length>=target){boundaryNode=textNode;boundaryOffset=target-seen;break}
+  seen+=length;
+ }
+ if(!boundaryNode)return html;
+ const nextSpace=boundaryNode.nodeValue.slice(boundaryOffset).search(/\\s/);
+ if(nextSpace>=0&&nextSpace<80)boundaryOffset+=nextSpace+1;
+ const firstRange=document.createRange();firstRange.setStart(textNodes[0],0);firstRange.setEnd(boundaryNode,boundaryOffset);
+ const secondRange=document.createRange();secondRange.setStart(boundaryNode,boundaryOffset);
+ const lastNode=textNodes[textNodes.length-1];secondRange.setEnd(lastNode,lastNode.nodeValue.length);
+ const visibleWrap=document.createElement("div"),lockedWrap=document.createElement("div");
+ visibleWrap.appendChild(firstRange.cloneContents());lockedWrap.appendChild(secondRange.cloneContents());
+ const visible=visibleWrap.innerHTML,locked=lockedWrap.innerHTML;
+ if(!locked.trim())return html;
+ const smartlink="https://araplhn.org/4/4377d20e05711066d5be8671872170a0";
+ return '<div class="chapter-preview-content">'+visible+'</div>'+
+  '<section class="chapter-gate"><div class="chapter-gate-blurred">'+locked+'</div><div class="chapter-gate-shade"><span class="chapter-gate-lock">🔒</span><strong>40% nội dung đã đọc</strong><small>Mở khóa để tiếp tục chương này</small></div></section>'+
+  '<div class="chapter-gate-bar" id="chapterGateBar"><div class="chapter-gate-icon">🔒</div><div class="chapter-gate-copy"><strong>Chương đang khóa</strong><small>Mở quảng cáo để đọc tiếp chương này.</small></div><a class="chapter-gate-button" id="chapterGateStart" href="'+escapeHTML(smartlink)+'" target="_blank" rel="sponsored nofollow noopener noreferrer">Mở khóa chương ↗</a></div>';
+}
+function attachChapterGate(root,post,index){
+ const gate=root.querySelector(".chapter-gate"),button=root.querySelector("#chapterGateStart");
+ if(!gate||!button)return;
+ button.addEventListener("click",()=>{
+  const saved=grantChapter(post,index);
+  gate.classList.add("is-unlocked");
+  gate.querySelector(".chapter-gate-shade")?.remove();
+  gate.querySelector(".chapter-gate-blurred")?.classList.add("is-unlocked");
+  root.querySelector("#chapterGateBar")?.remove();
+  const chapterLink=root.querySelectorAll(".chapter-link")[index];
+  if(chapterLink){
+   chapterLink.classList.remove("locked");
+   const icon=chapterLink.querySelector(".chapter-link-icon"),state=chapterLink.querySelector(".chapter-link-state");
+   if(icon)icon.textContent="◉";
+   if(state)state.textContent="READING";
   }
- };
- trim(box);return box.innerHTML;
-}
-function isChapterUnlocked(post,index){return localStorage.getItem(unlockKey(post,index))==="1"}
-function grantChapter(post,index){localStorage.setItem(unlockKey(post,index),"1")}
-const READING_UNLOCK_SECONDS=30;
-function readingProgressKey(post,index){return "storyorange-reading-seconds:"+post.id+":"+index}
-function startReadingUnlock(post,index,content){
- const gate=document.querySelector(".chapter-preview-gate");if(!gate||isChapterUnlocked(post,index))return;
- const status=gate.querySelector("[data-reading-status]"),bar=gate.querySelector("[data-reading-progress]");
- let elapsed=Math.min(READING_UNLOCK_SECONDS,Math.max(0,Number(localStorage.getItem(readingProgressKey(post,index)))||0));
- let last=Date.now(),timer=null,finished=false,started=false,observer=null;
- const paint=()=>{const remaining=Math.max(0,Math.ceil(READING_UNLOCK_SECONDS-elapsed));if(status)status.textContent=started?(remaining?("Continue reading — unlocks automatically in "+remaining+" seconds"):"Chapter unlocked"):"Scroll to the end of the preview to start the timer.";if(bar)bar.style.width=Math.min(100,elapsed/READING_UNLOCK_SECONDS*100)+"%"};
- const stop=()=>{if(timer){clearInterval(timer);timer=null}if(observer){observer.disconnect();observer=null}document.removeEventListener("visibilitychange",visibility)};
- const finish=()=>{if(finished)return;finished=true;stop();grantChapter(post,index);const article=document.querySelector("#chapterText");if(article){article.innerHTML='<h2>'+escapeHTML(content.title||"Chapter")+'</h2>'+chapterImageMarkup(content)+safeRichText(chapterRowsToContent(content));mountChapterInlineBanner(article);mountAdSlots(article)}document.querySelectorAll(".chapter-link.locked").forEach(link=>{if(Number(new URL(link.href).searchParams.get("chapter"))===index+1){link.classList.remove("locked");const icon=link.querySelector(".chapter-link-icon"),state=link.querySelector(".chapter-link-state");if(icon)icon.textContent="◉";if(state)state.textContent="READING"}});const sticky=document.querySelector(".sticky-unlock-bar");if(sticky)sticky.remove()};
- const tick=()=>{const now=Date.now();if(document.visibilityState==="visible"&&now-last<5000){elapsed=Math.min(READING_UNLOCK_SECONDS,elapsed+(now-last)/1000);localStorage.setItem(readingProgressKey(post,index),String(Math.floor(elapsed)))}last=now;paint();if(elapsed>=READING_UNLOCK_SECONDS)finish()};
- const visibility=()=>{last=Date.now();if(document.visibilityState==="visible"&&started&&!timer)timer=setInterval(tick,1000);if(document.visibilityState!=="visible"&&timer){clearInterval(timer);timer=null}};
- const begin=()=>{if(started||finished)return;started=true;last=Date.now();paint();document.addEventListener("visibilitychange",visibility);if(document.visibilityState==="visible")timer=setInterval(tick,1000)};
- if("IntersectionObserver" in window){observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting&&entry.intersectionRatio>=0.15))begin()},{threshold:[0.15]});observer.observe(gate)}
- else{const check=()=>{const r=gate.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0){window.removeEventListener("scroll",check);begin()}};window.addEventListener("scroll",check,{passive:true});check()}
- paint();
-}
-async function requestRewardedUnlock(post,index,onGranted){
- const network=cfg.GAM_NETWORK_CODE,unit=cfg.GAM_REWARDED_AD_UNIT;
- if(!validAdValue(network)||!validAdValue(unit)){alert("Rewarded Ads chưa được cấu hình. Nội dung vẫn bị khóa cho đến khi đơn vị quảng cáo được thiết lập.");return}
- const loaded=await loadGPT();if(!loaded){alert("Không thể tải dịch vụ quảng cáo lúc này. Vui lòng thử lại sau.");return}
- const gt=window.googletag;let slot=null,granted=false,finished=false;
- const cleanup=()=>{if(slot){try{gt.destroySlots([slot])}catch(_){}}};
- gt.cmd.push(()=>{
-  try{
-   slot=gt.defineOutOfPageSlot(unit,gt.enums.OutOfPageFormat.REWARDED);
-   if(!slot){alert("Thiết bị hoặc trang này chưa hỗ trợ quảng cáo có thưởng.");return}
-   slot.addService(gt.pubads());
-   const ready=e=>{if(e.slot!==slot)return;const shown=e.makeRewardedVisible();if(!shown){alert("Quảng cáo chưa thể hiển thị. Vui lòng thử lại.");cleanup()}};
-   const reward=e=>{if(e.slot!==slot||granted)return;granted=true;grantChapter(post,index);};
-   const closed=e=>{if(e.slot!==slot)return;finished=true;cleanup();if(granted)onGranted();else alert("Bạn đã đóng quảng cáo trước khi nhận thưởng. Chương vẫn đang khóa.")};
-   gt.pubads().addEventListener("rewardedSlotReady",ready);
-   gt.pubads().addEventListener("slotRenderEnded",e=>{if(e.slot===slot&&e.isEmpty){cleanup();alert("Hiện chưa có quảng cáo phù hợp. Chương vẫn đang khóa; bạn có thể thử lại sau.")}});
-   gt.pubads().addEventListener("rewardedSlotGranted",reward);
-   gt.pubads().addEventListener("rewardedSlotClosed",closed);
-   gt.enableServices();gt.display(slot);
-  }catch(error){console.error("Rewarded ad error",error);cleanup();alert("Không thể tải quảng cáo có thưởng.")}
+  if(!saved)console.warn("Chapter unlocked for this view only; localStorage is unavailable.");
  });
 }
 function getViewSessionId(){
@@ -249,9 +245,9 @@ async function renderStory(){
  const saved=JSON.parse(localStorage.getItem("storyorange-saved")||"[]");
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
- const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
- const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+'<div class="chapter-preview-content">'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'</div><section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><small>The rest of the chapter unlocks after 30 seconds of active reading time, or use the sponsored unlock below.</small><button type="button" class="chapter-smartlink-unlock" id="chapterSmartlinkUnlock">Open sponsored link to unlock chapter ↗</button><small class="chapter-unlock-disclosure">Opens an Adsterra sponsored link in a new tab. The chapter unlocks when you choose this option.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
- const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
+  post._chapterIds=chapters.map(chapter=>chapter.id);
+  const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+buildChapterGate(safeRichText(chapterRowsToContent(current)),activeIndex)+'</article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
+  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
  const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="'+escapeHTML(shareStoryUrl(post.slug))+'?chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong><small class="chapter-link-views">👁 '+Number(c.views||0).toLocaleString("en-US")+' views</small></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'PREVIEW')+'</span></a>').join("");
@@ -262,7 +258,7 @@ async function renderStory(){
  chapterMarkup+'<div class="ad-slot" data-ad-slot="story_bottom"></div>'+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
  '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div><div class="ad-slot" data-ad-slot="adsterra_smartlink"></div><div class="ad-slot adsterra-smartlink-secondary" data-ad-slot="adsterra_smartlink_secondary" data-smartlink-url="https://asiafilm.org/4/eea969f0949766e15d108e945849277b" data-smartlink-label="Discover another sponsored offer ↗"></div></div>'+
  '<aside class="reader-sidebar"><div class="sidebar-story-title"><small>YOU ARE READING</small><strong>'+escapeHTML(post.title)+'</strong><span>'+total+' chapters · 40–70% preview each</span></div><div class="sidebar-chapter-heading"><strong>CHAPTERS</strong><span>'+total+'</span></div><nav class="sidebar-chapter-list" aria-label="Chapter list">'+toc+'</nav><div class="ad-slot ad-slot-vertical-tall" data-ad-slot="reader_sidebar_tall"></div><a class="sidebar-back" href="/Web/">← Browse all stories</a></aside></div>'+
- (locked?'<div class="sticky-unlock-bar"><div class="sticky-lock-icon">▣</div><div><strong>Chapter locked</strong><span>Scroll to the end of the preview to start the unlock timer.</span></div></div>':'');
+ '';
  // Build a dedicated two-column cover + chapter navigator row on phones.
  const mobileReaderLayout=window.matchMedia("(max-width:680px)");
  const syncMobileCoverToc=()=>{
@@ -294,24 +290,11 @@ async function renderStory(){
  const chapterArticle=host.querySelector("#chapterText");
  if(chapterArticle)mountChapterInlineBanner(chapterArticle);
  mountAdSlots(host);
- if(locked&&current)startReadingUnlock(post,activeIndex,current);
+ if(locked&&current)attachChapterGate(host,post,activeIndex);
 
  const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1);return}location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1)}};
  ['prevChapter','prevBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex-1)));
  ['nextChapter','nextBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex+1)));
- const unlock=()=>requestRewardedUnlock(post,activeIndex,()=>location.reload());
- $('#unlockChapterBtn')?.addEventListener('click',unlock);$('#stickyUnlockBtn')?.addEventListener('click',unlock);
- $('#chapterSmartlinkUnlock')?.addEventListener('click',()=>{
-  const smartlink='https://araplhn.org/4/4377d20e05711066d5be8671872170a0';
-  const sponsoredLink=document.createElement('a');
-  sponsoredLink.href=smartlink;sponsoredLink.target='_blank';sponsoredLink.rel='sponsored nofollow noopener noreferrer';
-  sponsoredLink.style.display='none';document.body.appendChild(sponsoredLink);sponsoredLink.click();sponsoredLink.remove();
-  grantChapter(post,activeIndex);
-  const article=document.querySelector('#chapterText');
-  if(article){article.innerHTML='<h2>'+escapeHTML(current.title||'Chapter')+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current));mountChapterInlineBanner(article);mountAdSlots(article)}
-  document.querySelectorAll('.chapter-link.locked').forEach(link=>{if(Number(new URL(link.href).searchParams.get('chapter'))===activeIndex+1){link.classList.remove('locked');const icon=link.querySelector('.chapter-link-icon'),state=link.querySelector('.chapter-link-state');if(icon)icon.textContent='◉';if(state)state.textContent='READING'}});
-  document.querySelector('.sticky-unlock-bar')?.remove();
- });
  $('#saveBtn')?.addEventListener('click',()=>{let list=JSON.parse(localStorage.getItem('storyorange-saved')||'[]');list=list.includes(post.id)?list.filter(x=>x!==post.id):[...list,post.id];localStorage.setItem('storyorange-saved',JSON.stringify(list));$('#saveBtn').textContent=list.includes(post.id)?'♥ SAVED':'♡ SAVE STORY'});
  $('#shareBtn')?.addEventListener('click',async()=>{const shareUrl=shareStoryUrl(post.slug);try{if(navigator.share){await navigator.share({title:post.title,url:shareUrl});return}}catch(e){if(e?.name==='AbortError')return}try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(shareUrl)}else{const field=document.createElement('textarea');field.value=shareUrl;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();const ok=document.execCommand('copy');field.remove();if(!ok)throw new Error('Clipboard unavailable')}$('#shareBtn').textContent='LINK COPIED'}catch(_){window.prompt('Copy story share link:',shareUrl)}});
  let size=19;$('#fontUp')?.addEventListener('click',()=>{size=Math.min(27,size+1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});$('#fontDown')?.addEventListener('click',()=>{size=Math.max(15,size-1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});
