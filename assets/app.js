@@ -207,17 +207,14 @@ function chapterImageMarkup(chapter){
 }
 function mountChapterInlineBanner(article){
  if(!article||article.querySelector('.chapter-inline-banner'))return;
- const content=article.querySelector('.chapter-preview-content')||article;
- const paragraphs=content.querySelectorAll(':scope > p');
  const banner=document.createElement('div');
  banner.className='ad-slot chapter-inline-banner';
  banner.dataset.adSlot='story_inline';
- if(paragraphs.length>=2){
-  const target=paragraphs[Math.min(paragraphs.length-1,Math.max(0,Math.floor(paragraphs.length/2)))];
-  target.insertAdjacentElement('afterend',banner);
- }else{
-  article.insertBefore(banner,article.querySelector('.chapter-gate')||null);
- }
+ // Keep the unlocked 40% preview uninterrupted: place the banner at the
+ // boundary between the preview and the blurred/locked continuation.
+ const gate=article.querySelector('.chapter-gate');
+ if(gate)article.insertBefore(banner,gate);
+ else article.appendChild(banner);
 }
 function shareStoryUrl(slug){
  const value=String(slug||"").trim();
