@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-13T14:11:23.645Z",
+  "generatedAt": "2026-12-13T15:28:29.092Z",
   "count": 116,
   "stories": [
+    {
+      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
+    },
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
+    },
     {
       "slug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
       "canonicalSlug": "i-was-the-most-feared-mafia-boss-in-new-york-yet-the-sight-of-her-dragging-herself-across-the-snow-brought-me-to-my-knees",
@@ -31,36 +61,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
-    },
-    {
-      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
     },
     {
       "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
