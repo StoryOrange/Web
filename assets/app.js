@@ -113,7 +113,7 @@ function buildChapterGate(html,index){
  const smartlink="https://araplhn.org/4/4377d20e05711066d5be8671872170a0";
  return '<div class="chapter-preview-content">'+visible+'</div>'+
   '<section class="chapter-gate"><div class="chapter-gate-blurred">'+locked+'</div><div class="chapter-gate-shade"><span class="chapter-gate-lock">🔒</span><strong>40% nội dung đã đọc</strong><small>Mở khóa để tiếp tục chương này</small></div></section>'+
-  '<div class="chapter-gate-bar" id="chapterGateBar"><div class="chapter-gate-icon">🔒</div><div class="chapter-gate-copy"><strong>Chương đang khóa</strong><small>Mở quảng cáo để đọc tiếp chương này.</small></div><a class="chapter-gate-button" id="chapterGateStart" href="'+escapeHTML(smartlink)+'" target="_blank" rel="sponsored nofollow noopener noreferrer">Mở khóa chương ↗</a></div>';
+  '<div class="chapter-gate-bar" id="chapterGateBar"><div class="chapter-gate-icon">🔒</div><div class="chapter-gate-copy"><strong>Chương đang khóa</strong><small>Hãy dành khoảng 10 giây xem trang quảng cáo để ủng hộ website. Sau đó quay lại đọc truyện nhé!</small></div><a class="chapter-gate-button" id="chapterGateStart" href="'+escapeHTML(smartlink)+'" target="_blank" rel="sponsored nofollow noopener noreferrer">Mở khóa chương ↗</a></div>';
 }
 function attachChapterGate(root,post,index){
  const gate=root.querySelector(".chapter-gate"),button=root.querySelector("#chapterGateStart");
