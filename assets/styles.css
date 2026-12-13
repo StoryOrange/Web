@@ -60,18 +60,9 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 
 
 /* Per-chapter preview gate */
-.chapter-preview-gate{margin:28px 0 8px;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--surface,rgba(255,255,255,.035));text-align:center}
-.chapter-preview-gate .lock-kicker{margin:0 0 8px;color:var(--accent);font-size:11px;font-weight:800;letter-spacing:1.4px}
-.chapter-preview-gate h3{margin:0 0 8px;font-size:22px}
-.chapter-preview-gate>p:not(.lock-kicker){color:var(--muted);margin:0 0 16px}
-.chapter-preview-gate .adsterra-placement{margin:18px auto}
-.chapter-preview-gate small{display:block;max-width:650px;margin:14px auto 0;color:var(--muted);font-size:12px;line-height:1.6}
 
 
 /* Timed reading unlock */
-.reading-progress-track{width:100%;height:7px;margin:16px 0 18px;border-radius:99px;background:var(--line,rgba(255,255,255,.12));overflow:hidden}
-.reading-progress-track span{display:block;width:0;height:100%;border-radius:inherit;background:var(--accent,#f59e0b);transition:width .35s linear}
-.chapter-preview-gate [data-reading-status]{font-weight:600}
 
 /* Align every chapter entry to one consistent full-width column. */
 .reader-sidebar .sidebar-chapter-list{align-items:stretch;width:100%}
@@ -83,13 +74,6 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 .chapter-topbar .current-chapter-views{font-size:9px;letter-spacing:.2px;color:#b8b9b1}
 
 /* Locked chapter curiosity effect */
-.chapter-preview-gate{position:relative;isolation:isolate;margin-top:34px;padding:30px 24px 26px;border:1px solid rgba(221,165,82,.34);border-radius:14px;background:linear-gradient(180deg,rgba(20,22,21,.72),rgba(12,13,13,.96));box-shadow:0 -18px 42px rgba(0,0,0,.22);overflow:hidden}
-.chapter-preview-gate:before{content:"";position:absolute;z-index:-1;inset:-24px;background:radial-gradient(ellipse at 50% 0%,rgba(220,157,67,.20),transparent 68%);filter:blur(18px);pointer-events:none}
-.chapter-preview-gate:after{content:"";position:absolute;left:0;right:0;top:-34px;height:44px;background:linear-gradient(180deg,transparent,rgba(12,13,13,.72));filter:blur(8px);pointer-events:none}
-.chapter-preview-gate h3{font-size:24px;letter-spacing:.2px}
-.chapter-preview-gate [data-reading-status]{font-size:14px;color:#f0d5aa!important}
-.reading-progress-track{height:8px;background:rgba(255,255,255,.13);box-shadow:0 0 18px rgba(224,157,66,.12)}
-.reading-progress-track span{box-shadow:0 0 12px rgba(232,166,75,.55)}
 .sticky-unlock-bar{background:rgba(15,16,15,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(225,165,83,.32);box-shadow:0 -14px 42px rgba(0,0,0,.48)}
 .sticky-unlock-bar:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(229,163,68,.07),transparent 48%,rgba(229,163,68,.07));pointer-events:none}
 
@@ -335,7 +319,6 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
  .chapter-text h2{font-size:23px;line-height:1.25;margin:22px 0 14px}
  .chapter-text p{margin:0 0 1.1em}
  .chapter-text img{max-width:100%;height:auto}
- .chapter-preview-gate{margin:24px 12px 8px;padding:22px 14px}
  .chapter-bottom-nav{padding:14px 12px;margin:18px auto 32px;gap:8px}
  .related-section{padding:22px 14px}
  .related-section .story-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
@@ -462,10 +445,6 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 /* Chapter inline banner and transparent Smartlink unlock control. */
 .chapter-inline-banner{display:flex;justify-content:center;align-items:center;width:100%;max-width:100%;min-height:250px;margin:24px auto;padding:8px 0;clear:both;overflow:hidden}
 .chapter-inline-banner .adsterra-frame{max-width:100%}
-.chapter-smartlink-unlock{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:360px;min-height:46px;margin:16px auto 8px;padding:12px 18px;border:0;border-radius:10px;background:#d97706;color:#fff;font-size:14px;font-weight:700;cursor:pointer}
-.chapter-smartlink-unlock:hover{filter:brightness(1.06)}
-.chapter-unlock-disclosure{display:block;margin-top:4px;color:var(--muted,#777);font-size:11px;line-height:1.5}
-@media(max-width:760px){.chapter-inline-banner{min-height:250px;margin:18px auto;padding:4px 0}.chapter-smartlink-unlock{max-width:100%;font-size:13px}}
 
 
 /* Classic OrangeStories-style chapter lock: blurred continuation + fixed unlock bar. */
