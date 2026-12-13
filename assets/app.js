@@ -108,7 +108,7 @@ function startReadingUnlock(post,index,content){
  let last=Date.now(),timer=null,finished=false,started=false,observer=null;
  const paint=()=>{const remaining=Math.max(0,Math.ceil(READING_UNLOCK_SECONDS-elapsed));if(status)status.textContent=started?(remaining?("Continue reading — unlocks automatically in "+remaining+" seconds"):"Chapter unlocked"):"Scroll to the end of the preview to start the timer.";if(bar)bar.style.width=Math.min(100,elapsed/READING_UNLOCK_SECONDS*100)+"%"};
  const stop=()=>{if(timer){clearInterval(timer);timer=null}if(observer){observer.disconnect();observer=null}document.removeEventListener("visibilitychange",visibility)};
- const finish=()=>{if(finished)return;finished=true;stop();grantChapter(post,index);const article=document.querySelector("#chapterText");if(article)article.innerHTML='<h2>'+escapeHTML(content.title||"Chapter")+'</h2>'+chapterImageMarkup(content)+safeRichText(chapterRowsToContent(content));document.querySelectorAll(".chapter-link.locked").forEach(link=>{if(Number(new URL(link.href).searchParams.get("chapter"))===index+1){link.classList.remove("locked");const icon=link.querySelector(".chapter-link-icon"),state=link.querySelector(".chapter-link-state");if(icon)icon.textContent="◉";if(state)state.textContent="READING"}});const sticky=document.querySelector(".sticky-unlock-bar");if(sticky)sticky.remove()};
+ const finish=()=>{if(finished)return;finished=true;stop();grantChapter(post,index);const article=document.querySelector("#chapterText");if(article){article.innerHTML='<h2>'+escapeHTML(content.title||"Chapter")+'</h2>'+chapterImageMarkup(content)+safeRichText(chapterRowsToContent(content));mountChapterInlineBanner(article);mountAdSlots(article)}document.querySelectorAll(".chapter-link.locked").forEach(link=>{if(Number(new URL(link.href).searchParams.get("chapter"))===index+1){link.classList.remove("locked");const icon=link.querySelector(".chapter-link-icon"),state=link.querySelector(".chapter-link-state");if(icon)icon.textContent="◉";if(state)state.textContent="READING"}});const sticky=document.querySelector(".sticky-unlock-bar");if(sticky)sticky.remove()};
  const tick=()=>{const now=Date.now();if(document.visibilityState==="visible"&&now-last<5000){elapsed=Math.min(READING_UNLOCK_SECONDS,elapsed+(now-last)/1000);localStorage.setItem(readingProgressKey(post,index),String(Math.floor(elapsed)))}last=now;paint();if(elapsed>=READING_UNLOCK_SECONDS)finish()};
  const visibility=()=>{last=Date.now();if(document.visibilityState==="visible"&&started&&!timer)timer=setInterval(tick,1000);if(document.visibilityState!=="visible"&&timer){clearInterval(timer);timer=null}};
  const begin=()=>{if(started||finished)return;started=true;last=Date.now();paint();document.addEventListener("visibilitychange",visibility);if(document.visibilityState==="visible")timer=setInterval(tick,1000)};
@@ -209,6 +209,20 @@ function chapterImageMarkup(chapter){
  const image=safeHttpsUrl(chapter?.image_url);
  return image?'<figure class="chapter-image" style="margin:18px 0 24px"><img src="'+escapeHTML(image)+'" alt="'+escapeHTML(chapter?.title||"Chapter illustration")+'" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;max-height:680px;object-fit:contain;border-radius:14px"></figure>':"";
 }
+function mountChapterInlineBanner(article){
+ if(!article||article.querySelector('.chapter-inline-banner'))return;
+ const content=article.querySelector('.chapter-preview-content')||article;
+ const paragraphs=content.querySelectorAll(':scope > p');
+ const banner=document.createElement('div');
+ banner.className='ad-slot chapter-inline-banner';
+ banner.dataset.adSlot='story_inline';
+ if(paragraphs.length>=2){
+  const target=paragraphs[Math.min(paragraphs.length-1,Math.max(0,Math.floor(paragraphs.length/2)))];
+  target.insertAdjacentElement('afterend',banner);
+ }else{
+  article.insertBefore(banner,article.querySelector('.chapter-preview-gate')||null);
+ }
+}
 function shareStoryUrl(slug){
  const value=String(slug||"").trim();
  let routeSlug=value;
@@ -236,7 +250,7 @@ async function renderStory(){
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
  const chapterTitle=current?current.title:"Coming soon";
  const previewPercent=current?chapterPreviewPercent(chapterRowsToContent(current)):40;
- const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+'<div class="chapter-preview-content">'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'</div><section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><small>The rest of the chapter unlocks after 30 seconds of active reading time.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
+ const chapterMarkup=current?(locked?'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+'<div class="chapter-preview-content">'+chapterPreviewHtml(chapterRowsToContent(current),previewPercent)+'</div><section class="chapter-preview-gate"><p class="lock-kicker">PREVIEW · '+previewPercent+'% OF THIS CHAPTER</p><h3>Continue reading</h3><p data-reading-status>Scroll to the end of the preview to start the timer.</p><div class="reading-progress-track"><span data-reading-progress></span></div><small>The rest of the chapter unlocks after 30 seconds of active reading time, or use the sponsored unlock below.</small><button type="button" class="chapter-smartlink-unlock" id="chapterSmartlinkUnlock">Open sponsored link to unlock chapter ↗</button><small class="chapter-unlock-disclosure">Opens an Adsterra sponsored link in a new tab. The chapter unlocks when you choose this option.</small></section></article>':'<article class="chapter-text" id="chapterText"><h2>'+escapeHTML(chapterTitle)+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current))+'</article>'):'<article class="chapter-text" id="chapterText"><p>Chapters will be available soon.</p></article>';
  const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
@@ -278,18 +292,7 @@ async function renderStory(){
   },{passive:true});
  }
  const chapterArticle=host.querySelector("#chapterText");
- if(chapterArticle){
-  const adContent=chapterArticle.querySelector(".chapter-preview-content")||chapterArticle;
-  const paragraphs=adContent.querySelectorAll(":scope > p");
-  if(paragraphs.length>=2){
-   const target=paragraphs[Math.min(paragraphs.length-1,Math.max(1,Math.floor(paragraphs.length/2)))];
-   const midAd=document.createElement("div");midAd.className="ad-slot ad-slot-vertical-medium";midAd.dataset.adSlot="reader_sidebar_medium";
-   target.insertAdjacentElement("afterend",midAd);
-  }else if(adContent===chapterArticle){
-   const midAd=document.createElement("div");midAd.className="ad-slot ad-slot-vertical-medium";midAd.dataset.adSlot="reader_sidebar_medium";
-   chapterArticle.insertBefore(midAd,chapterArticle.querySelector(".chapter-preview-gate")||null);
-  }
- }
+ if(chapterArticle)mountChapterInlineBanner(chapterArticle);
  mountAdSlots(host);
  if(locked&&current)startReadingUnlock(post,activeIndex,current);
 
@@ -298,6 +301,16 @@ async function renderStory(){
  ['nextChapter','nextBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex+1)));
  const unlock=()=>requestRewardedUnlock(post,activeIndex,()=>location.reload());
  $('#unlockChapterBtn')?.addEventListener('click',unlock);$('#stickyUnlockBtn')?.addEventListener('click',unlock);
+ $('#chapterSmartlinkUnlock')?.addEventListener('click',()=>{
+  const smartlink='https://araplhn.org/4/4377d20e05711066d5be8671872170a0';
+  const opened=window.open(smartlink,'_blank','noopener,noreferrer');
+  if(!opened){alert('Trình duyệt đã chặn cửa sổ quảng cáo. Hãy cho phép mở tab mới rồi thử lại.');return}
+  grantChapter(post,activeIndex);
+  const article=document.querySelector('#chapterText');
+  if(article){article.innerHTML='<h2>'+escapeHTML(current.title||'Chapter')+'</h2>'+chapterImageMarkup(current)+safeRichText(chapterRowsToContent(current));mountChapterInlineBanner(article);mountAdSlots(article)}
+  document.querySelectorAll('.chapter-link.locked').forEach(link=>{if(Number(new URL(link.href).searchParams.get('chapter'))===activeIndex+1){link.classList.remove('locked');const icon=link.querySelector('.chapter-link-icon'),state=link.querySelector('.chapter-link-state');if(icon)icon.textContent='◉';if(state)state.textContent='READING'}});
+  document.querySelector('.sticky-unlock-bar')?.remove();
+ });
  $('#saveBtn')?.addEventListener('click',()=>{let list=JSON.parse(localStorage.getItem('storyorange-saved')||'[]');list=list.includes(post.id)?list.filter(x=>x!==post.id):[...list,post.id];localStorage.setItem('storyorange-saved',JSON.stringify(list));$('#saveBtn').textContent=list.includes(post.id)?'♥ SAVED':'♡ SAVE STORY'});
  $('#shareBtn')?.addEventListener('click',async()=>{const shareUrl=shareStoryUrl(post.slug);try{if(navigator.share){await navigator.share({title:post.title,url:shareUrl});return}}catch(e){if(e?.name==='AbortError')return}try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(shareUrl)}else{const field=document.createElement('textarea');field.value=shareUrl;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();const ok=document.execCommand('copy');field.remove();if(!ok)throw new Error('Clipboard unavailable')}$('#shareBtn').textContent='LINK COPIED'}catch(_){window.prompt('Copy story share link:',shareUrl)}});
  let size=19;$('#fontUp')?.addEventListener('click',()=>{size=Math.min(27,size+1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});$('#fontDown')?.addEventListener('click',()=>{size=Math.max(15,size-1);$('#chapterText')&&($('#chapterText').style.fontSize=size+'px')});
