@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:41:37.366Z",
+  "generatedAt": "2026-12-13T10:09:35.273Z",
   "count": 116,
   "stories": [
     {
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded",
+      "canonicalSlug": "my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded",
+      "routeSlug": "my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded",
+      "title": "\"My Son-in-Law Smirked and Said She Had No Money, No Home, No Rights. Then His Mother Whispered Six Words I Had Already Recorded.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded/cover-ce1ac1a2c03ea231.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/dc25b62d-a84a-41ff-aa75-ce120e0d1004-961466631_122133798171313759_7656114731926042538_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "she-whipped-me-for-breaking-a-50-000-bottle-but-i-did-it-to-save-the-mafia-boss-s-life",
@@ -132,21 +147,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/she-was-freezing-in-a-car-at-28-below-zero-then-her-mafia-boss-father-opened-the-door/cover-eac0124e58da9150.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1ab01ee0-13ee-452d-aede-ad236e21e5b5-933423832_122133544179313759_5957119047579049739_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded",
-      "canonicalSlug": "my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded",
-      "routeSlug": "my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded",
-      "title": "\"My Son-in-Law Smirked and Said She Had No Money, No Home, No Rights. Then His Mother Whispered Six Words I Had Already Recorded.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-son-in-law-smirked-and-said-she-had-no-money-no-home-no-rights-then-his-mother-whispered-six-words-i-had-already-recorded/cover-ce1ac1a2c03ea231.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/dc25b62d-a84a-41ff-aa75-ce120e0d1004-961466631_122133798171313759_7656114731926042538_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
