@@ -207,14 +207,46 @@ function chapterImageMarkup(chapter){
 }
 function mountChapterInlineBanner(article){
  if(!article||article.querySelector('.chapter-inline-banner'))return;
+ const preview=article.querySelector('.chapter-preview-content');
+ if(!preview)return;
  const banner=document.createElement('div');
  banner.className='ad-slot chapter-inline-banner';
  banner.dataset.adSlot='story_inline';
- // Keep the unlocked 40% preview uninterrupted: place the banner at the
- // boundary between the preview and the blurred/locked continuation.
- const gate=article.querySelector('.chapter-gate');
- if(gate)article.insertBefore(banner,gate);
- else article.appendChild(banner);
+ banner.setAttribute('aria-label','Sponsored advertisement');
+ // Place the ad at 20% of the readable preview (the preview itself is 40%
+ // of the chapter), rather than at the preview/locked-content boundary.
+ const walker=document.createTreeWalker(preview,NodeFilter.SHOW_TEXT);
+ const nodes=[];let total=0,node;
+ while((node=walker.nextNode())){const n=(node.nodeValue||'').length;if(n){nodes.push(node);total+=n;}}
+ if(!total){preview.appendChild(banner);return;}
+ const target=Math.max(1,Math.floor(total*.20));
+ let seen=0,targetNode=null,targetOffset=0;
+ for(const textNode of nodes){
+  const length=textNode.nodeValue.length;
+  if(seen+length>=target){targetNode=textNode;targetOffset=target-seen;break;}
+  seen+=length;
+ }
+ if(!targetNode){preview.appendChild(banner);return;}
+ const paragraph=targetNode.parentElement?.closest('p');
+ if(paragraph&&preview.contains(paragraph)){
+  // Split a long paragraph at the target so the ad really appears mid-reading,
+  // without placing a block element inside a paragraph or inline formatting.
+  const range=document.createRange();
+  range.setStart(targetNode,Math.min(targetNode.nodeValue.length,targetOffset));
+  range.setEnd(paragraph,paragraph.childNodes.length);
+  const remainder=range.extractContents();
+  const tail=paragraph.cloneNode(false);
+  tail.appendChild(remainder);
+  paragraph.after(banner);
+  if(tail.textContent.trim())banner.after(tail);
+  return;
+ }
+ // For headings, lists, and other block structures, place after the block
+ // containing the target text, never inside an inline element.
+ let block=targetNode.parentElement;
+ while(block&&block.parentElement!==preview)block=block.parentElement;
+ if(block&&block.parentElement===preview)block.after(banner);
+ else preview.appendChild(banner);
 }
 function shareStoryUrl(slug){
  const value=String(slug||"").trim();
