@@ -457,3 +457,12 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
   .story-heading>.mobile-cover-toc{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:8px}
   .story-heading>.mobile-cover-toc>.reader-sidebar{padding:8px}
 }
+
+
+/* Chapter inline banner and transparent Smartlink unlock control. */
+.chapter-inline-banner{display:flex;justify-content:center;align-items:center;width:100%;max-width:100%;min-height:250px;margin:24px auto;padding:8px 0;clear:both;overflow:hidden}
+.chapter-inline-banner .adsterra-frame{max-width:100%}
+.chapter-smartlink-unlock{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:360px;min-height:46px;margin:16px auto 8px;padding:12px 18px;border:0;border-radius:10px;background:#d97706;color:#fff;font-size:14px;font-weight:700;cursor:pointer}
+.chapter-smartlink-unlock:hover{filter:brightness(1.06)}
+.chapter-unlock-disclosure{display:block;margin-top:4px;color:var(--muted,#777);font-size:11px;line-height:1.5}
+@media(max-width:760px){.chapter-inline-banner{min-height:250px;margin:18px auto;padding:4px 0}.chapter-smartlink-unlock{max-width:100%;font-size:13px}}
