@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:22:32.488Z",
+  "generatedAt": "2026-12-14T20:47:14.046Z",
   "count": 125,
   "stories": [
     {
@@ -31,6 +31,21 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
+      "canonicalSlug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
+      "routeSlug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
+      "title": "\"My Flight Was Canceled. I Came Home at 1:47 A.M. and Found My Mother Holding My Pregnant Wife Down.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down/cover-a309e755bece55f1.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/234aa278-95f9-4c10-8519-521ee45944c9-932200690_122164743567353696_361679734289348312_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy",
@@ -1302,21 +1317,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/my-daughter-was-fighting-for-her-life-in-the-icu-my-husband-was-drinking-champagne-on-my-yacht/cover-a0d62921c9f5c904.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/bcb73b64-22f4-4a9c-83fe-dedd99272e39-8_-_nguyen_toan.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
-      "canonicalSlug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
-      "routeSlug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
-      "title": "\"My Flight Was Canceled. I Came Home at 1:47 A.M. and Found My Mother Holding My Pregnant Wife Down.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down/cover-a309e755bece55f1.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/234aa278-95f9-4c10-8519-521ee45944c9-932200690_122164743567353696_361679734289348312_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
