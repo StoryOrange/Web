@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:56:04.256Z",
+  "generatedAt": "2026-12-14T19:22:32.488Z",
   "count": 125,
   "stories": [
     {
@@ -31,6 +31,36 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy",
+      "canonicalSlug": "i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy",
+      "routeSlug": "i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy",
+      "title": "\"I Wasted Seven Years Waiting for Her to Make Me a Father.\" — Then Two Little Boys Burst Through the Door Screaming \"Mommy!\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy/cover-3fa0a2b5b6714754.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3723788d-81f8-43bb-9e0a-eff716f7608f-870865158_122105310386558905_2851110740764301461_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me",
+      "canonicalSlug": "i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me",
+      "routeSlug": "i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me",
+      "title": "\"I Caught My Husband Kissing the Mafia Boss's Wife, and the Boss Was Watching Me.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me/cover-420effb90ac75405.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/ff3d0377-8461-44ed-9b8c-077ee7159487-932671946_122160764769354758_1062324350408312184_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
@@ -153,21 +183,6 @@
       "sourceHeight": 1402
     },
     {
-      "slug": "i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy",
-      "canonicalSlug": "i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy",
-      "routeSlug": "i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy",
-      "title": "\"I Wasted Seven Years Waiting for Her to Make Me a Father.\" — Then Two Little Boys Burst Through the Door Screaming \"Mommy!\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-wasted-seven-years-waiting-for-her-to-make-me-a-father-then-two-little-boys-burst-through-the-door-screaming-mommy/cover-3fa0a2b5b6714754.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/3723788d-81f8-43bb-9e0a-eff716f7608f-870865158_122105310386558905_2851110740764301461_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
       "slug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
       "canonicalSlug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
       "routeSlug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
@@ -222,21 +237,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/you-wanted-to-be-a-mother-so-act-like-one-my-husband-said-before-leaving-me-alone-with-our-twin-babies-four-days-later-he-opened-the-door-and-froze/cover-8c9f4a378dd1730e.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c106d07a-261c-40b5-8217-b33467836b7d-523cb522-9bd8-4719-a4c1-f9e85781b204.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me",
-      "canonicalSlug": "i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me",
-      "routeSlug": "i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me",
-      "title": "\"I Caught My Husband Kissing the Mafia Boss's Wife, and the Boss Was Watching Me.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-caught-my-husband-kissing-the-mafia-boss-s-wife-and-the-boss-was-watching-me/cover-420effb90ac75405.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/ff3d0377-8461-44ed-9b8c-077ee7159487-932671946_122160764769354758_1062324350408312184_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
