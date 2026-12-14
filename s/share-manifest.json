@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-14T05:58:36.849Z",
+  "generatedAt": "2026-12-14T08:19:53.898Z",
   "count": 125,
   "stories": [
     {
-      "slug": "i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman",
-      "canonicalSlug": "i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman",
-      "routeSlug": "i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman",
-      "title": "\"I Gave Half My Liver to Save His Mother. He Gave My Dying Calls to Another Woman.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman/",
+      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
+      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman/cover-f0f5bdc2c6a005ac.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/6c1b972e-ced9-4318-b2ca-55978ac82869-921072878_122156284479354758_4974259122480122452_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
+      "sourceWidth": 464,
+      "sourceHeight": 626
     },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -33,6 +33,21 @@
       "sourceHeight": 621
     },
     {
+      "slug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
+      "canonicalSlug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
+      "routeSlug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
+      "title": "\"My Husband Shoved Me Into Boiling Soup While I Was 8 Months Pregnant. His Mother Just Watched And Smiled.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled/cover-f8530d010aa73064.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/2238d28e-94cc-45b2-99b6-b9f37cd954c4-933424076_122133871323313759_4671957501325779854_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
       "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
       "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
       "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
@@ -48,19 +63,34 @@
       "sourceHeight": 1600
     },
     {
-      "slug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "canonicalSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "routeSlug": "you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom",
-      "title": "\"You're Mistaken,\" My Mother Whispered to the Freezing Boy Who Called Her \"Mom\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/",
+      "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "canonicalSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "routeSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
+      "title": "\"Four Little Boys Walked Into a Restaurant Bathroom… and Each One Had My Face.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/you-re-mistaken-my-mother-whispered-to-the-freezing-boy-who-called-her-mom/cover-da1ab0c5c5565b9d.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d79e009c-822f-4a9a-9924-e47a1db4bd46-8d1e8bc2-2a30-4964-9dc6-51edae465348.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/cover-72946c292f6e1dc1.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/16e489aa-8680-4b7f-b1af-ba30ffd44f18-769309507_122117301561299366_5520382231290478968_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 464,
-      "sourceHeight": 626
+      "sourceWidth": 1134,
+      "sourceHeight": 1387
+    },
+    {
+      "slug": "i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman",
+      "canonicalSlug": "i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman",
+      "routeSlug": "i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman",
+      "title": "\"I Gave Half My Liver to Save His Mother. He Gave My Dying Calls to Another Woman.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-gave-half-my-liver-to-save-his-mother-he-gave-my-dying-calls-to-another-woman/cover-f0f5bdc2c6a005ac.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/6c1b972e-ced9-4318-b2ca-55978ac82869-921072878_122156284479354758_4974259122480122452_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "he-poured-boiling-water-on-me-every-day-until-the-doctor-said-she-was-never-infertile",
@@ -168,21 +198,6 @@
       "sourceHeight": 1402
     },
     {
-      "slug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
-      "canonicalSlug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
-      "routeSlug": "my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled",
-      "title": "\"My Husband Shoved Me Into Boiling Soup While I Was 8 Months Pregnant. His Mother Just Watched And Smiled.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/my-husband-shoved-me-into-boiling-soup-while-i-was-8-months-pregnant-his-mother-just-watched-and-smiled/cover-f8530d010aa73064.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/2238d28e-94cc-45b2-99b6-b9f37cd954c4-933424076_122133871323313759_4671957501325779854_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
-    },
-    {
       "slug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
       "canonicalSlug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
       "routeSlug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
@@ -271,21 +286,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "canonicalSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "routeSlug": "four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face",
-      "title": "\"Four Little Boys Walked Into a Restaurant Bathroom… and Each One Had My Face.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/four-little-boys-walked-into-a-restaurant-bathroom-and-each-one-had-my-face/cover-72946c292f6e1dc1.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/16e489aa-8680-4b7f-b1af-ba30ffd44f18-769309507_122117301561299366_5520382231290478968_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1134,
-      "sourceHeight": 1387
     },
     {
       "slug": "i-thanked-my-husband-s-mistress-in-front-of-500-employees-at-3-17-a-m-by-morning-his-whole-empire-was-shaking",
