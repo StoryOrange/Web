@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:26:26.996Z",
+  "generatedAt": "2026-12-15T11:09:59.764Z",
   "count": 143,
   "stories": [
     {
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "routeSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "title": "\"Seven Bullets Were Still Inside Me When the Most Feared Mob Boss in New York Married Me… and I Didn't Even Know.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know/cover-c144c5833d1d6d90.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
@@ -267,21 +282,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/my-husband-s-mistress-wore-my-anniversary-scarf-off-my-private-jet-and-asked-if-i-was-there-to-carry-her-bags-he-laughed-he-had-no-idea-who-owned-the-plane/cover-21bccc0e9ffefd4c.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d19e9589-0406-4dfd-8e0c-13dfc6a595aa-911780945_122131880175299366_2943186684376517362_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "routeSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "title": "\"Seven Bullets Were Still Inside Me When the Most Feared Mob Boss in New York Married Me… and I Didn't Even Know.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know/cover-c144c5833d1d6d90.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
