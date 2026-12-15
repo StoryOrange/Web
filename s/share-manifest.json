@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-15T12:47:28.953Z",
+  "generatedAt": "2026-12-15T14:41:16.247Z",
   "count": 143,
   "stories": [
     {
-      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/",
+      "slug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
+      "canonicalSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
+      "routeSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
+      "title": "\"They Poured Ice Water on Me at Dinner. Ten Minutes Later, I Owned Their Entire Empire.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire/cover-eeab96b0f6e4294a.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/9bf34e44-5bfb-4f21-8b33-72488d24284e-727588699_122117157266744600_78370180875424981_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -33,6 +33,36 @@
       "sourceHeight": 621
     },
     {
+      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely/cover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
+    },
+    {
+      "slug": "zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room",
+      "canonicalSlug": "zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room",
+      "routeSlug": "zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room",
+      "title": "\"Zero Percent. She's Not My Daughter.\" — He Humiliated His Army Major Wife in Front of 16 Relatives on Christmas Eve, Until His Father Asked One Question That Silenced the Entire Room",
+      "shareUrl": "https://storyorange.github.io/Web/s/zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room/cover-a8b65417cb084ae0.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c4ca9fa0-6477-45b1-841f-844f4a053836-935090159_122134810761299366_1478670222574896342_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1087,
+      "sourceHeight": 1447
+    },
+    {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
       "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
       "routeSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -42,21 +72,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know/cover-c144c5833d1d6d90.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
-      "canonicalSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
-      "routeSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
-      "title": "\"They Poured Ice Water on Me at Dinner. Ten Minutes Later, I Owned Their Entire Empire.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire/cover-eeab96b0f6e4294a.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/9bf34e44-5bfb-4f21-8b33-72488d24284e-727588699_122117157266744600_78370180875424981_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
@@ -211,21 +226,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room",
-      "canonicalSlug": "zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room",
-      "routeSlug": "zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room",
-      "title": "\"Zero Percent. She's Not My Daughter.\" — He Humiliated His Army Major Wife in Front of 16 Relatives on Christmas Eve, Until His Father Asked One Question That Silenced the Entire Room",
-      "shareUrl": "https://storyorange.github.io/Web/s/zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/zero-percent-she-s-not-my-daughter-he-humiliated-his-army-major-wife-in-front-of-16-relatives-on-christmas-eve-until-his-father-asked-one-question-that-silenced-the-entire-room/cover-a8b65417cb084ae0.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c4ca9fa0-6477-45b1-841f-844f4a053836-935090159_122134810761299366_1478670222574896342_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1087,
-      "sourceHeight": 1447
     },
     {
       "slug": "he-let-his-mistress-burn-my-face-while-i-carried-his-triplets-three-years-later-i-came-back-to-destroy-him",
