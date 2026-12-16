@@ -131,8 +131,24 @@ function wrapLockedPageTail(root){
  return true;
 }
 function attachChapterGate(root,post,index){
- const gate=root.querySelector(".chapter-gate"),button=root.querySelector("#chapterGateStart");
- if(!gate||!button)return;
+ const gate=root.querySelector(".chapter-gate"),button=root.querySelector("#chapterGateStart"),bar=root.querySelector("#chapterGateBar");
+ if(!gate||!button||!bar)return;
+ // Keep the unlock prompt hidden until the reader scrolls to the end of the 40% preview.
+ bar.classList.remove("is-visible");
+ if("IntersectionObserver" in window){
+  const gateObserver=new IntersectionObserver(entries=>{
+   for(const entry of entries)bar.classList.toggle("is-visible",entry.isIntersecting);
+  },{root:null,rootMargin:"0px 0px -12% 0px",threshold:0});
+  gateObserver.observe(gate);
+ }else{
+  const updateBar=()=>{
+   const rect=gate.getBoundingClientRect(),visible=rect.top<window.innerHeight*.88&&rect.bottom>0;
+   bar.classList.toggle("is-visible",visible);
+  };
+  window.addEventListener("scroll",updateBar,{passive:true});
+  window.addEventListener("resize",updateBar,{passive:true});
+  updateBar();
+ }
  button.addEventListener("click",()=>{
   const saved=grantChapter(post,index);
   gate.classList.add("is-unlocked");
@@ -141,7 +157,7 @@ function attachChapterGate(root,post,index){
   root.querySelector(".locked-page-region")?.classList.add("is-unlocked");
   root.querySelector(".locked-page-content")?.classList.add("is-unlocked");
   root.querySelector(".locked-page-shade")?.remove();
-  root.querySelector("#chapterGateBar")?.remove();
+  bar.remove();
   const chapterLink=root.querySelectorAll(".chapter-link")[index];
   if(chapterLink){
    chapterLink.classList.remove("locked");
