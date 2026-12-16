@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-16T20:11:18.220Z",
+  "generatedAt": "2026-12-16T20:55:52.892Z",
   "count": 149,
   "stories": [
+    {
+      "slug": "the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything",
+      "canonicalSlug": "the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything",
+      "routeSlug": "the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything",
+      "title": "\"The Most Feared Mafia Boss in New York Heard Me Tell My Daughter We Couldn't Afford $38 Shoes. What She Did Next Made Him Cancel Everything.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything/cover-ec79a2d40517ce76.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5ba9314a-40eb-490a-b3f4-fdff1aa61b15-920632592_122153051444744600_2235313825602732754_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "my-husband-dragged-me-toward-the-stairs-and-told-me-to-learn-my-place-then-one-phone-call-changed-everything",
       "canonicalSlug": "my-husband-dragged-me-toward-the-stairs-and-told-me-to-learn-my-place-then-one-phone-call-changed-everything",
@@ -121,21 +136,6 @@
       "coverHeight": 630,
       "sourceWidth": 1123,
       "sourceHeight": 1401
-    },
-    {
-      "slug": "the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything",
-      "canonicalSlug": "the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything",
-      "routeSlug": "the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything",
-      "title": "\"The Most Feared Mafia Boss in New York Heard Me Tell My Daughter We Couldn't Afford $38 Shoes. What She Did Next Made Him Cancel Everything.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything/cover-ec79a2d40517ce76.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5ba9314a-40eb-490a-b3f4-fdff1aa61b15-920632592_122153051444744600_2235313825602732754_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
