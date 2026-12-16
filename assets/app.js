@@ -115,6 +115,21 @@ function buildChapterGate(html,index){
   '<section class="chapter-gate"><div class="chapter-gate-blurred">'+locked+'</div><div class="chapter-gate-shade"><span class="chapter-gate-lock">🔒</span><strong>40% nội dung đã đọc</strong><small>Mở khóa để tiếp tục chương này</small></div></section>'+
   '<div class="chapter-gate-bar" id="chapterGateBar"><div class="chapter-gate-icon">🔒</div><div class="chapter-gate-copy"><strong>Chương đang khóa</strong><small>Hãy dành khoảng 10 giây xem trang quảng cáo để ủng hộ website. Sau đó quay lại đọc truyện nhé!</small></div><a class="chapter-gate-button" id="chapterGateStart" href="'+escapeHTML(smartlink)+'" target="_blank" rel="sponsored nofollow noopener noreferrer">Mở khóa chương ↗</a></div>';
 }
+function wrapLockedPageTail(root){
+ const article=root.querySelector("#chapterText"),gate=article?.querySelector(".chapter-gate"),bar=article?.querySelector("#chapterGateBar");
+ const main=article?.closest(".reader-main");
+ if(!article||!gate||!bar||!main)return false;
+ const region=document.createElement("section");region.className="locked-page-region";
+ const content=document.createElement("div");content.className="locked-page-content";
+ const shade=document.createElement("div");shade.className="locked-page-shade";shade.setAttribute("aria-hidden","true");
+ region.append(content,shade);
+ main.insertBefore(region,article.nextSibling);
+ gate.querySelector(".chapter-gate-shade")?.remove();
+ content.appendChild(gate);
+ bar.remove();root.appendChild(bar);
+ while(region.nextSibling)content.appendChild(region.nextSibling);
+ return true;
+}
 function attachChapterGate(root,post,index){
  const gate=root.querySelector(".chapter-gate"),button=root.querySelector("#chapterGateStart");
  if(!gate||!button)return;
@@ -123,6 +138,9 @@ function attachChapterGate(root,post,index){
   gate.classList.add("is-unlocked");
   gate.querySelector(".chapter-gate-shade")?.remove();
   gate.querySelector(".chapter-gate-blurred")?.classList.add("is-unlocked");
+  root.querySelector(".locked-page-region")?.classList.add("is-unlocked");
+  root.querySelector(".locked-page-content")?.classList.add("is-unlocked");
+  root.querySelector(".locked-page-shade")?.remove();
   root.querySelector("#chapterGateBar")?.remove();
   const chapterLink=root.querySelectorAll(".chapter-link")[index];
   if(chapterLink){
@@ -317,6 +335,7 @@ async function renderStory(){
   },{passive:true});
  }
  const chapterArticle=host.querySelector("#chapterText");
+ if(locked&&current)wrapLockedPageTail(host);
  if(chapterArticle)mountChapterInlineBanner(chapterArticle);
  mountAdSlots(host);
  if(locked&&current)attachChapterGate(host,post,activeIndex);
