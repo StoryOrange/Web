@@ -477,3 +477,7 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
  .locked-page-content{filter:blur(4px);opacity:.7}
  .locked-page-shade{background:linear-gradient(to bottom,transparent 38%,rgba(18,15,13,.08) 70%,rgba(18,15,13,.24) 100%)}
 }
+
+/* Reveal the fixed unlock prompt only when the 40% preview boundary enters view. */
+.chapter-gate-bar{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,18px);transition:opacity .22s ease,transform .22s ease,visibility .22s ease}
+.chapter-gate-bar.is-visible{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}
