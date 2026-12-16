@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-16T11:10:55.394Z",
+  "generatedAt": "2026-12-16T11:58:05.322Z",
   "count": 149,
   "stories": [
-    {
-      "slug": "i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been-hiding-a-secret-for-4-years",
-      "canonicalSlug": "i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been-hiding-a-secret-for-4-years",
-      "routeSlug": "i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been--u8n237",
-      "title": "\"I WON'T RAISE SOME STRANGER'S BABY!\" My Mother-in-Law Slammed the Door on Me and My 5-Day-Old Newborn. But the Man Next Door to Grandma's Abandoned House Had Been Hiding a Secret for 4 Years…",
-      "shareUrl": "https://storyorange.github.io/Web/s/i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been--u8n237/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been--u8n237/cover-93616083b6dd2097.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/bf80863d-4ce4-49c3-98dc-72867f5aad13-912920432_122152280564744600_7693096191312659402_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
-    },
     {
       "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
       "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
@@ -31,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been-hiding-a-secret-for-4-years",
+      "canonicalSlug": "i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been-hiding-a-secret-for-4-years",
+      "routeSlug": "i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been--u8n237",
+      "title": "\"I WON'T RAISE SOME STRANGER'S BABY!\" My Mother-in-Law Slammed the Door on Me and My 5-Day-Old Newborn. But the Man Next Door to Grandma's Abandoned House Had Been Hiding a Secret for 4 Years…",
+      "shareUrl": "https://storyorange.github.io/Web/s/i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been--u8n237/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been--u8n237/cover-93616083b6dd2097.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/bf80863d-4ce4-49c3-98dc-72867f5aad13-912920432_122152280564744600_7693096191312659402_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "my-mother-threw-a-seafood-party-while-my-wife-starved-in-the-kitchen-holding-our-feverish-baby-then-she-handed-me-a-tiny-bottle-and-whispered-your-mother-gave-him-this",
