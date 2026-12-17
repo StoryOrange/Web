@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-17T17:59:41.358Z",
+  "generatedAt": "2026-12-17T18:44:43.179Z",
   "count": 163,
   "stories": [
     {
-      "slug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
-      "canonicalSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
-      "routeSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
-      "title": "\"He Whipped Me Thirty Times in Front of Fifty Guests. Then I Made One Phone Call, and the Gates Slammed Shut.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut/",
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut/cover-c80d5432fa99ae12.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/326fe536-b949-4989-bad7-f085af9aad77-797024202_122102816576558905_4537287841777660084_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
+      "sourceWidth": 465,
+      "sourceHeight": 621
     },
     {
       "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
@@ -31,6 +31,21 @@
       "coverHeight": 630,
       "sourceWidth": 720,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
+      "canonicalSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
+      "routeSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
+      "title": "\"He Whipped Me Thirty Times in Front of Fifty Guests. Then I Made One Phone Call, and the Gates Slammed Shut.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut/cover-c80d5432fa99ae12.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/326fe536-b949-4989-bad7-f085af9aad77-797024202_122102816576558905_4537287841777660084_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
@@ -136,21 +151,6 @@
       "coverHeight": 630,
       "sourceWidth": 1072,
       "sourceHeight": 1467
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
     },
     {
       "slug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
