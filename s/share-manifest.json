@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:49:31.456Z",
+  "generatedAt": "2026-12-17T21:25:56.610Z",
   "count": 163,
   "stories": [
     {
@@ -16,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 720,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
+      "canonicalSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
+      "routeSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
+      "title": "\"Seven Years After He Threw Me Out Pregnant, I Buried Him. Then I Heard His Voice Behind Me.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/cover-8dcc859c14bb7ab7.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/6bf4be3c-97ec-4ba6-83e4-612f0b2c9aa6-927571386_122107291022558905_7935235319444696270_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -147,21 +162,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/s/he-opened-the-security-camera-to-watch-his-pregnant-wife-sleep-but-what-he-saw-on-the-hallway-footage-made-his-blood-run-cold/cover-5b87900a2d427716.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1f272df4-85f0-42e3-a4ff-1e18683d02ee-932200547_122107240382558905_1416311855562133066_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
-    },
-    {
-      "slug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
-      "canonicalSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
-      "routeSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
-      "title": "\"Seven Years After He Threw Me Out Pregnant, I Buried Him. Then I Heard His Voice Behind Me.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/cover-8dcc859c14bb7ab7.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/6bf4be3c-97ec-4ba6-83e4-612f0b2c9aa6-927571386_122107291022558905_7935235319444696270_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1072,
