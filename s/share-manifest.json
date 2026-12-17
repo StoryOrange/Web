@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:25:56.610Z",
+  "generatedAt": "2026-12-17T22:05:49.131Z",
   "count": 163,
   "stories": [
     {
@@ -18,19 +18,19 @@
       "sourceHeight": 1600
     },
     {
-      "slug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
-      "canonicalSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
-      "routeSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
-      "title": "\"Seven Years After He Threw Me Out Pregnant, I Buried Him. Then I Heard His Voice Behind Me.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/",
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/cover-8dcc859c14bb7ab7.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/6bf4be3c-97ec-4ba6-83e4-612f0b2c9aa6-927571386_122107291022558905_7935235319444696270_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
+      "sourceWidth": 465,
+      "sourceHeight": 621
     },
     {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -63,6 +63,21 @@
       "sourceHeight": 1600
     },
     {
+      "slug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
+      "canonicalSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
+      "routeSlug": "seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me",
+      "title": "\"Seven Years After He Threw Me Out Pregnant, I Buried Him. Then I Heard His Voice Behind Me.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/seven-years-after-he-threw-me-out-pregnant-i-buried-him-then-i-heard-his-voice-behind-me/cover-8dcc859c14bb7ab7.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/6bf4be3c-97ec-4ba6-83e4-612f0b2c9aa6-927571386_122107291022558905_7935235319444696270_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
       "slug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
       "canonicalSlug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
       "routeSlug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
@@ -91,21 +106,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
     },
     {
       "slug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
