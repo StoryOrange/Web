@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:05:49.131Z",
+  "generatedAt": "2026-12-17T22:42:32.535Z",
   "count": 163,
   "stories": [
     {
@@ -18,19 +18,19 @@
       "sourceHeight": 1600
     },
     {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "slug": "he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret",
+      "canonicalSlug": "he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret",
+      "routeSlug": "he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret",
+      "title": "\"He Told Her Their Marriage Was a Lie. Then She Woke Up Carrying His Secret.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret/",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverUrl": "https://storyorange.github.io/Web/s/he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret/cover-7dff763e84433e87.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/ea0699e1-b134-49b7-94c2-0eb7abe5a177-376d06fc-9c5b-4c99-8ac8-949bad0ae454.png",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
+      "sourceWidth": 511,
+      "sourceHeight": 709
     },
     {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -46,6 +46,21 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
+    },
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago/cover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
     },
     {
       "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
@@ -811,21 +826,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret",
-      "canonicalSlug": "he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret",
-      "routeSlug": "he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret",
-      "title": "\"He Told Her Their Marriage Was a Lie. Then She Woke Up Carrying His Secret.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/he-told-her-their-marriage-was-a-lie-then-she-woke-up-carrying-his-secret/cover-7dff763e84433e87.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/ea0699e1-b134-49b7-94c2-0eb7abe5a177-376d06fc-9c5b-4c99-8ac8-949bad0ae454.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 511,
-      "sourceHeight": 709
     },
     {
       "slug": "he-let-his-mistress-burn-my-face-while-i-carried-his-triplets-three-years-later-i-came-back-to-destroy-him",
