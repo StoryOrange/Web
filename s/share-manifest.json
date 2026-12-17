@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-17T20:07:53.005Z",
+  "generatedAt": "2026-12-17T20:49:31.456Z",
   "count": 163,
   "stories": [
-    {
-      "slug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
-      "canonicalSlug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
-      "routeSlug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
-      "title": "\"Hours Before I Proposed to Another Woman, Four Boys With My Face Walked Into the Bathroom.\"",
-      "shareUrl": "https://storyorange.github.io/Web/s/hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom/",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/s/hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom/cover-533afa2bfa07afff.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/38c736f0-b358-44c1-b746-02493a2bc8d4-853575979_122104808522558905_6523566938204653125_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
     {
       "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
       "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
@@ -61,6 +46,21 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
+      "canonicalSlug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
+      "routeSlug": "hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom",
+      "title": "\"Hours Before I Proposed to Another Woman, Four Boys With My Face Walked Into the Bathroom.\"",
+      "shareUrl": "https://storyorange.github.io/Web/s/hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom/",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/s/hours-before-i-proposed-to-another-woman-four-boys-with-my-face-walked-into-the-bathroom/cover-533afa2bfa07afff.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/38c736f0-b358-44c1-b746-02493a2bc8d4-853575979_122104808522558905_6523566938204653125_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-down",
