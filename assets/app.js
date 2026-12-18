@@ -102,7 +102,7 @@ function buildChapterGate(html,index){
   seen+=length;
  }
  if(!boundaryNode)return html;
- const nextSpace=boundaryNode.nodeValue.slice(boundaryOffset).search(/\\s/);
+ const nextSpace=boundaryNode.nodeValue.slice(boundaryOffset).search(/\s/);
  if(nextSpace>=0&&nextSpace<80)boundaryOffset+=nextSpace+1;
  const firstRange=document.createRange();firstRange.setStart(textNodes[0],0);firstRange.setEnd(boundaryNode,boundaryOffset);
  const secondRange=document.createRange();secondRange.setStart(boundaryNode,boundaryOffset);
@@ -363,7 +363,7 @@ async function renderStory(){
   },{passive:true});
  }
  const chapterArticle=host.querySelector("#chapterText");
- if(locked&&current)wrapLockedPageTail(host);
+ // Keep the locked continuation inside #chapterText so it inherits the exact same reading typography and width.
  if(chapterArticle)mountChapterInlineBanner(chapterArticle);
  mountAdSlots(host);
  if(locked&&current)attachChapterGate(host,post,activeIndex);
