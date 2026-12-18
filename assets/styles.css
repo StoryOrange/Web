@@ -481,3 +481,35 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
 /* Reveal the fixed unlock prompt only when the 40% preview boundary enters view. */
 .chapter-gate-bar{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,18px);transition:opacity .22s ease,transform .22s ease,visibility .22s ease}
 .chapter-gate-bar.is-visible{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}
+
+/* Final responsive pass: prevent failed creatives and narrow viewports from creating layout gaps. */
+.reader-shell,.reader-main,.reader-sidebar,.chapter-text{min-width:0;}
+.reader-shell{grid-template-columns:minmax(0,1fr) 310px;}
+.reader-main{width:100%;max-width:920px;}
+.reader-sidebar{max-width:100%;}
+.chapter-text,.chapter-text *{overflow-wrap:anywhere;}
+.chapter-text img,.reader-cover,.story-cover img{max-width:100%;}
+.ad-slot[hidden],.adsterra-placement[hidden]{display:none!important;min-height:0!important;margin:0!important;padding:0!important;}
+.chapter-inline-banner[hidden]{display:none!important;min-height:0!important;margin:0!important;padding:0!important;}
+@media(max-width:900px){
+ .reader-shell{grid-template-columns:minmax(0,1fr) 270px;gap:18px;}
+ .reader-main{max-width:100%;}
+}
+@media(max-width:680px){
+ body:has(.reader-shell){overflow-x:hidden;}
+ .reader-shell{display:flex;flex-direction:column;width:100%;gap:12px;}
+ .reader-main{width:100%;max-width:100%;}
+ .story-heading,.chapter-text{min-width:0;}
+ .chapter-text{font-size:17px;line-height:1.8;padding-inline:16px;}
+ .mobile-cover-toc{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);}
+ .mobile-cover-toc>.reader-sidebar{min-width:0;max-width:100%;}
+ .mobile-cover-toc .sidebar-chapter-list{max-width:100%;}
+ .reader-sidebar .ad-slot{display:none!important;}
+ .chapter-inline-banner{min-height:0;max-height:none;}
+ .chapter-inline-banner .adsterra-frame{max-width:100%;}
+}
+@media(max-width:380px){
+ .mobile-cover-toc{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:7px;}
+ .story-heading{padding-inline:12px;}
+ .chapter-text{padding-inline:14px;font-size:16px;}
+}
