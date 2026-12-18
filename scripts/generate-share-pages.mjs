@@ -101,12 +101,19 @@ ${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta propert
 <meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}">
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, "\\u003c")}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4077464206821075" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script><script src="../../assets/supabase-config.js"></script><script defer src="../../assets/app.js?v=20261205-chapter-views"></script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KTX7MHSK');</script>
+<!-- End Google Tag Manager -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script><script src="../../assets/supabase-config.js"></script><script defer src="../../assets/app.js?v=20261216-heading-cleanup-2"></script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg"><link rel="manifest" href="../../site.webmanifest"></head>
 <body data-story-slug="${esc(canonicalSlug)}">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTX7MHSK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <header class="site-header"><div class="nav wrap"><a class="brand" href="/Web/"><span class="brand-mark">O</span> StoryOrange</a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><nav id="mainNav"><a href="/Web/">Home</a><a href="/Web/#latest">Latest stories</a><a href="/Web/blog.html">Blog</a><a href="/Web/about.html">About</a><a href="/Web/contact.html">Contact</a></nav><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button></div></header>
 <main class="wrap reader-wrap"><div id="reader">${readerFallback}</div></main>
-<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="/Web/"><span class="brand-mark">O</span> StoryOrange</a><div class="footer-links"><a href="/Web/privacy.html">Privacy</a><a href="/Web/terms.html">Terms</a><a href="/Web/contact.html">Contact</a></div><small>© <span id="year"></span> StoryOrange.</small></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="/Web/"><span class="brand-mark">O</span> StoryOrange</a><div class="footer-links"><a href="/Web/privacy.html">Privacy</a><a href="/Web/terms.html">Terms</a><a href="/Web/contact.html">Contact</a></div><small>© <span id="year"></span> StoryOrange.</small></div></footer><script data-cfasync="false" src="https://abscloud.org/1/f2124de05c8da309d51aa99b32293c64"></script>
+<script data-cfasync="false" src="https://bauval.org/14/497dc70c9a5401a14d67c0de2835be20"></script>
 </body></html>`;
 
     await fs.writeFile(path.join(dir, "index.html"), html, "utf8");
