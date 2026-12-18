@@ -1,4 +1,4 @@
-name: Sync SEO story pages
+name: Sync SEO story pages # GitHub Pages static SEO
 
 on:
   workflow_dispatch:
