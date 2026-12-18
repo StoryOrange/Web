@@ -124,14 +124,14 @@ const sitemapUrls = [
     lastmod: post.updated_at || post.published_at || null
   }))
 ];
-const sitemapXml = '<?xml version="1.0" encoding="UTF-8"?>\\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\\n' +
+const sitemapXml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   sitemapUrls.map(item => {
     const url = typeof item === "string" ? item : item.url;
     const lastmod = typeof item === "string" ? null : item.lastmod;
     return "<url><loc>" + esc(url) + "</loc>" +
       (lastmod && !Number.isNaN(Date.parse(lastmod)) ? "<lastmod>" + new Date(lastmod).toISOString().slice(0, 10) + "</lastmod>" : "") +
       "</url>";
-  }).join("\\n") + "\\n</urlset>\\n";
+  }).join("\n") + "\n</urlset>\n";
 await fs.writeFile(path.join(ROOT, "sitemap.xml"), sitemapXml, "utf8");
 for (const entry of await fs.readdir(shareRoot, { withFileTypes: true })) {
   if (!entry.isDirectory() || generated.has(entry.name)) continue;
