@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-18T16:58:59.777Z",
-  "count": 169,
+  "generatedAt": "2026-12-18T17:38:08.169Z",
+  "count": 170,
   "stories": [
     {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicagocover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutelycover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
     },
     {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -31,6 +31,51 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
+    },
+    {
+      "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "routeSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "title": "\"Marry Me.\" — A Billionaire Stopped Me After My Best Friend Winked at Me on Her Wedding Day",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-daycover-b97f69ab9ce00038.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/aa2f73fe-dffa-46ee-9ca8-55afe4e8e8ee-1796616273697_2085034715547518523_5222028974053066156_65dd231a736aa0e079c31be38b8a50cf.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 720,
+      "sourceHeight": 1600
+    },
+    {
+      "slug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "canonicalSlug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "routeSlug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "title": "\"If You Can Dance This Tango With Me, I'll Marry You\" — The Mafia Boss Mocked His Maid In Front Of 200 Guests, Until His Grandmother Whispered A Name That Silenced The Entire Ballroom",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroomcover-f83e181806a8a607.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/81181316-2a4f-4bef-99bd-8a1d90a88f30-930673793_122105400188556521_4231177642422164261_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicagocover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
     },
     {
       "slug": "the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
@@ -61,21 +106,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "routeSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "title": "\"Marry Me.\" — A Billionaire Stopped Me After My Best Friend Winked at Me on Her Wedding Day",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-daycover-b97f69ab9ce00038.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/aa2f73fe-dffa-46ee-9ca8-55afe4e8e8ee-1796616273697_2085034715547518523_5222028974053066156_65dd231a736aa0e079c31be38b8a50cf.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 720,
-      "sourceHeight": 1600
     },
     {
       "slug": "the-most-feared-mafia-boss-in-new-york-heard-me-tell-my-daughter-we-couldn-t-afford-38-shoes-what-she-did-next-made-him-cancel-everything",
@@ -121,21 +151,6 @@
       "coverHeight": 630,
       "sourceWidth": 1087,
       "sourceHeight": 1447
-    },
-    {
-      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutelycover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
     },
     {
       "slug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
