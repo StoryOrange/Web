@@ -512,3 +512,37 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
  .story-heading{padding-inline:12px;}
  .chapter-text{padding-inline:14px;font-size:16px;}
 }
+
+
+/* Reader consistency fix: locked continuation must keep the same article column and typography. */
+body:has(.reader-shell) .locked-page-region{
+  width:100%;
+  max-width:740px;
+  min-width:0;
+  margin:0 auto;
+}
+body:has(.reader-shell) .locked-page-content{
+  width:100%;
+  min-width:0;
+  padding:0 0 40px;
+  color:#deded8;
+  font-family:Georgia,serif;
+  font-size:19px;
+  line-height:1.95;
+  overflow-wrap:anywhere;
+}
+body:has(.reader-shell) .locked-page-content p,
+body:has(.reader-shell) .locked-page-content li,
+body:has(.reader-shell) .locked-page-content blockquote{
+  font-family:inherit;
+  font-size:inherit;
+  line-height:inherit;
+}
+body:has(.reader-shell) .locked-page-content .chapter-gate{
+  width:100%;
+  margin:0 0 22px;
+}
+@media(max-width:680px){
+  body:has(.reader-shell) .locked-page-region{width:100%;max-width:100%;padding:0 18px}
+  body:has(.reader-shell) .locked-page-content{padding:0 0 28px;font-size:17px;line-height:1.8}
+}
