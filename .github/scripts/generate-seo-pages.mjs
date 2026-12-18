@@ -147,7 +147,7 @@ for (const post of posts) {
     ...(image ? ['<meta name="twitter:image" content="' + esc(image) + '">'] : []),
     '<script type="application/ld+json">' + JSON.stringify(schema).replace(/</g, "\\u003c") + '</script>'
   ].join("\n");
-  html = html.replace("</head>", headTags + "\n</head>");
+  html = html.replace(/<meta\\s+(?:property|name)="(?:og:[^"]+|twitter:[^"]+|robots)"[^>]*>\\s*/gi, "");\n  html = html.replace("</head>", headTags + "\n</head>");
   html = html.replace("<body>", '<body data-story-slug="' + esc(post.slug) + '">');
   html = html.replace('<div id="reader"><div class="status-message">Loading story…</div></div>',
     '<div id="reader">' + fallback + '</div>');
