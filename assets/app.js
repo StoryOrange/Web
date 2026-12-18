@@ -45,7 +45,7 @@ function loadAdsterraIframe(node,slot){
  adsterraQueue=adsterraQueue.then(()=>new Promise(resolve=>{
   window.atOptions={key:slot.key,format:"iframe",height:slot.height,width:slot.width,params:{}};
   const script=document.createElement("script");script.async=false;script.dataset.cfasync="false";script.src=slot.src;
-  script.onload=()=>resolve();script.onerror=()=>{console.warn("Adsterra ad failed to load:",slot.key);collapseFailedAd();resolve()};
+  script.onload=()=>{window.setTimeout(()=>{if(!frame.querySelector("iframe"))collapseFailedAd()},8000);resolve()};script.onerror=()=>{console.warn("Adsterra ad failed to load:",slot.key);collapseFailedAd();resolve()};
   frame.appendChild(script);
  }));
 }
