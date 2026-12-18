@@ -202,6 +202,20 @@ function initTheme(){
 function initMenu(){$("#menuToggle")?.addEventListener("click",()=>$("#mainNav")?.classList.toggle("open"))}
 function initCommon(){$("#year")&&($("#year").textContent=new Date().getFullYear());initTheme();initMenu()}
 function postExcerpt(post){return post.seo_description || plainText(post.intro_content || post.content || "").slice(0,180)}
+function setStorySeo(post){
+ const canonical=shareStoryUrl(post.slug);
+ const description=String(post.seo_description||postExcerpt(post)||"Read this story on StoryOrange.").replace(/\s+/g," ").trim().slice(0,160);
+ const image=safeHttpsUrl(post.image_url);
+ document.title=(post.seo_title||post.title)+" — StoryOrange";
+ const setMeta=(key,value,isProperty=false)=>{const attr=isProperty?"property":"name";let node=[...document.head.querySelectorAll("meta")].find(item=>item.getAttribute(attr)===key);if(!node){node=document.createElement("meta");node.setAttribute(attr,key);document.head.appendChild(node)}node.content=value};
+ setMeta("description",description);setMeta("robots","index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1");
+ setMeta("og:type","article",true);setMeta("og:site_name","StoryOrange",true);setMeta("og:title",post.seo_title||post.title,true);setMeta("og:description",description,true);setMeta("og:url",canonical,true);
+ setMeta("twitter:card",image?"summary_large_image":"summary");setMeta("twitter:title",post.seo_title||post.title);setMeta("twitter:description",description);
+ if(image){setMeta("og:image",image,true);setMeta("twitter:image",image)}
+ let link=document.head.querySelector("link[rel=canonical]");if(!link){link=document.createElement("link");link.rel="canonical";document.head.appendChild(link)}link.href=canonical;
+ const structured={"@context":"https://schema.org","@type":"CreativeWork","name":post.title,"headline":post.seo_title||post.title,"description":description,"url":canonical,"inLanguage":post.lang==="VI"?"vi":"en","publisher":{"@type":"Organization","name":"StoryOrange","url":location.origin+"/Web/"},...(image?{"image":image}:{}),...(post.published_at?{"datePublished":post.published_at}:{})};
+ let json=document.getElementById("storyorange-story-schema");if(!json){json=document.createElement("script");json.type="application/ld+json";json.id="storyorange-story-schema";document.head.appendChild(json)}json.textContent=JSON.stringify(structured);
+}
 function cover(post){const image=safeHttpsUrl(post.image_url);return image ? '<img loading="lazy" decoding="async" src="'+escapeHTML(image)+'" alt="'+escapeHTML(post.title)+'">' : '<span class="cover-symbol">'+(post.lang==="VI"?"✦":"✧")+'</span>'}
 function card(post){
  const href=shareStoryUrl(post.slug);
@@ -303,8 +317,7 @@ async function renderStory(){
  const requested=Math.max(1,Number(params.get("chapter")||1));
  const activeIndex=Math.min(chapters.length-1,requested-1),current=chapters[activeIndex];
  await recordStoryView(post,current&&current.id!==post.id?current:null);
- document.title=(post.seo_title||post.title)+" — StoryOrange";
- const meta=$('meta[name="description"]');if(meta)meta.content=post.seo_description||postExcerpt(post);
+ setStorySeo(post);
  const saved=JSON.parse(localStorage.getItem("storyorange-saved")||"[]");
  post._chapterIds=chapters.map(chapter=>chapter.id);
  const total=chapters.length,locked=total>0&&!isChapterUnlocked(post,activeIndex);
