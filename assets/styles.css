@@ -504,7 +504,6 @@ body:has(.reader-shell) .site-header,body:has(.reader-shell) .site-footer{displa
  .mobile-cover-toc{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);}
  .mobile-cover-toc>.reader-sidebar{min-width:0;max-width:100%;}
  .mobile-cover-toc .sidebar-chapter-list{max-width:100%;}
- .reader-sidebar .ad-slot{display:none!important;}
  .chapter-inline-banner{min-height:0;max-height:none;}
  .chapter-inline-banner .adsterra-frame{max-width:100%;}
 }
