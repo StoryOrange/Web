@@ -93,7 +93,7 @@ for (const post of posts) {
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)} — StoryOrange</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#fff9f2">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-<link rel="canonical" href="${esc(canonicalUrl)}"><link rel="stylesheet" href="../../assets/styles.css">
+<link rel="canonical" href="${esc(canonicalUrl)}"><link rel="stylesheet" href="../../assets/styles.css?v=20261218-responsive-seo-1">
 <meta property="og:type" content="article"><meta property="og:site_name" content="StoryOrange">
 <meta property="og:url" content="${esc(canonicalUrl)}"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
@@ -104,7 +104,7 @@ ${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta propert
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KTX7MHSK');</script>
 <!-- End Google Tag Manager -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script><script src="../../assets/supabase-config.js"></script><script defer src="../../assets/app.js?v=20261216-heading-cleanup-2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script><script src="../../assets/supabase-config.js"></script><script defer src="../../assets/app.js?v=20261218-responsive-seo-1"></script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg"><link rel="manifest" href="../../site.webmanifest"></head>
 <body data-story-slug="${esc(canonicalSlug)}">
 <!-- Google Tag Manager (noscript) -->
