@@ -1,4 +1,5 @@
 name: Generate story share pages
+# Refresh requested after a newly published story was missing from the previous manifest.
 on:
   push:
     branches: [main]
