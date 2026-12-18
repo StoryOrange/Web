@@ -370,7 +370,7 @@ async function renderStory(){
  mountAdSlots(host);
  if(locked&&current)attachChapterGate(host,post,activeIndex);
 
- const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href=shareStoryUrl(post.slug)+'&chapter='+(n+1);return}location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1)}};
+ const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href=shareStoryUrl(post.slug)+'&chapter='+(n+1);return}location.href=shareStoryUrl(post.slug)+'&chapter='+(n+1)}};
  ['prevChapter','prevBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex-1)));
  ['nextChapter','nextBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex+1)));
  $('#saveBtn')?.addEventListener('click',()=>{let list=JSON.parse(localStorage.getItem('storyorange-saved')||'[]');list=list.includes(post.id)?list.filter(x=>x!==post.id):[...list,post.id];localStorage.setItem('storyorange-saved',JSON.stringify(list));$('#saveBtn').textContent=list.includes(post.id)?'♥ SAVED':'♡ SAVE STORY'});
