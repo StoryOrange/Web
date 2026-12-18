@@ -14,7 +14,7 @@ const PAGE_SIZE = 1000;
 const posts = [];
 for (let offset = 0; ; offset += PAGE_SIZE) {
   const url = new URL(SUPABASE_URL + "/rest/v1/posts");
-  url.searchParams.set("select", "title,slug,aliases,image_url,seo_title,seo_description,intro_content,content,status,updated_at,published_at");
+  url.searchParams.set("select", "title,slug,aliases,image_url,seo_title,seo_description,intro_content,content,category,lang,status,updated_at,published_at");
   url.searchParams.set("status", "eq.published");
   url.searchParams.set("order", "updated_at.desc");
   const response = await fetch(url, {
@@ -85,7 +85,7 @@ for (const post of posts) {
     const canonicalUrl = SITE + "/s/" + encodeURIComponent(shareSlug(canonicalSlug)) + "/";
     const coverUrl = socialCover ? shareUrl + socialCover.fileName : sourceImage;
     const introText = plain(post.intro_content || post.content).slice(0, 1600);
-    const schema = { "@context": "https://schema.org", "@type": "CreativeWork", "name": post.title, "headline": title, "description": description, "url": canonicalUrl, "inLanguage": "en", "publisher": { "@type": "Organization", "name": "StoryOrange", "url": SITE + "/" }, ...(coverUrl ? { "image": coverUrl } : {}), ...(post.published_at ? { "datePublished": post.published_at } : {}) };
+    const schema = { "@context": "https://schema.org", "@type": "CreativeWork", "name": post.title, "headline": title, "description": description, "url": canonicalUrl, "inLanguage": post.lang === "VI" ? "vi" : "en", "publisher": { "@type": "Organization", "name": "StoryOrange", "url": SITE + "/" }, ...(post.category ? { "genre": post.category } : {}), ...(coverUrl ? { "image": coverUrl } : {}), ...(post.published_at ? { "datePublished": post.published_at } : {}), ...(post.updated_at ? { "dateModified": post.updated_at } : {}) };
     const readerFallback = '<article class="seo-story-fallback"><h1>' + esc(post.title) + '</h1>' + (coverUrl ? '<img src="' + esc(coverUrl) + '" alt="' + esc(post.title) + '" width="1200" height="630" loading="eager" style="max-width:100%;height:auto">' : "") + (introText ? '<p>' + esc(introText) + '</p>' : '<p>' + esc(description) + '</p>') + '</article>';
     if (socialCover) await fs.writeFile(path.join(dir, socialCover.fileName), socialCover.bytes);
     const html = `<!doctype html>
@@ -94,10 +94,11 @@ for (const post of posts) {
 <title>${esc(title)} — StoryOrange</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#fff9f2">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="${esc(canonicalUrl)}"><link rel="stylesheet" href="../../assets/styles.css?v=20261218-responsive-seo-1">
-<meta property="og:type" content="article"><meta property="og:site_name" content="StoryOrange">
+<meta property="og:type" content="article"><meta property="og:site_name" content="StoryOrange"><meta property="og:locale" content="${post.lang === "VI" ? "vi_VN" : "en_US"}">
 <meta property="og:url" content="${esc(canonicalUrl)}"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta property="og:image:secure_url" content="${esc(coverUrl)}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(coverUrl)}">` : '<meta name="twitter:card" content="summary">'}
+${post.published_at ? `<meta property="article:published_time" content="${esc(post.published_at)}">` : ""}${post.updated_at ? `<meta property="article:modified_time" content="${esc(post.updated_at)}">` : ""}
+${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta property="og:image:secure_url" content="${esc(coverUrl)}">${socialCover ? '<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' : ""}<meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(coverUrl)}"><meta name="twitter:image:alt" content="${esc(title)}">` : '<meta name="twitter:card" content="summary">'}
 <meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}">
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, "\\u003c")}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4077464206821075" crossorigin="anonymous"></script>
