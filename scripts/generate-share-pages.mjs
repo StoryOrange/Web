@@ -29,7 +29,7 @@ for (let offset = 0; ; offset += PAGE_SIZE) {
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
 }[c]));
-const plain = value => String(value ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+const plain = value => String(value ?? "").replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ").replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ").replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/&amp;/gi, "&").replace(/&quot;/gi, '"' ).replace(/&#39;|&apos;/gi, "'").replace(/&lt;/gi, "<").replace(/&gt;/gi, ">").replace(/\s+/g, " ").trim();
 const shareSlug = slug => {
   if (slug.length <= 180) return slug;
   let hash = 2166136261;
@@ -82,24 +82,30 @@ for (const post of posts) {
     const dir = path.join(ROOT, "s", routeSlug);
     await fs.mkdir(dir, { recursive: true });
     const shareUrl = SITE + "/s/" + encodeURIComponent(routeSlug) + "/";
+    const canonicalUrl = SITE + "/s/" + encodeURIComponent(shareSlug(canonicalSlug)) + "/";
     const coverUrl = socialCover ? shareUrl + socialCover.fileName : sourceImage;
+    const introText = plain(post.intro_content || post.content).slice(0, 1600);
+    const schema = { "@context": "https://schema.org", "@type": "CreativeWork", "name": post.title, "headline": title, "description": description, "url": canonicalUrl, "inLanguage": "en", "publisher": { "@type": "Organization", "name": "StoryOrange", "url": SITE + "/" }, ...(coverUrl ? { "image": coverUrl } : {}), ...(post.published_at ? { "datePublished": post.published_at } : {}) };
+    const readerFallback = '<article class="seo-story-fallback"><h1>' + esc(post.title) + '</h1>' + (coverUrl ? '<img src="' + esc(coverUrl) + '" alt="' + esc(post.title) + '" width="1200" height="630" loading="eager" style="max-width:100%;height:auto">' : "") + (introText ? '<p>' + esc(introText) + '</p>' : '<p>' + esc(description) + '</p>') + '</article>';
     if (socialCover) await fs.writeFile(path.join(dir, socialCover.fileName), socialCover.bytes);
     const html = `<!doctype html>
 <!-- STORYORANGE_GENERATED_SHARE_PAGE -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)} — StoryOrange</title><meta name="description" content="${esc(description)}"><meta name="theme-color" content="#fff9f2">
-<link rel="canonical" href="${esc(shareUrl)}"><link rel="stylesheet" href="../../assets/styles.css">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="${esc(canonicalUrl)}"><link rel="stylesheet" href="../../assets/styles.css">
 <meta property="og:type" content="article"><meta property="og:site_name" content="StoryOrange">
-<meta property="og:url" content="${esc(shareUrl)}"><meta property="og:title" content="${esc(title)}">
+<meta property="og:url" content="${esc(canonicalUrl)}"><meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 ${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta property="og:image:secure_url" content="${esc(coverUrl)}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(coverUrl)}">` : '<meta name="twitter:card" content="summary">'}
 <meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3352720131308895" crossorigin="anonymous"></script>
+<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, "\\u003c")}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4077464206821075" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script><script src="../../assets/supabase-config.js"></script><script defer src="../../assets/app.js?v=20261205-chapter-views"></script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg"><link rel="manifest" href="../../site.webmanifest"></head>
 <body data-story-slug="${esc(canonicalSlug)}">
 <header class="site-header"><div class="nav wrap"><a class="brand" href="/Web/"><span class="brand-mark">O</span> StoryOrange</a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><nav id="mainNav"><a href="/Web/">Home</a><a href="/Web/#latest">Latest stories</a><a href="/Web/blog.html">Blog</a><a href="/Web/about.html">About</a><a href="/Web/contact.html">Contact</a></nav><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button></div></header>
-<main class="wrap reader-wrap"><div id="reader"><div class="status-message">Loading story…</div></div></main>
+<main class="wrap reader-wrap"><div id="reader">${readerFallback}</div></main>
 <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="/Web/"><span class="brand-mark">O</span> StoryOrange</a><div class="footer-links"><a href="/Web/privacy.html">Privacy</a><a href="/Web/terms.html">Terms</a><a href="/Web/contact.html">Contact</a></div><small>© <span id="year"></span> StoryOrange.</small></div></footer>
 </body></html>`;
 
@@ -110,6 +116,23 @@ ${coverUrl ? `<meta property="og:image" content="${esc(coverUrl)}"><meta propert
 const shareRoot = path.join(ROOT, "s");
 await fs.mkdir(shareRoot, { recursive: true });
 await fs.writeFile(path.join(shareRoot, "share-manifest.json"), JSON.stringify({ generatedAt: new Date().toISOString(), count: manifest.length, stories: manifest }, null, 2) + "\n", "utf8");
+const sitemapUrls = [
+  SITE + "/",
+  ...["about.html", "blog.html", "contact.html", "privacy.html", "terms.html"].map(file => SITE + "/" + file),
+  ...posts.filter(post => post.slug && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(post.slug))).map(post => ({
+    url: SITE + "/s/" + encodeURIComponent(shareSlug(String(post.slug))) + "/",
+    lastmod: post.updated_at || post.published_at || null
+  }))
+];
+const sitemapXml = '<?xml version="1.0" encoding="UTF-8"?>\\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\\n' +
+  sitemapUrls.map(item => {
+    const url = typeof item === "string" ? item : item.url;
+    const lastmod = typeof item === "string" ? null : item.lastmod;
+    return "<url><loc>" + esc(url) + "</loc>" +
+      (lastmod && !Number.isNaN(Date.parse(lastmod)) ? "<lastmod>" + new Date(lastmod).toISOString().slice(0, 10) + "</lastmod>" : "") +
+      "</url>";
+  }).join("\\n") + "\\n</urlset>\\n";
+await fs.writeFile(path.join(ROOT, "sitemap.xml"), sitemapXml, "utf8");
 for (const entry of await fs.readdir(shareRoot, { withFileTypes: true })) {
   if (!entry.isDirectory() || generated.has(entry.name)) continue;
   const file = path.join(shareRoot, entry.name, "index.html");
