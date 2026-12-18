@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-18T09:19:34.844Z",
-  "count": 168,
+  "generatedAt": "2026-12-18T10:09:10.210Z",
+  "count": 169,
   "stories": [
+    {
+      "slug": "the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
+      "canonicalSlug": "the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
+      "routeSlug": "the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
+      "title": "\"The slap cracked through the Thanksgiving dining room so sharply that nineteen people stopped breathing.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathingcover-b0ba3f796a5c5605.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/329ec561-359e-47e9-b0b2-0a897c38607b-939739842_122135218215299366_2762599398773917718_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1024,
+      "sourceHeight": 1536
+    },
+    {
+      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutelycover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
+    },
+    {
+      "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "routeSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "title": "\"Marry Me.\" — A Billionaire Stopped Me After My Best Friend Winked at Me on Her Wedding Day",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-daycover-b97f69ab9ce00038.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/aa2f73fe-dffa-46ee-9ca8-55afe4e8e8ee-1796616273697_2085034715547518523_5222028974053066156_65dd231a736aa0e079c31be38b8a50cf.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 720,
+      "sourceHeight": 1600
+    },
+    {
+      "slug": "he-ordered-my-uterus-removed-while-i-lay-strapped-to-the-table-but-he-never-knew-who-i-really-was",
+      "canonicalSlug": "he-ordered-my-uterus-removed-while-i-lay-strapped-to-the-table-but-he-never-knew-who-i-really-was",
+      "routeSlug": "he-ordered-my-uterus-removed-while-i-lay-strapped-to-the-table-but-he-never-knew-who-i-really-was",
+      "title": "\"He Ordered My Uterus Removed While I Lay Strapped to the Table… But He Never Knew Who I Really Was.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-ordered-my-uterus-removed-while-i-lay-strapped-to-the-table-but-he-never-knew-who-i-really-was",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-ordered-my-uterus-removed-while-i-lay-strapped-to-the-table-but-he-never-knew-who-i-really-wascover-c12565a2d0bd48db.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/4c44a363-b12c-4175-8005-5dd8ce841556-935880027_122132840349299366_1274233654182115469_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -46,21 +106,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "routeSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "title": "\"Marry Me.\" — A Billionaire Stopped Me After My Best Friend Winked at Me on Her Wedding Day",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-daycover-b97f69ab9ce00038.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/aa2f73fe-dffa-46ee-9ca8-55afe4e8e8ee-1796616273697_2085034715547518523_5222028974053066156_65dd231a736aa0e079c31be38b8a50cf.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 720,
-      "sourceHeight": 1600
     },
     {
       "slug": "i-spent-48-hours-with-my-mistress-when-i-came-home-my-wife-was-gone-and-she-had-been-planning-it-for-117-days",
@@ -138,21 +183,6 @@
       "sourceHeight": 1467
     },
     {
-      "slug": "the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
-      "canonicalSlug": "the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
-      "routeSlug": "the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
-      "title": "\"The slap cracked through the Thanksgiving dining room so sharply that nineteen people stopped breathing.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathing",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=the-slap-cracked-through-the-thanksgiving-dining-room-so-sharply-that-nineteen-people-stopped-breathingcover-b0ba3f796a5c5605.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/329ec561-359e-47e9-b0b2-0a897c38607b-939739842_122135218215299366_2762599398773917718_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1024,
-      "sourceHeight": 1536
-    },
-    {
       "slug": "he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased",
       "canonicalSlug": "he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased",
       "routeSlug": "he-came-home-with-his-young-intern-only-to-find-our-mansion-dark-every-servant-gone-and-my-whole-life-erased",
@@ -166,21 +196,6 @@
       "coverHeight": 630,
       "sourceWidth": 484,
       "sourceHeight": 641
-    },
-    {
-      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutelycover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
     },
     {
       "slug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
