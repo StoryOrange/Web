@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
+// GitHub Pages SEO static generator.
 const SITE = "https://storyorange.github.io/Web";
 const SUPABASE_URL = "https://sxgztvdgxjaimkxyratf.supabase.co";
 const SUPABASE_KEY = "sb_publishable_nAj68No8jkxeskr53KvmEA_PuSuArjx";
