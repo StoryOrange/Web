@@ -81,8 +81,8 @@ for (const post of posts) {
     generated.add(routeSlug);
     const dir = path.join(ROOT, "s", routeSlug);
     await fs.mkdir(dir, { recursive: true });
-    const shareUrl = SITE + "/s/" + encodeURIComponent(routeSlug) + "/";
-    const canonicalUrl = SITE + "/s/" + encodeURIComponent(shareSlug(canonicalSlug)) + "/";
+    const shareUrl = SITE + "/story.html?slug=" + encodeURIComponent(routeSourceSlug);
+    const canonicalUrl = SITE + "/story.html?slug=" + encodeURIComponent(canonicalSlug);
     const coverUrl = socialCover ? shareUrl + socialCover.fileName : sourceImage;
     const introText = plain(post.intro_content || post.content).slice(0, 1600);
     const schema = { "@context": "https://schema.org", "@type": "CreativeWork", "name": post.title, "headline": title, "description": description, "url": canonicalUrl, "inLanguage": post.lang === "VI" ? "vi" : "en", "publisher": { "@type": "Organization", "name": "StoryOrange", "url": SITE + "/" }, ...(post.category ? { "genre": post.category } : {}), ...(coverUrl ? { "image": coverUrl } : {}), ...(post.published_at ? { "datePublished": post.published_at } : {}), ...(post.updated_at ? { "dateModified": post.updated_at } : {}) };
@@ -128,7 +128,7 @@ const sitemapUrls = [
   SITE + "/",
   ...["about.html", "blog.html", "contact.html", "privacy.html", "terms.html"].map(file => SITE + "/" + file),
   ...posts.filter(post => post.slug && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(post.slug))).map(post => ({
-    url: SITE + "/s/" + encodeURIComponent(shareSlug(String(post.slug))) + "/",
+    url: SITE + "/story.html?slug=" + encodeURIComponent(String(post.slug)),
     lastmod: post.updated_at || post.published_at || null
   }))
 ];
@@ -141,13 +141,7 @@ const sitemapXml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http:
       "</url>";
   }).join("\n") + "\n</urlset>\n";
 await fs.writeFile(path.join(ROOT, "sitemap.xml"), sitemapXml, "utf8");
-for (const entry of await fs.readdir(shareRoot, { withFileTypes: true })) {
-  if (!entry.isDirectory() || generated.has(entry.name)) continue;
-  const file = path.join(shareRoot, entry.name, "index.html");
-  try {
-    const old = await fs.readFile(file, "utf8");
-    if (old.includes("STORYORANGE_GENERATED_SHARE_PAGE")) await fs.rm(path.join(shareRoot, entry.name), { recursive: true, force: true });
-  } catch {}
-}
+// Keep all previously generated /s/<slug>/ pages as backwards-compatible
+// landing pages. Do not delete old share URLs during sitemap regeneration.
 console.log(`Generated ${manifest.length} share pages from published CMS stories.`);
 console.log(`Prepared ${manifest.filter(x => x.hasCover).length}/${manifest.length} social cover images as local 1200x630 JPEGs.`);
