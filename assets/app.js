@@ -299,9 +299,7 @@ function mountChapterInlineBanner(article){
 }
 function shareStoryUrl(slug){
  const value=String(slug||"").trim();
- let routeSlug=value;
- if(routeSlug.length>180){let hash=2166136261;for(let i=0;i<routeSlug.length;i++){hash^=routeSlug.charCodeAt(i);hash=Math.imul(hash,16777619)}routeSlug=routeSlug.slice(0,160)+"-"+(hash>>>0).toString(36)}
- return location.origin+"/Web/story.html?slug="+encodeURIComponent(routeSlug);
+ return new URL("story.html?slug="+encodeURIComponent(value),location.origin+"/Web/").href;
 }
 async function renderStory(){
  const host=$("#reader");if(!host)return;
