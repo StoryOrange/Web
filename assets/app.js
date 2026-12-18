@@ -207,7 +207,7 @@ function setStorySeo(post){
  const description=String(post.seo_description||postExcerpt(post)||"Read this story on StoryOrange.").replace(/\s+/g," ").trim().slice(0,160);
  const image=safeHttpsUrl(post.image_url);
  document.title=(post.seo_title||post.title)+" — StoryOrange";
- const setMeta=(key,value,isProperty=false)=>{const attr=isProperty?"property":"name";let node=document.head.querySelector("meta["+attr+"=\\""+key+"\\"]");if(!node){node=document.createElement("meta");node.setAttribute(attr,key);document.head.appendChild(node)}node.content=value};
+ const setMeta=(key,value,isProperty=false)=>{const attr=isProperty?"property":"name";let node=[...document.head.querySelectorAll("meta")].find(item=>item.getAttribute(attr)===key);if(!node){node=document.createElement("meta");node.setAttribute(attr,key);document.head.appendChild(node)}node.content=value};
  setMeta("description",description);setMeta("robots","index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1");
  setMeta("og:type","article",true);setMeta("og:site_name","StoryOrange",true);setMeta("og:title",post.seo_title||post.title,true);setMeta("og:description",description,true);setMeta("og:url",canonical,true);
  setMeta("twitter:card",image?"summary_large_image":"summary");setMeta("twitter:title",post.seo_title||post.title);setMeta("twitter:description",description);
