@@ -25,7 +25,9 @@ jobs:
       - name: Validate frontend
         run: |
           node --check assets/app.js
+          node --check scripts/generate-share-pages.mjs
           test -s index.html
+          test -s robots.txt
           test -s story.html
           test -s assets/styles.css
           test -s assets/supabase-config.js
