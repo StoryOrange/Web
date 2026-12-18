@@ -40,11 +40,12 @@ function loadAdsterraIframe(node,slot){
  if(node.dataset.mounted==="1")return;
  node.dataset.mounted="1";node.hidden=false;node.classList.add("adsterra-placement");
  node.style.minHeight=slot.height+"px";
+ const collapseFailedAd=()=>{node.hidden=true;node.style.minHeight="0";node.style.margin="0";node.replaceChildren();};
  const frame=document.createElement("div");frame.className="adsterra-frame";frame.style.width=slot.width+"px";frame.style.height=slot.height+"px";frame.style.maxWidth="100%";frame.style.margin="0 auto";node.appendChild(frame);
  adsterraQueue=adsterraQueue.then(()=>new Promise(resolve=>{
   window.atOptions={key:slot.key,format:"iframe",height:slot.height,width:slot.width,params:{}};
   const script=document.createElement("script");script.async=false;script.dataset.cfasync="false";script.src=slot.src;
-  script.onload=()=>resolve();script.onerror=()=>{console.warn("Adsterra ad failed to load:",slot.key);resolve()};
+  script.onload=()=>resolve();script.onerror=()=>{console.warn("Adsterra ad failed to load:",slot.key);collapseFailedAd();resolve()};
   frame.appendChild(script);
  }));
 }
@@ -329,7 +330,7 @@ async function renderStory(){
  const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="'+escapeHTML(shareStoryUrl(post.slug))+'?chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong><small class="chapter-link-views">👁 '+Number(c.views||0).toLocaleString("en-US")+' views</small></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'PREVIEW')+'</span></a>').join("");
  host.innerHTML='<div class="reader-shell"><div class="reader-main"><div class="reader-brandline"><a class="reader-wordmark" href="/Web/">storyorange</a><div class="reader-toplinks"><a href="blog.html">Blog</a><a href="terms.html">Terms and Conditions</a></div></div><div class="reader-breadcrumb"><a href="/Web/">HOME</a><span>›</span><span>'+escapeHTML(post.category||'STORY')+'</span><span>›</span><span>'+escapeHTML(post.title)+'</span></div>'+
  '<header class="story-heading">'+(safeHttpsUrl(post.image_url)?'<img class="reader-cover" src="'+escapeHTML(safeHttpsUrl(post.image_url))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
- audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
+ intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
  '<div class="chapter-topbar"><div><small>NOW READING</small><strong>CHAPTER '+(activeIndex+1)+' <span>/ '+total+'</span></strong><small class="current-chapter-views">👁 '+Number(current?.views||0).toLocaleString("en-US")+' views</small></div><div class="chapter-top-actions">'+nav('prevChapter','← PREVIOUS',activeIndex===0)+' '+nav('nextChapter','NEXT →',activeIndex===total-1)+'</div></div>'+
  chapterMarkup+'<div class="ad-slot" data-ad-slot="story_bottom"></div>'+(total?'<div class="chapter-bottom-nav">'+nav('prevBottom','← PREVIOUS CHAPTER',activeIndex===0)+nav('nextBottom','NEXT CHAPTER →',activeIndex===total-1)+'</div>':'')+
  '<section class="related-section"><div class="related-heading"><small>KEEP READING</small><h2>Related Stories</h2></div>'+(stories.filter(x=>x.id!==post.id).length?'<div class="story-grid">'+stories.filter(x=>x.id!==post.id).slice(0,4).map(card).join('')+'</div>':'<p class="related-empty">More stories are coming soon. Check back for new releases.</p>')+'</section><div class="ad-slot" data-ad-slot="story_bottom"></div><div class="ad-slot" data-ad-slot="adsterra_native"></div><div class="ad-slot" data-ad-slot="adsterra_smartlink"></div><div class="ad-slot adsterra-smartlink-secondary" data-ad-slot="adsterra_smartlink_secondary" data-smartlink-url="https://asiafilm.org/4/eea969f0949766e15d108e945849277b" data-smartlink-label="Discover another sponsored offer ↗"></div></div>'+
