@@ -301,7 +301,7 @@ function shareStoryUrl(slug){
  const value=String(slug||"").trim();
  let routeSlug=value;
  if(routeSlug.length>180){let hash=2166136261;for(let i=0;i<routeSlug.length;i++){hash^=routeSlug.charCodeAt(i);hash=Math.imul(hash,16777619)}routeSlug=routeSlug.slice(0,160)+"-"+(hash>>>0).toString(36)}
- return location.origin+"/Web/s/"+encodeURIComponent(routeSlug)+"/";
+ return location.origin+"/Web/story.html?slug="+encodeURIComponent(routeSlug);
 }
 async function renderStory(){
  const host=$("#reader");if(!host)return;
@@ -327,7 +327,7 @@ async function renderStory(){
   const intro=post.skip_intro?"":(post.intro_content?'<section class="story-intro">'+safeRichText(post.intro_content)+'</section>':"");
  const audioUrl=safeHttpsUrl(post.audio_youtube_url,YOUTUBE_HOSTS);const audio=audioUrl?'<p class="audio-note"><a href="'+escapeHTML(audioUrl)+'" target="_blank" rel="noopener noreferrer">Listen to the story audio ↗</a></p>':"";
  const nav=(id,label,disabled)=>'<button class="reader-nav-btn" id="'+id+'" '+(disabled?'disabled':'')+'>'+label+'</button>';
- const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="'+escapeHTML(shareStoryUrl(post.slug))+'?chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong><small class="chapter-link-views">👁 '+Number(c.views||0).toLocaleString("en-US")+' views</small></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'PREVIEW')+'</span></a>').join("");
+ const toc=chapters.map((c,i)=>'<a class="chapter-link '+(i===activeIndex?'active ':'')+(!isChapterUnlocked(post,i)?'locked':'')+'" href="'+escapeHTML(shareStoryUrl(post.slug))+'&chapter='+(i+1)+'"><span class="chapter-link-icon">'+(isChapterUnlocked(post,i)?'◉':'▣')+'</span><span><small>CHAPTER '+(i+1)+'</small><strong>'+escapeHTML(c.title||('Chapter '+(i+1)))+'</strong><small class="chapter-link-views">👁 '+Number(c.views||0).toLocaleString("en-US")+' views</small></span><span class="chapter-link-state">'+(isChapterUnlocked(post,i)?(i===activeIndex?'READING':'OPEN'):'PREVIEW')+'</span></a>').join("");
  host.innerHTML='<div class="reader-shell"><div class="reader-main"><div class="reader-brandline"><a class="reader-wordmark" href="/Web/">storyorange</a><div class="reader-toplinks"><a href="blog.html">Blog</a><a href="terms.html">Terms and Conditions</a></div></div><div class="reader-breadcrumb"><a href="/Web/">HOME</a><span>›</span><span>'+escapeHTML(post.category||'STORY')+'</span><span>›</span><span>'+escapeHTML(post.title)+'</span></div>'+
  '<header class="story-heading">'+(safeHttpsUrl(post.image_url)?'<img class="reader-cover" src="'+escapeHTML(safeHttpsUrl(post.image_url))+'" alt="'+escapeHTML(post.title)+'">':'')+'<div class="story-heading-meta">'+escapeHTML(post.category||'STORY')+' · '+total+' CHAPTERS</div><h1>'+escapeHTML(post.title)+'</h1><div class="reader-tools"><button class="reader-small-btn" id="saveBtn">'+(saved.includes(post.id)?'♥ SAVED':'♡ SAVE STORY')+'</button><button class="reader-small-btn" id="shareBtn">↗ SHARE</button><button class="reader-small-btn" id="fontDown">A−</button><button class="reader-small-btn" id="fontUp">A+</button></div></header>'+
  intro+audio+'<div class="ad-slot" data-ad-slot="story_top"></div>'+
@@ -370,7 +370,7 @@ async function renderStory(){
  mountAdSlots(host);
  if(locked&&current)attachChapterGate(host,post,activeIndex);
 
- const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1);return}location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1)}};
+ const go=n=>{if(n>=0&&n<total){if(!isChapterUnlocked(post,n)){location.href=shareStoryUrl(post.slug)+'&chapter='+(n+1);return}location.href=shareStoryUrl(post.slug)+'?chapter='+(n+1)}};
  ['prevChapter','prevBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex-1)));
  ['nextChapter','nextBottom'].forEach(id=>$('#'+id)?.addEventListener('click',()=>go(activeIndex+1)));
  $('#saveBtn')?.addEventListener('click',()=>{let list=JSON.parse(localStorage.getItem('storyorange-saved')||'[]');list=list.includes(post.id)?list.filter(x=>x!==post.id):[...list,post.id];localStorage.setItem('storyorange-saved',JSON.stringify(list));$('#saveBtn').textContent=list.includes(post.id)?'♥ SAVED':'♡ SAVE STORY'});
