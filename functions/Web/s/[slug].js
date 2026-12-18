@@ -52,7 +52,7 @@ export async function onRequest(context) {
     ...(post.published_at ? { "datePublished": post.published_at } : {})
   };
 
-  const assetUrl = new URL(SITE + "/story.html", context.request.url);
+  const assetUrl = new URL("/Web/story.html", context.request.url);
   assetUrl.searchParams.set("slug", post.slug);
   const assetResponse = await context.env.ASSETS.fetch(assetUrl);
   if (!assetResponse.ok) return new Response("Story page template unavailable", { status: 503 });
