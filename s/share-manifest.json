@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-20T17:48:04.773Z",
+  "generatedAt": "2026-12-20T18:33:47.264Z",
   "count": 190,
   "stories": [
+    {
+      "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "routeSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "title": "\"Marry Me.\" — A Billionaire Stopped Me After My Best Friend Winked at Me on Her Wedding Day",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-daycover-b97f69ab9ce00038.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/aa2f73fe-dffa-46ee-9ca8-55afe4e8e8ee-1796616273697_2085034715547518523_5222028974053066156_65dd231a736aa0e079c31be38b8a50cf.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 720,
+      "sourceHeight": 1600
+    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -31,6 +46,21 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
+    },
+    {
+      "slug": "ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
+      "canonicalSlug": "ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
+      "routeSlug": "ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
+      "title": "\"Ma'am… Please Don't Drink What They Ordered For You.\" The Waiter's Whisper Saved My Life, and What I Did Next Shocked My Own Daughter.",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughtercover-b93a0a183f5fbc8e.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/9eaa803c-249d-4b35-bac7-c138bbf7b578-937557542_122141816582950353_4174749673035666920_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1144,
+      "sourceHeight": 1375
     },
     {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -108,21 +138,6 @@
       "sourceHeight": 1467
     },
     {
-      "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "routeSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "title": "\"Marry Me.\" — A Billionaire Stopped Me After My Best Friend Winked at Me on Her Wedding Day",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-daycover-b97f69ab9ce00038.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/aa2f73fe-dffa-46ee-9ca8-55afe4e8e8ee-1796616273697_2085034715547518523_5222028974053066156_65dd231a736aa0e079c31be38b8a50cf.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 720,
-      "sourceHeight": 1600
-    },
-    {
       "slug": "i-caught-my-billionaire-husband-kissing-his-mistress-at-12-43-am-but-thirty-two-days-later-he-showed-up-at-my-door-with-a-secret-far-worse-than-the-affair",
       "canonicalSlug": "i-caught-my-billionaire-husband-kissing-his-mistress-at-12-43-am-but-thirty-two-days-later-he-showed-up-at-my-door-with-a-secret-far-worse-than-the-affair",
       "routeSlug": "i-caught-my-billionaire-husband-kissing-his-mistress-at-12-43-am-but-thirty-two-days-later-he-showed-up-at-my-door-with-a-secret-far-worse-than-the-affair",
@@ -196,21 +211,6 @@
       "coverHeight": 630,
       "sourceWidth": 1087,
       "sourceHeight": 1447
-    },
-    {
-      "slug": "ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
-      "canonicalSlug": "ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
-      "routeSlug": "ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
-      "title": "\"Ma'am… Please Don't Drink What They Ordered For You.\" The Waiter's Whisper Saved My Life, and What I Did Next Shocked My Own Daughter.",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughtercover-b93a0a183f5fbc8e.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/9eaa803c-249d-4b35-bac7-c138bbf7b578-937557542_122141816582950353_4174749673035666920_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1144,
-      "sourceHeight": 1375
     },
     {
       "slug": "they-laughed-outside-my-wife-s-icu-room-i-sent-one-message-and-all-nine-phones-started-ringing",
