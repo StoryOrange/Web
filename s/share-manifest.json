@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-20T01:57:43.420Z",
+  "generatedAt": "2026-12-20T02:40:17.764Z",
   "count": 179,
   "stories": [
+    {
+      "slug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
+      "canonicalSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
+      "routeSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
+      "title": "\"They Poured Ice Water on Me at Dinner. Ten Minutes Later, I Owned Their Entire Empire.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empirecover-eeab96b0f6e4294a.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/9bf34e44-5bfb-4f21-8b33-72488d24284e-727588699_122117157266744600_78370180875424981_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicagocover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 465,
+      "sourceHeight": 621
+    },
     {
       "slug": "i-broke-her-heart-on-purpose-three-months-later-the-hospital-called-she-was-pregnant-fighting-for-her-life-and-the-security-footage-showed-who-pushed-her",
       "canonicalSlug": "i-broke-her-heart-on-purpose-three-months-later-the-hospital-called-she-was-pregnant-fighting-for-her-life-and-the-security-footage-showed-who-pushed-her",
@@ -46,21 +76,6 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicagocover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
     },
     {
       "slug": "he-poured-boiling-water-on-me-every-day-until-the-doctor-said-she-was-never-infertile",
@@ -972,21 +987,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-said-he-was-saving-lives-in-surgery-i-watched-him-kiss-another-woman-at-the-airportcover-d171538ec58a21a5.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/116c9b17-7db4-4e47-aba1-8765e396ccb0-914893190_122131869975299366_7776951857057564526_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
-      "canonicalSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
-      "routeSlug": "they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
-      "title": "\"They Poured Ice Water on Me at Dinner. Ten Minutes Later, I Owned Their Entire Empire.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empire",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=they-poured-ice-water-on-me-at-dinner-ten-minutes-later-i-owned-their-entire-empirecover-eeab96b0f6e4294a.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/9bf34e44-5bfb-4f21-8b33-72488d24284e-727588699_122117157266744600_78370180875424981_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
