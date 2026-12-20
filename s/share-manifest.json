@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-20T19:58:50.419Z",
+  "generatedAt": "2026-12-20T20:54:12.468Z",
   "count": 190,
   "stories": [
-    {
-      "slug": "she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
-      "canonicalSlug": "she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
-      "routeSlug": "she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
-      "title": "\"She Dropped to Her Knees Before the Millionaire in the Wheelchair, Sobbing: 'Please... Forgive Me!'\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-mecover-ffc032f053537963.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5e99a02c-5451-4614-8f95-ecbdffbd5fbc-ecaa343e-93a3-4a94-9b39-66fa166a716c.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 471,
-      "sourceHeight": 637
-    },
     {
       "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
       "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
@@ -31,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 720,
       "sourceHeight": 1600
+    },
+    {
+      "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "routeSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "title": "\"He Thought She Was Just the Maid, Until He Saw What She Was Doing to His Dying Mother\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -48,19 +48,34 @@
       "sourceHeight": 621
     },
     {
-      "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "routeSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "title": "\"He Thought She Was Just the Maid, Until He Saw What She Was Doing to His Dying Mother\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "routeSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "title": "\"Seven Bullets Were Still Inside Me When the Most Feared Mob Boss in New York Married Me… and I Didn't Even Know.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-knowcover-c144c5833d1d6d90.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
+    },
+    {
+      "slug": "she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
+      "canonicalSlug": "she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
+      "routeSlug": "she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
+      "title": "\"She Dropped to Her Knees Before the Millionaire in the Wheelchair, Sobbing: 'Please... Forgive Me!'\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-mecover-ffc032f053537963.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5e99a02c-5451-4614-8f95-ecbdffbd5fbc-ecaa343e-93a3-4a94-9b39-66fa166a716c.png",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 471,
+      "sourceHeight": 637
     },
     {
       "slug": "i-was-five-months-pregnant-about-to-end-it-when-the-doctor-lowered-her-mask-she-was-my-billionaire-husband-s-sister",
@@ -91,21 +106,6 @@
       "coverHeight": 630,
       "sourceWidth": 1144,
       "sourceHeight": 1375
-    },
-    {
-      "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "routeSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "title": "\"Seven Bullets Were Still Inside Me When the Most Feared Mob Boss in New York Married Me… and I Didn't Even Know.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-knowcover-c144c5833d1d6d90.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
