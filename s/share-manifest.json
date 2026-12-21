@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-21T05:55:27.004Z",
+  "generatedAt": "2026-12-21T07:12:27.215Z",
   "count": 190,
   "stories": [
+    {
+      "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "routeSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "title": "\"He Thought She Was Just the Maid, Until He Saw What She Was Doing to His Dying Mother\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
       "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -87,21 +102,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=my-flight-was-canceled-i-came-home-at-1-47-a-m-and-found-my-mother-holding-my-pregnant-wife-downcover-a309e755bece55f1.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/234aa278-95f9-4c10-8519-521ee45944c9-932200690_122164743567353696_361679734289348312_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "routeSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "title": "\"He Thought She Was Just the Maid, Until He Saw What She Was Doing to His Dying Mother\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
