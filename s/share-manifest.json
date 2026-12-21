@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-21T17:42:38.186Z",
+  "generatedAt": "2026-12-21T18:21:34.623Z",
   "count": 191,
   "stories": [
+    {
+      "slug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "canonicalSlug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "routeSlug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "title": "\"If You Can Dance This Tango With Me, I'll Marry You\" — The Mafia Boss Mocked His Maid In Front Of 200 Guests, Until His Grandmother Whispered A Name That Silenced The Entire Ballroom",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroomcover-f83e181806a8a607.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/81181316-2a4f-4bef-99bd-8a1d90a88f30-930673793_122105400188556521_4231177642422164261_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
       "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
@@ -121,21 +136,6 @@
       "coverHeight": 630,
       "sourceWidth": 1200,
       "sourceHeight": 1600
-    },
-    {
-      "slug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
-      "canonicalSlug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
-      "routeSlug": "if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
-      "title": "\"If You Can Dance This Tango With Me, I'll Marry You\" — The Mafia Boss Mocked His Maid In Front Of 200 Guests, Until His Grandmother Whispered A Name That Silenced The Entire Ballroom",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroom",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=if-you-can-dance-this-tango-with-me-i-ll-marry-you-the-mafia-boss-mocked-his-maid-in-front-of-200-guests-until-his-grandmother-whispered-a-name-that-silenced-the-entire-ballroomcover-f83e181806a8a607.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/81181316-2a4f-4bef-99bd-8a1d90a88f30-930673793_122105400188556521_4231177642422164261_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "ma-am-please-don-t-drink-what-they-ordered-for-you-the-waiter-s-whisper-saved-my-life-and-what-i-did-next-shocked-my-own-daughter",
