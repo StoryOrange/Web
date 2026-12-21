@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-20T23:52:07.947Z",
+  "generatedAt": "2026-12-21T00:43:56.869Z",
   "count": 190,
   "stories": [
     {
-      "slug": "three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
-      "canonicalSlug": "three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
-      "routeSlug": "three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
-      "title": "\"Three Months After I Shattered Her Heart on Purpose, a Hospital Called: 'She's Pregnant, and She's Fighting for Her Life.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
+      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
+      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-lifecover-bb654cebb7b58406.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/f54aa376-7ba2-4583-89fc-e88a205444f0-932672187_122137593807364479_4262729150809142196_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicagocover-d2e15b1f5d4093fc.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
+      "sourceWidth": 465,
+      "sourceHeight": 621
     },
     {
       "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
@@ -42,6 +42,21 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
+      "canonicalSlug": "three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
+      "routeSlug": "three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
+      "title": "\"Three Months After I Shattered Her Heart on Purpose, a Hospital Called: 'She's Pregnant, and She's Fighting for Her Life.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-life",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=three-months-after-i-shattered-her-heart-on-purpose-a-hospital-called-she-s-pregnant-and-she-s-fighting-for-her-lifecover-bb654cebb7b58406.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/f54aa376-7ba2-4583-89fc-e88a205444f0-932672187_122137593807364479_4262729150809142196_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
@@ -91,21 +106,6 @@
       "coverHeight": 630,
       "sourceWidth": 1122,
       "sourceHeight": 1402
-    },
-    {
-      "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "routeSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "title": "\"Please Pretend You're Our Daddy,\" Four Little Girls Whispered Under My Table. What I Did Next Shook All of Chicago.",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicagocover-d2e15b1f5d4093fc.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/901886b6-499a-4059-96f9-fb458c23e756-2c938693-167e-4924-a6be-cd2c3a4739f7.png",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 465,
-      "sourceHeight": 621
     },
     {
       "slug": "she-dropped-to-her-knees-before-the-millionaire-in-the-wheelchair-sobbing-please-forgive-me",
