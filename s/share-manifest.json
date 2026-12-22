@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-22T11:13:17.182Z",
+  "generatedAt": "2026-12-22T11:58:46.036Z",
   "count": 197,
   "stories": [
+    {
+      "slug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
+      "canonicalSlug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
+      "routeSlug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
+      "title": "\"Mom… Is That Our Dad?\" He Invited His \"Lonely\" Ex-Wife to Watch His Engagement, but She Stepped Off a Military Helicopter With Four Sons",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sonscover-ef7691ff094e4b38.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d15ec7ef-02f1-469b-bd9c-e1aec1994653-939705670_122140380453482573_7618680820602084586_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "routeSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "title": "\"He Thought She Was Just the Maid, Until He Saw What She Was Doing to His Dying Mother\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
       "canonicalSlug": "marry-me-a-billionaire-stopped-me-after-my-best-friend-winked-at-me-on-her-wedding-day",
@@ -33,21 +63,6 @@
       "sourceHeight": 1402
     },
     {
-      "slug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
-      "canonicalSlug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
-      "routeSlug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
-      "title": "\"Mom… Is That Our Dad?\" He Invited His \"Lonely\" Ex-Wife to Watch His Engagement, but She Stepped Off a Military Helicopter With Four Sons",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sonscover-ef7691ff094e4b38.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d15ec7ef-02f1-469b-bd9c-e1aec1994653-939705670_122140380453482573_7618680820602084586_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
       "slug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
       "canonicalSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
       "routeSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
@@ -57,21 +72,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechlesscover-59e84a4601e61d88.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/a208f918-71c8-46ba-be6a-8a9c82c8db2b-939706523_122140425261482573_2605591020630784262_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "routeSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "title": "\"He Thought She Was Just the Maid, Until He Saw What She Was Doing to His Dying Mother\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
