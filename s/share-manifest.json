@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-23T19:48:55.668Z",
+  "generatedAt": "2026-12-23T20:25:37.195Z",
   "count": 206,
   "stories": [
+    {
+      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everythingcover-df7969a584b6f1ed.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
       "canonicalSlug": "mom-is-that-our-dad-he-invited-his-lonely-ex-wife-to-watch-his-engagement-but-she-stepped-off-a-military-helicopter-with-four-sons",
@@ -102,21 +117,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-childcover-aa7242e47b7f9755.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5bc39d89-5143-4d0c-a444-8ab54c4d20e6-853930282_122129159493299366_1154076390089804557_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everythingcover-df7969a584b6f1ed.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
