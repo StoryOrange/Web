@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-23T02:44:39.196Z",
+  "generatedAt": "2026-12-23T03:34:09.926Z",
   "count": 197,
   "stories": [
-    {
-      "slug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "canonicalSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "routeSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "title": "\"How Many Plates Do I Have to Wash for This?\" A Starving 6-Year-Old's Question Left a Mafia Boss Speechless",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechlesscover-59e84a4601e61d88.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/a208f918-71c8-46ba-be6a-8a9c82c8db2b-939706523_122140425261482573_2605591020630784262_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
     {
       "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
       "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
@@ -27,6 +12,21 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-knowcover-c144c5833d1d6d90.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "canonicalSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "routeSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "title": "\"How Many Plates Do I Have to Wash for This?\" A Starving 6-Year-Old's Question Left a Mafia Boss Speechless",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechlesscover-59e84a4601e61d88.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/a208f918-71c8-46ba-be6a-8a9c82c8db2b-939706523_122140425261482573_2605591020630784262_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
