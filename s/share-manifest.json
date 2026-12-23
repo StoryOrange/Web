@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-12-23T09:30:28.331Z",
-  "count": 204,
+  "generatedAt": "2026-12-23T10:24:23.402Z",
+  "count": 206,
   "stories": [
+    {
+      "slug": "you-made-a-mistake-tonight-the-maid-whispered-after-the-mafia-boss-s-fiancee-cut-off-her-braid",
+      "canonicalSlug": "you-made-a-mistake-tonight-the-maid-whispered-after-the-mafia-boss-s-fiancee-cut-off-her-braid",
+      "routeSlug": "you-made-a-mistake-tonight-the-maid-whispered-after-the-mafia-boss-s-fiancee-cut-off-her-braid",
+      "title": "\"You Made a Mistake Tonight,\" the Maid Whispered After the Mafia Boss's Fiancée Cut Off Her Braid",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=you-made-a-mistake-tonight-the-maid-whispered-after-the-mafia-boss-s-fiancee-cut-off-her-braid",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=you-made-a-mistake-tonight-the-maid-whispered-after-the-mafia-boss-s-fiancee-cut-off-her-braidcover-9fb0c285283f50b3.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/0b0c7e04-e6f6-490f-95a2-287f0606baa0-939641390_122135079705299366_1742230626413753977_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
+      "slug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "canonicalSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "routeSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "title": "\"He Woke Up From His Third Overdose and Whispered Another Woman's Name. I Was Still Holding His Hand.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-handcover-6ad8005a28c66bd0.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d6bbe585-143b-4993-8822-25d84c331454-932689091_122154781550744600_8156206423163377836_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
+    {
+      "slug": "you-haven-t-remarried-yet-my-ex-mocked-my-simple-clothes-unaware-of-what-i-d-built-without-him",
+      "canonicalSlug": "you-haven-t-remarried-yet-my-ex-mocked-my-simple-clothes-unaware-of-what-i-d-built-without-him",
+      "routeSlug": "you-haven-t-remarried-yet-my-ex-mocked-my-simple-clothes-unaware-of-what-i-d-built-without-him",
+      "title": "\"You Haven't Remarried Yet?\" My Ex Mocked My Simple Clothes, Unaware of What I'd Built Without Him",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=you-haven-t-remarried-yet-my-ex-mocked-my-simple-clothes-unaware-of-what-i-d-built-without-him",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=you-haven-t-remarried-yet-my-ex-mocked-my-simple-clothes-unaware-of-what-i-d-built-without-himcover-4c16b44bda202b2d.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/df339ee1-e77f-4e15-9cd3-0942c96738cd-925205093_122132226669299366_5651597005271503334_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "i-need-three-days-with-her-to-decide-if-i-still-want-you-my-husband-said-he-never-expected-what-i-d-decide-first",
       "canonicalSlug": "i-need-three-days-with-her-to-decide-if-i-still-want-you-my-husband-said-he-never-expected-what-i-d-decide-first",
@@ -1351,21 +1396,6 @@
       "coverHeight": 630,
       "sourceWidth": 1264,
       "sourceHeight": 1568
-    },
-    {
-      "slug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
-      "canonicalSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
-      "routeSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
-      "title": "\"He Woke Up From His Third Overdose and Whispered Another Woman's Name. I Was Still Holding His Hand.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-handcover-6ad8005a28c66bd0.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d6bbe585-143b-4993-8822-25d84c331454-932689091_122154781550744600_8156206423163377836_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
     },
     {
       "slug": "i-won-t-raise-some-stranger-s-baby-my-mother-in-law-slammed-the-door-on-me-and-my-5-day-old-newborn-but-the-man-next-door-to-grandma-s-abandoned-house-had-been-hiding-a-secret-for-4-years",
