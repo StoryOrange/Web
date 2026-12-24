@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-24T03:32:56.565Z",
+  "generatedAt": "2026-12-24T04:31:19.931Z",
   "count": 206,
   "stories": [
+    {
+      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutelycover-4b64a3db347c1680.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1200,
+      "sourceHeight": 1600
+    },
+    {
+      "slug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
+      "canonicalSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
+      "routeSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
+      "title": "\"He Whipped Me Thirty Times in Front of Fifty Guests. Then I Made One Phone Call, and the Gates Slammed Shut.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shutcover-c80d5432fa99ae12.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/326fe536-b949-4989-bad7-f085af9aad77-797024202_122102816576558905_4537287841777660084_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
+    },
     {
       "slug": "your-twins-are-doing-beautifully-mr-mitchell-i-didn-t-even-know-i-was-a-father-and-my-mistress-turned-white-as-a-ghost",
       "canonicalSlug": "your-twins-are-doing-beautifully-mr-mitchell-i-didn-t-even-know-i-was-a-father-and-my-mistress-turned-white-as-a-ghost",
@@ -483,21 +513,6 @@
       "sourceHeight": 1536
     },
     {
-      "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "routeSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "title": "\"He Told Me 'You'll Manage' While Our Newborn Triplets Slept Beside Me. I Smiled and Said 'Absolutely.'\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutelycover-4b64a3db347c1680.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/369580b2-18d8-49f6-b370-c9298feabe65-bb602dcc-4f20-4f98-a406-23ff3b92b554.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1200,
-      "sourceHeight": 1600
-    },
-    {
       "slug": "i-ve-known-she-might-come-since-before-i-married-you-my-mafia-husband-confessed-while-holding-a-newborn-girl",
       "canonicalSlug": "i-ve-known-she-might-come-since-before-i-married-you-my-mafia-husband-confessed-while-holding-a-newborn-girl",
       "routeSlug": "i-ve-known-she-might-come-since-before-i-married-you-my-mafia-husband-confessed-while-holding-a-newborn-girl",
@@ -586,21 +601,6 @@
       "coverHeight": 630,
       "sourceWidth": 1087,
       "sourceHeight": 1447
-    },
-    {
-      "slug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
-      "canonicalSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
-      "routeSlug": "he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
-      "title": "\"He Whipped Me Thirty Times in Front of Fifty Guests. Then I Made One Phone Call, and the Gates Slammed Shut.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shut",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-whipped-me-thirty-times-in-front-of-fifty-guests-then-i-made-one-phone-call-and-the-gates-slammed-shutcover-c80d5432fa99ae12.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/326fe536-b949-4989-bad7-f085af9aad77-797024202_122102816576558905_4537287841777660084_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
     },
     {
       "slug": "i-caught-my-billionaire-husband-kissing-his-mistress-at-12-43-am-but-thirty-two-days-later-he-showed-up-at-my-door-with-a-secret-far-worse-than-the-affair",
