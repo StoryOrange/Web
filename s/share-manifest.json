@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-23T23:54:46.240Z",
+  "generatedAt": "2026-12-24T00:45:42.667Z",
   "count": 206,
   "stories": [
     {
-      "slug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
-      "canonicalSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
-      "routeSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
-      "title": "\"He Woke Up From His Third Overdose and Whispered Another Woman's Name. I Was Still Holding His Hand.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
       "isAlias": false,
       "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-handcover-6ad8005a28c66bd0.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d6bbe585-143b-4993-8822-25d84c331454-932689091_122154781550744600_8156206423163377836_n.jpg",
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everythingcover-df7969a584b6f1ed.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
-      "sourceWidth": 1072,
-      "sourceHeight": 1467
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "your-twins-are-doing-beautifully-mr-mitchell-i-didn-t-even-know-i-was-a-father-and-my-mistress-turned-white-as-a-ghost",
@@ -31,6 +31,21 @@
       "coverHeight": 630,
       "sourceWidth": 498,
       "sourceHeight": 720
+    },
+    {
+      "slug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "canonicalSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "routeSlug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "title": "\"He Woke Up From His Third Overdose and Whispered Another Woman's Name. I Was Still Holding His Hand.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-handcover-6ad8005a28c66bd0.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/d6bbe585-143b-4993-8822-25d84c331454-932689091_122154781550744600_8156206423163377836_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1072,
+      "sourceHeight": 1467
     },
     {
       "slug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
@@ -57,21 +72,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mothercover-aedadd8a7c23d668.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/1d377184-039d-4976-8cc0-4a4f2e192574-939705451_122107418882558905_7201982159706285063_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everythingcover-df7969a584b6f1ed.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
