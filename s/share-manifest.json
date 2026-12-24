@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-24T23:08:34.020Z",
+  "generatedAt": "2026-12-24T23:47:34.860Z",
   "count": 206,
   "stories": [
+    {
+      "slug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
+      "canonicalSlug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
+      "routeSlug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
+      "title": "\"I Walked Out of a $600 Million Deal and Found My Ex-Wife Counting Coins to Feed Two Identical Boys While My Mother Lived in Luxury\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxurycover-a2051b158dbed304.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/84f277d3-6b52-4ad0-8465-ef3e68cc2b81-863443029_122128936713299366_3783457770592004321_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
       "canonicalSlug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
@@ -882,21 +897,6 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-put-his-pregnant-ex-wife-in-a-coma-then-came-to-her-hospital-room-asking-about-a-briefcasecover-d5018e474f1cf522.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/0c6e512e-1d69-43ed-976c-bef65ffc7f27-963174013_122105391986556521_4271975295872654178_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
-    {
-      "slug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
-      "canonicalSlug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
-      "routeSlug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
-      "title": "\"I Walked Out of a $600 Million Deal and Found My Ex-Wife Counting Coins to Feed Two Identical Boys While My Mother Lived in Luxury\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxurycover-a2051b158dbed304.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/84f277d3-6b52-4ad0-8465-ef3e68cc2b81-863443029_122128936713299366_3783457770592004321_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
