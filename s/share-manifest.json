@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-24T17:18:40.974Z",
+  "generatedAt": "2026-12-24T18:01:26.508Z",
   "count": 206,
   "stories": [
+    {
+      "slug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
+      "canonicalSlug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
+      "routeSlug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
+      "title": "\"He Slapped Me So Hard I Tasted Blood. Then He Walked Away, Never Knowing I Was Carrying His Child.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-childcover-aa7242e47b7f9755.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5bc39d89-5143-4d0c-a444-8ab54c4d20e6-853930282_122129159493299366_1154076390089804557_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
       "canonicalSlug": "he-told-me-you-ll-manage-while-our-newborn-triplets-slept-beside-me-i-smiled-and-said-absolutely",
@@ -91,21 +106,6 @@
       "coverHeight": 630,
       "sourceWidth": 1072,
       "sourceHeight": 1467
-    },
-    {
-      "slug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
-      "canonicalSlug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
-      "routeSlug": "he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
-      "title": "\"He Slapped Me So Hard I Tasted Blood. Then He Walked Away, Never Knowing I Was Carrying His Child.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-child",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=he-slapped-me-so-hard-i-tasted-blood-then-he-walked-away-never-knowing-i-was-carrying-his-childcover-aa7242e47b7f9755.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/5bc39d89-5143-4d0c-a444-8ab54c4d20e6-853930282_122129159493299366_1154076390089804557_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "he-thought-she-was-just-the-maid-until-he-saw-what-she-was-doing-to-his-dying-mother",
