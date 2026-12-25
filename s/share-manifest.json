@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-25T05:29:20.445Z",
+  "generatedAt": "2026-12-25T06:25:01.553Z",
   "count": 206,
   "stories": [
-    {
-      "slug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "canonicalSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "routeSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "title": "\"How Many Plates Do I Have to Wash for This?\" A Starving 6-Year-Old's Question Left a Mafia Boss Speechless",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechlesscover-59e84a4601e61d88.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/a208f918-71c8-46ba-be6a-8a9c82c8db2b-939706523_122140425261482573_2605591020630784262_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
     {
       "slug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
       "canonicalSlug": "please-pretend-you-re-our-daddy-four-little-girls-whispered-under-my-table-what-i-did-next-shook-all-of-chicago",
@@ -31,6 +16,21 @@
       "coverHeight": 630,
       "sourceWidth": 465,
       "sourceHeight": 621
+    },
+    {
+      "slug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "canonicalSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "routeSlug": "how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "title": "\"How Many Plates Do I Have to Wash for This?\" A Starving 6-Year-Old's Question Left a Mafia Boss Speechless",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechless",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=how-many-plates-do-i-have-to-wash-for-this-a-starving-6-year-old-s-question-left-a-mafia-boss-speechlesscover-59e84a4601e61d88.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/a208f918-71c8-46ba-be6a-8a9c82c8db2b-939706523_122140425261482573_2605591020630784262_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
     },
     {
       "slug": "i-walked-out-of-a-600-million-deal-and-found-my-ex-wife-counting-coins-to-feed-two-identical-boys-while-my-mother-lived-in-luxury",
