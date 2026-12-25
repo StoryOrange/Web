@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-25T20:53:01.927Z",
+  "generatedAt": "2026-12-25T21:28:54.635Z",
   "count": 206,
   "stories": [
+    {
+      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everythingcover-df7969a584b6f1ed.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
     {
       "slug": "i-was-five-months-pregnant-about-to-end-it-when-the-doctor-lowered-her-mask-she-was-my-billionaire-husband-s-sister",
       "canonicalSlug": "i-was-five-months-pregnant-about-to-end-it-when-the-doctor-lowered-her-mask-she-was-my-billionaire-husband-s-sister",
@@ -151,21 +166,6 @@
       "coverHeight": 630,
       "sourceWidth": 1072,
       "sourceHeight": 1467
-    },
-    {
-      "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "routeSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "title": "\"I Screamed the Moment I Saw His Face.\" — A Mafia Boss Paid $70,000 to Free a Homeless Woman From Her Six-Foot Matted Hair, and What the Mirror Revealed Changed Everything",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everythingcover-df7969a584b6f1ed.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
     },
     {
       "slug": "he-woke-up-from-his-third-overdose-and-whispered-another-woman-s-name-i-was-still-holding-his-hand",
