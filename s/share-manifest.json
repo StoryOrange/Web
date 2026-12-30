@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-30T02:43:08.735Z",
+  "generatedAt": "2026-12-30T03:36:52.158Z",
   "count": 206,
   "stories": [
-    {
-      "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "routeSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "title": "\"Seven Bullets Were Still Inside Me When the Most Feared Mob Boss in New York Married Me… and I Didn't Even Know.\"",
-      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
-      "isAlias": false,
-      "hasCover": true,
-      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-knowcover-c144c5833d1d6d90.jpg",
-      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
-      "coverWidth": 1200,
-      "coverHeight": 630,
-      "sourceWidth": 1122,
-      "sourceHeight": 1402
-    },
     {
       "slug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
       "canonicalSlug": "i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everything",
@@ -27,6 +12,21 @@
       "hasCover": true,
       "coverUrl": "https://storyorange.github.io/Web/story.html?slug=i-screamed-the-moment-i-saw-his-face-a-mafia-boss-paid-70-000-to-free-a-homeless-woman-from-her-six-foot-matted-hair-and-what-the-mirror-revealed-changed-everythingcover-df7969a584b6f1ed.jpg",
       "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/212aa5e7-0105-4c86-8ac9-a509c2c3a2d3-932867941_122137430079364479_8600230993306247391_n.jpg",
+      "coverWidth": 1200,
+      "coverHeight": 630,
+      "sourceWidth": 1122,
+      "sourceHeight": 1402
+    },
+    {
+      "slug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "canonicalSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "routeSlug": "seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "title": "\"Seven Bullets Were Still Inside Me When the Most Feared Mob Boss in New York Married Me… and I Didn't Even Know.\"",
+      "shareUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-know",
+      "isAlias": false,
+      "hasCover": true,
+      "coverUrl": "https://storyorange.github.io/Web/story.html?slug=seven-bullets-were-still-inside-me-when-the-most-feared-mob-boss-in-new-york-married-me-and-i-didn-t-even-knowcover-c144c5833d1d6d90.jpg",
+      "sourceCoverUrl": "https://sxgztvdgxjaimkxyratf.supabase.co/storage/v1/object/public/cms-media/f0ca1eda-f110-4d97-a8aa-1a9d17b4b6c3/c3526055-74c2-4032-9681-9fb2bf30cf75-906850951_122131357185299366_2770791564613158751_n.jpg",
       "coverWidth": 1200,
       "coverHeight": 630,
       "sourceWidth": 1122,
