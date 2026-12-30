@@ -1,7 +1,7 @@
 /* Public browser configuration only. Never place service_role or secret keys here. */
 window.ORANGESTORIES_CONFIG = Object.freeze({
-  SUPABASE_URL: "https://sxgztvdgxjaimkxyratf.supabase.co",
-  SUPABASE_PUBLISHABLE_KEY: "sb_publishable_nAj68No8jkxeskr53KvmEA_PuSuArjx",
+  SUPABASE_URL: "https://qixrnkixbqjmeehfwzvc.supabase.co",
+  SUPABASE_PUBLISHABLE_KEY: "sb_publishable_W97Rc1Rf8y96Q3iSiGeYeQ_WKHX0f-R",
   /* Add an approved publisher ID and ad-unit IDs only after the account owner has configured them. */
   ADSENSE_CLIENT: "ca-pub-REPLACE_WITH_APPROVED_PUBLISHER_ID",
   ADSENSE_SLOTS: Object.freeze({
